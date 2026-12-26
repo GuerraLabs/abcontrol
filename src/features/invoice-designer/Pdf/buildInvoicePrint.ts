@@ -83,7 +83,7 @@ export interface InvoicePrintInput {
   /** Who signs the sheet, for a layout with the Signature section on. */
   signer?: { name: string; dataUri?: string }
   template?: TemplateConfig
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   portalUrl?: string
   telegramQrDataUri?: string
   telegramLabel?: string
@@ -215,7 +215,7 @@ export function invoiceDocumentData(
   const balanceDue = balanceAfterPayments(displayTotal, paymentSummary?.totalPaid ?? 0)
   const isPaidInFull = paymentSummary ? balanceDue <= 0 : false
 
-  const shopDisplayName = workshop?.name || data.shopName || 'Torqvoice'
+  const shopDisplayName = workshop?.name || data.shopName || 'abcontrol'
   const customer = data.customer ?? data.vehicle?.customer
   const vehicleName = data.vehicle ? `${vehicleNameOf(data.vehicle)}` : ''
   const tech = data.technician?.name || data.techName
@@ -590,7 +590,7 @@ export function invoiceDocumentData(
           label: input.telegramLabel || 'Chat with us on Telegram',
         }
       : undefined,
-    branding: input.torqvoiceLogoDataUri ? { logoDataUri: input.torqvoiceLogoDataUri } : undefined,
+    branding: input.abcontrolLogoDataUri ? { logoDataUri: input.abcontrolLogoDataUri } : undefined,
     portalUrl: input.portalUrl,
     signature: {
       heading: L('signature', 'Signature'),

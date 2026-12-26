@@ -26,7 +26,7 @@
     },
     "webhook": {
       "label": "Webhook URL",
-      "description": "Ievietojiet to savā pakalpojumu sniedzējā, lai ienākošās ziņas nonāktu Torqvoice.",
+      "description": "Ievietojiet to savā pakalpojumu sniedzējā, lai ienākošās ziņas nonāktu abcontrol.",
       "copy": "Kopēt webhook URL",
       "copied": "Webhook URL nokopēts",
       "saveFirst": "Pirms pakalpojumu sniedzējs pārbauda URL, saglabājiet šos iestatījumus. Adrese tiek pārbaudīta pret šeit saglabāto, tāpēc nesaglabāta forma pārbaudi neizturēs."
@@ -77,7 +77,7 @@
     },
     "disconnect": {
       "action": "Atvienot WhatsApp",
-      "hint": "Noņem pieslēguma datus no Torqvoice. Sarunas tiek saglabātas.",
+      "hint": "Noņem pieslēguma datus no abcontrol. Sarunas tiek saglabātas.",
       "done": "WhatsApp atvienots",
       "title": "Atvienot"
     },
@@ -98,7 +98,7 @@
       },
       "webhook": {
         "title": "Reģistrējiet webhook",
-        "description": "Ievietojiet šo adresi {provider}, lai klientu ziņas nonāktu Torqvoice. Vispirms saglabājiet šo lapu: adrese tiek pārbaudīta pret šeit saglabāto.",
+        "description": "Ievietojiet šo adresi {provider}, lai klientu ziņas nonāktu abcontrol. Vispirms saglabājiet šo lapu: adrese tiek pārbaudīta pret šeit saglabāto.",
         "open": "Atvērt {provider} webhook iestatījumus",
         "recheck": "Pārbaudīt vēlreiz",
         "waiting": "Uz šo adresi vēl nekas nav nācis. Tā kļūst zaļa, tiklīdz pakalpojumu sniedzējs to pārbauda vai piegādā ziņu.",
@@ -127,7 +127,7 @@
   },
   "messages": {
     "featureName": "WhatsApp ziņojumi",
-    "featureDescription": "Sūtiet un saņemiet WhatsApp ziņas, arī detaļu foto, tieši no Torqvoice.",
+    "featureDescription": "Sūtiet un saņemiet WhatsApp ziņas, arī detaļu foto, tieši no abcontrol.",
     "noThreads": "Sarunu vēl nav",
     "noThreadsHint": "Ziņas parādīsies šeit, tiklīdz klients uzrakstīs jūsu WhatsApp numuram vai jūs rakstīsiet viņam.",
     "selectThread": "Izvēlieties sarunu",

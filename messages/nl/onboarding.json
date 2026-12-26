@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Deze installatie heeft haar werkplaats al",
-    "description": "Torqvoice draait hier één werkplaats en die is al ingericht. Om erin te werken vraag je de eigenaar om {email} uit te nodigen via Instellingen, dan Team.",
+    "description": "abcontrol draait hier één werkplaats en die is al ingericht. Om erin te werken vraag je de eigenaar om {email} uit te nodigen via Instellingen, dan Team.",
     "signOut": "Uitloggen"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Taal",
       "languageBoth": "Uw schermen en de facturen, offertes en e-mails aan uw klanten gebruiken deze taal.",
       "languageFromCountry": "Voorgesteld voor {country}. Uw schermen en de facturen, offertes en e-mails aan uw klanten gebruiken deze taal.",
-      "languageMissing": "Torqvoice is nog niet beschikbaar in het {language}, dus voor {country} wordt Engels voorgesteld. Kies een andere taal als u dat wilt.",
+      "languageMissing": "abcontrol is nog niet beschikbaar in het {language}, dus voor {country} wordt Engels voorgesteld. Kies een andere taal als u dat wilt.",
       "languageScreensOnly": "Gebruikt op uw schermen.",
       "customerLanguageDifferent": "Een andere taal voor klanten gebruiken",
       "customerLanguageSame": "Zelfde als de mijne ({language})",
@@ -191,7 +191,7 @@
       "yes": "Ja",
       "no": "Nee",
       "rate": "Standaardtarief",
-      "rateHint": "Door u getypt. Torqvoice raadt nooit een belastingtarief; controleer het met uw boekhouder.",
+      "rateHint": "Door u getypt. abcontrol raadt nooit een belastingtarief; controleer het met uw boekhouder.",
       "rateInvalid": "Vul een tarief tussen 0 en 100 in.",
       "name": "Naam op facturen",
       "namePlaceholder": "Belasting",
@@ -246,7 +246,7 @@
       "customerAddress": "Stationsstraat 12, 3511 Utrecht",
       "laborLine": "Olie verversen en controle",
       "partLine": "Oliefilter",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Motorolie 5W-30",
       "part3": "Luchtfilter",
       "part4": "Ruitenwisserbladen",

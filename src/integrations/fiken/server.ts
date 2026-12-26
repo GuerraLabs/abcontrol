@@ -479,7 +479,7 @@ async function retireInvoice(
       ctx,
       slug,
       link.remoteId,
-      why === 'cancelled' ? 'Cancelled in Torqvoice' : 'Deleted in Torqvoice'
+      why === 'cancelled' ? 'Cancelled in abcontrol' : 'Deleted in abcontrol'
     )
     await ctx.links.remove(INVOICE_ENTITY, serviceRecordId)
     return { summary: `sale ${number} reversed` }
@@ -741,7 +741,7 @@ async function pushInvoice(ctx: ConnectorContext, serviceRecordId: string): Prom
         }
         action = 'left as it is in Fiken, has payments'
       } else {
-        await reverseSale(ctx, slug, link.remoteId, 'Changed in Torqvoice')
+        await reverseSale(ctx, slug, link.remoteId, 'Changed in abcontrol')
         await ctx.links.remove(INVOICE_ENTITY, serviceRecordId)
         link = null
         action = 'reversed and entered again'
@@ -916,7 +916,7 @@ async function pushPayment(ctx: ConnectorContext, paymentId: string): Promise<Jo
       await call(
         ctx,
         companyPath(slug, `/sales/${String(link.metadata?.saleId)}/payments/${link.remoteId}`),
-        { method: 'DELETE', query: { description: 'Deleted in Torqvoice' } }
+        { method: 'DELETE', query: { description: 'Deleted in abcontrol' } }
       )
     } catch (err) {
       if (!isNotFound(err)) throw err

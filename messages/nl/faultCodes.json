@@ -43,7 +43,7 @@
     "inYourWorkshop": "In uw werkplaats",
     "noJobs": "Nog bij geen enkele klus in uw werkplaats uitgelezen.",
     "resolved": "Opgelost",
-    "notConnected": "Koppel Torqvoice Codes om te zien wat codes betekenen.",
+    "notConnected": "Koppel abcontrol Codes om te zien wat codes betekenen.",
     "connect": "Koppelen",
     "serviceDown": "De betekenis is nu niet beschikbaar. Uw klussen staan hieronder.",
     "pendingCheck": "Alleen de titel wordt getoond tot de tekst is gecontroleerd.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Deel uw oplossing",
-    "description": "Vertel andere werkplaatsen wat {code} heeft opgelost. Een medewerker van Torqvoice controleert elke oplossing voordat anderen die zien.",
+    "description": "Vertel andere werkplaatsen wat {code} heeft opgelost. Een medewerker van abcontrol controleert elke oplossing voordat anderen die zien.",
     "yourFixes": "Uw oplossingen voor {code}",
     "whatFixedIt": "Wat het oploste",
     "placeholder": "Doorgeschuurde draad bij de stekker van de achterste lambdasonde achter de versnellingsbak. Gerepareerd, code gewist na een proefrit.",
@@ -130,10 +130,10 @@
       "demo": "Oplossingen delen staat uit in de demo."
     },
     "invite": "{code} opgelost? Vertel andere werkplaatsen wat werkte.",
-    "inviteHint": "In uw eigen woorden, eventueel met een paar foto’s. Een medewerker van Torqvoice controleert elke oplossing voordat andere werkplaatsen hem zien.",
+    "inviteHint": "In uw eigen woorden, eventueel met een paar foto’s. Een medewerker van abcontrol controleert elke oplossing voordat andere werkplaatsen hem zien.",
     "start": "Uw oplossing delen",
     "dialogTitle": "Uw oplossing voor {code} delen",
-    "dialogDescription": "Andere werkplaatsen zien hem zodra een medewerker van Torqvoice hem heeft gecontroleerd.",
+    "dialogDescription": "Andere werkplaatsen zien hem zodra een medewerker van abcontrol hem heeft gecontroleerd.",
     "characters": "{count} / {max}",
     "writingHint": "Wat er mis was, hoe u het vond en wat het oploste. Onderdeelnummers en meetwaarden helpen anderen het meest.",
     "dropHere": "of sleep ze hierheen",
@@ -204,7 +204,7 @@
     "lookupLabel": "Code of woorden",
     "lookupPlaceholder": "P0420 of arm bank 1",
     "lookup": "Opzoeken",
-    "cloudOnly": "De betekenissen van foutcodes komen van Torqvoice Codes, onderdeel van Torqvoice Cloud. Codes die uw werkplaats heeft uitgelezen, staan hier hoe dan ook.",
+    "cloudOnly": "De betekenissen van foutcodes komen van abcontrol Codes, onderdeel van abcontrol Cloud. Codes die uw werkplaats heeft uitgelezen, staan hier hoe dan ook.",
     "results": "Codes bij \"{query}\"",
     "noResults": "Geen code past bij \"{query}\"",
     "recent": "Onlangs uitgelezen in uw werkplaats",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Online een oplossing zoeken",
-    "invite": "We zoeken {code} op in fabrieksdocumentatie, servicebulletins en werkplaatsforums. Alleen een concreet antwoord met bronnen wordt bewaard, en iemand van Torqvoice controleert het.",
+    "invite": "We zoeken {code} op in fabrieksdocumentatie, servicebulletins en werkplaatsforums. Alleen een concreet antwoord met bronnen wordt bewaard, en iemand van abcontrol controleert het.",
     "button": "Oplossing zoeken",
     "working": "Onderzoek naar {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Opnieuw kijken",
     "title": "Onderzochte oplossing",
     "pending": "Wacht op controle door een persoon",
-    "published": "Gecontroleerd door Torqvoice",
+    "published": "Gecontroleerd door abcontrol",
     "pendingHint": "Door AI gevonden uit de bronnen hieronder. Controleer het aan de auto voordat u onderdelen vervangt.",
     "sources": "Bronnen",
     "helpfulQuestion": "Heeft dit het opgelost?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Het meetbeeld kon nu niet worden ingetrokken. Probeer het zo opnieuw.",
     "shareDialog": {
       "title": "Meetbeeld delen voor {code}",
-      "description": "Andere werkplaatsen zien het zodra iemand van Torqvoice het heeft gecontroleerd.",
+      "description": "Andere werkplaatsen zien het zodra iemand van abcontrol het heeft gecontroleerd.",
       "meaningHint": "Deze code betekent iets anders in andere regeleenheden. Je meetbeeld wordt alleen voor deze betekenis gedeeld.",
       "kind": "Wat laat het zien?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Help ons verbeteren",
     "title": "Help ons de foutcodes te verbeteren",
-    "description": "Weet je waar een merk zijn eigen codes publiceert, zag je een fout of heb je een idee? Laat het ons weten. Het gaat rechtstreeks naar het Torqvoice-team.",
+    "description": "Weet je waar een merk zijn eigen codes publiceert, zag je een fout of heb je een idee? Laat het ons weten. Het gaat rechtstreeks naar het abcontrol-team.",
     "topic": "Waar gaat het over? (optioneel)",
     "topics": {
       "makes": "Codes die ontbreken",
@@ -489,7 +489,7 @@
     "replyHint": "We antwoorden naar het e-mailadres van je account.",
     "cancel": "Annuleren",
     "send": "Versturen",
-    "sent": "Bedankt. Je bericht is onderweg naar het Torqvoice-team.",
+    "sent": "Bedankt. Je bericht is onderweg naar het abcontrol-team.",
     "errors": {
       "failed": "Je bericht kon nu niet worden verstuurd. Probeer het zo opnieuw.",
       "limited": "Je hebt al een paar berichten gestuurd. Probeer het over een uur opnieuw."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importeren",
     "title": "Foutcodes importeren",
-    "description": "Voeg de eigen codes van een merk toe, of meer over codes die we hebben. Iemand van Torqvoice controleert elke code voordat een werkplaats hem ziet.",
+    "description": "Voeg de eigen codes van een merk toe, of meer over codes die we hebben. Iemand van abcontrol controleert elke code voordat een werkplaats hem ziet.",
     "yours": "Je imports",
     "codes": "{count, plural, one {# code} other {# codes}}",
     "status": {

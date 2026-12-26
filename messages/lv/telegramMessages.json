@@ -1,7 +1,7 @@
 {
   "page": {
     "featureName": "Telegram ziņojumapmaiņa",
-    "featureDescription": "Sūtiet un saņemiet Telegram ziņas ar saviem klientiem tieši no Torqvoice."
+    "featureDescription": "Sūtiet un saņemiet Telegram ziņas ar saviem klientiem tieši no abcontrol."
   },
   "notConfigured": {
     "title": "Telegram nav konfigurēts",

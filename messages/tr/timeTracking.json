@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Bu aralıkta kaydedilen süre yok",
-      "body": "Teknisyenler Torqvoice Technicians uygulamasından veya panodaki Aktif İşlerim bölümünden işe başlar. Bir sayaç başladığı anda kayıtlar burada görünür.",
+      "body": "Teknisyenler abcontrol Technicians uygulamasından veya panodaki Aktif İşlerim bölümünden işe başlar. Bir sayaç başladığı anda kayıtlar burada görünür.",
       "noTechnicians": "Ekipte henüz kimse teknisyen olarak ayarlanmadı. Ayarlar, Ekip altında ekip üyelerini teknisyenlerle eşleştirin.",
       "teamLink": "Ekip ayarlarını aç"
     },

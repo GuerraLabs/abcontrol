@@ -9,7 +9,7 @@ import { AppSetupLanding } from '@/app/(public)/app-setup/app-setup-landing'
 import { SetupCodeHandoff } from '@/features/team/Components/SetupCodeHandoff'
 
 /**
- * Torqvoice Tech is on Google Play and the App Store. Both places that send a
+ * abcontrol Tech is on Google Play and the App Store. Both places that send a
  * technician to install it offer both stores, so an iPhone is not sent to
  * Google Play.
  */

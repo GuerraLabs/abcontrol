@@ -10,7 +10,7 @@ import { getFeatures } from '@/lib/features'
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { getAppBaseUrl } from '@/lib/app-url'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { resolveCustomerLocale } from '@/i18n/locale-from-request'
 import { shareDesignBar } from '@/features/invoice-designer/Lib/shareDesignBar.server'
 import { documentLogoPath } from '@/features/invoice-designer/Lib/documentLogo'
@@ -236,7 +236,7 @@ export default async function PublicInspectionPage({
       locale,
       logoDataUri: toPublic(documentLogoPath(settingsMap, 'certificate')) || undefined,
       signatureDataUri: await certificateSignatureDataUri(orgId, inspection),
-      torqvoiceLogoDataUri: features.brandingRemoved ? undefined : await getTorqvoiceLogoDataUri(),
+      abcontrolLogoDataUri: features.brandingRemoved ? undefined : await getAbcontrolLogoDataUri(),
       dateFormat: settingsMap['workshop.dateFormat'] || undefined,
       timezone: settingsMap['workshop.timezone'] || undefined,
       template: design,
@@ -266,7 +266,7 @@ export default async function PublicInspectionPage({
       workshop={workshop}
       logoUrl={logoUrl}
       primaryColor={primaryColor}
-      showTorqvoiceBranding={!features.brandingRemoved}
+      showAbcontrolBranding={!features.brandingRemoved}
       dateFormat={settingsMap['workshop.dateFormat'] || undefined}
       timezone={settingsMap['workshop.timezone'] || undefined}
       publicToken={token}

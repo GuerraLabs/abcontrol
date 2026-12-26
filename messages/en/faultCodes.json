@@ -43,7 +43,7 @@
     "inYourWorkshop": "In your workshop",
     "noJobs": "Not read on any job in your workshop yet.",
     "resolved": "Resolved",
-    "notConnected": "Connect Torqvoice Codes to see what codes mean.",
+    "notConnected": "Connect abcontrol Codes to see what codes mean.",
     "connect": "Connect",
     "serviceDown": "The meaning is not available right now. Your jobs are below.",
     "pendingCheck": "Only the title is shown until the text has been checked.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Share your fix",
-    "description": "Tell other workshops what fixed {code}. A person at Torqvoice checks every fix before others see it.",
+    "description": "Tell other workshops what fixed {code}. A person at abcontrol checks every fix before others see it.",
     "yourFixes": "Your fixes for {code}",
     "whatFixedIt": "What fixed it",
     "placeholder": "Chafed wire at the rear O2 sensor plug behind the gearbox. Repaired it, code cleared after a test drive.",
@@ -130,10 +130,10 @@
       "demo": "Sharing fixes is turned off on the demo."
     },
     "invite": "Fixed {code}? Tell other workshops what worked.",
-    "inviteHint": "In your own words, with a few photos if you have them. A person at Torqvoice checks every fix before other workshops see it.",
+    "inviteHint": "In your own words, with a few photos if you have them. A person at abcontrol checks every fix before other workshops see it.",
     "start": "Share your fix",
     "dialogTitle": "Share your fix for {code}",
-    "dialogDescription": "Other workshops see it once a person at Torqvoice has checked it.",
+    "dialogDescription": "Other workshops see it once a person at abcontrol has checked it.",
     "characters": "{count} / {max}",
     "writingHint": "What was wrong, how you found it and what fixed it. Part numbers and readings help others most.",
     "dropHere": "or drop them here",
@@ -204,7 +204,7 @@
     "lookupLabel": "Code or words",
     "lookupPlaceholder": "P0420 or lean bank 1",
     "lookup": "Look up",
-    "cloudOnly": "Meanings for fault codes come from Torqvoice Codes, which is part of Torqvoice Cloud. Codes your workshop has read are listed here either way.",
+    "cloudOnly": "Meanings for fault codes come from abcontrol Codes, which is part of abcontrol Cloud. Codes your workshop has read are listed here either way.",
     "results": "Codes matching “{query}”",
     "noResults": "No code matches “{query}”",
     "recent": "Read lately in your workshop",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Research a fix online",
-    "invite": "We search manufacturer documents, service bulletins and workshop forums for {code}. Only a specific answer with sources is kept, and a person at Torqvoice checks it.",
+    "invite": "We search manufacturer documents, service bulletins and workshop forums for {code}. Only a specific answer with sources is kept, and a person at abcontrol checks it.",
     "button": "Research a fix",
     "working": "Researching {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Check again",
     "title": "Researched fix",
     "pending": "Waiting for a person to check it",
-    "published": "Checked by Torqvoice",
+    "published": "Checked by abcontrol",
     "pendingHint": "Found by AI from the sources below. Check it against the car before replacing parts.",
     "sources": "Sources",
     "helpfulQuestion": "Did this fix it?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "The waveform could not be withdrawn right now. Try again in a moment.",
     "shareDialog": {
       "title": "Share a waveform for {code}",
-      "description": "Other workshops see it once a person at Torqvoice has checked it.",
+      "description": "Other workshops see it once a person at abcontrol has checked it.",
       "meaningHint": "This code means something else in other control units. Your waveform is shared for this meaning only.",
       "kind": "What does it show?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Help us improve",
     "title": "Help us improve fault codes",
-    "description": "Know where a make's own codes are published, spotted a mistake, or have an idea? Tell us. It goes straight to the Torqvoice team.",
+    "description": "Know where a make's own codes are published, spotted a mistake, or have an idea? Tell us. It goes straight to the abcontrol team.",
     "topic": "What is it about? (optional)",
     "topics": {
       "makes": "Codes we are missing",
@@ -489,7 +489,7 @@
     "replyHint": "We reply to the email on your account.",
     "cancel": "Cancel",
     "send": "Send",
-    "sent": "Thanks. Your message is on its way to the Torqvoice team.",
+    "sent": "Thanks. Your message is on its way to the abcontrol team.",
     "errors": {
       "failed": "Your message could not be sent right now. Try again in a moment.",
       "limited": "You have sent a few messages already. Try again in an hour."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Import",
     "title": "Import fault codes",
-    "description": "Add a make's own codes, or more about codes we have. A person at Torqvoice checks every code before any workshop sees it.",
+    "description": "Add a make's own codes, or more about codes we have. A person at abcontrol checks every code before any workshop sees it.",
     "yours": "Your imports",
     "codes": "{count, plural, one {# code} other {# codes}}",
     "status": {

@@ -13,7 +13,7 @@ import {
   resolveLiveDesign,
 } from '@/features/invoices/Lib/assembleInvoicePrint'
 import { resolveCustomerLocale } from '@/i18n/locale-from-request'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { headers } from 'next/headers'
 import type { Metadata } from 'next'
 import { documentCustomerId, telegramQrForPrint } from '@/features/invoices/Lib/telegramQr'
@@ -125,8 +125,8 @@ export default async function PublicInvoicePage({
 
   // The Telegram code sits in the sheet, where the PDF prints it, so the
   // shared copy and the download are the same document.
-  const [torqvoiceLogoDataUri, telegramQr] = await Promise.all([
-    features.brandingRemoved ? undefined : getTorqvoiceLogoDataUri(),
+  const [abcontrolLogoDataUri, telegramQr] = await Promise.all([
+    features.brandingRemoved ? undefined : getAbcontrolLogoDataUri(),
     telegramQrForPrint(orgId, assembly.layoutConfig, documentCustomerId(assembly.record)),
   ])
 
@@ -138,7 +138,7 @@ export default async function PublicInvoicePage({
     logoDataUri: assembly.logoDataUri,
     signer: assembly.signer,
     template: assembly.template,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     telegramQrDataUri: telegramQr?.dataUri,
     telegramLabel: labels?.telegramConnect,
     labels,
@@ -188,7 +188,7 @@ export default async function PublicInvoicePage({
       logoUrl={assembly.logoDataUri || ''}
       showLogo={showLogo}
       showCompanyName={showCompanyName}
-      showTorqvoiceBranding={!features.brandingRemoved}
+      showAbcontrolBranding={!features.brandingRemoved}
       dateFormat={assembly.invoiceSettings.dateFormat}
       timezone={assembly.invoiceSettings.timezone}
       termsOfSaleUrl={termsOfSaleUrl}

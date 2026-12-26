@@ -730,7 +730,7 @@ class NumberTaken extends Error {
 
 /**
  * An invoice voided or deleted in Xero cannot come back under its number.
- * With Torqvoice numbers it is left out, and the link remembers that so later
+ * With abcontrol numbers it is left out, and the link remembers that so later
  * edits are skipped without failing; given a new number here, it is sent as
  * a new invoice. With Xero numbering it simply goes over again as new.
  */
@@ -749,7 +749,7 @@ async function markGone(
   )
   await ctx.log(
     'warn',
-    `Invoice ${inv.invoiceNumber} was ${status} in Xero, and Xero does not give its number out again, so edits here are not sent. Give the invoice a new number in Torqvoice to send it as a new invoice.`
+    `Invoice ${inv.invoiceNumber} was ${status} in Xero, and Xero does not give its number out again, so edits here are not sent. Give the invoice a new number in abcontrol to send it as a new invoice.`
   )
   return { summary: `invoice ${inv.invoiceNumber} ${status} in Xero; not sent again` }
 }
@@ -870,7 +870,7 @@ async function buildBody(
 }
 
 /**
- * A new invoice in Xero. When the Torqvoice number is used and Xero already
+ * A new invoice in Xero. When the abcontrol number is used and Xero already
  * has an invoice of that number that links back to this job, an earlier
  * push lost its link and that invoice is adopted instead of doubled.
  */
@@ -908,7 +908,7 @@ async function createInvoice(
       }
       // Xero keeps sales invoice numbers unique and would refuse a second one.
       throw new Error(
-        `Xero already has an invoice numbered ${number} that did not come from Torqvoice, so invoice ${inv.invoiceNumber} cannot be added under that number. Renumber one of them, or choose "Let Xero number them" in the integration settings.`
+        `Xero already has an invoice numbered ${number} that did not come from abcontrol, so invoice ${inv.invoiceNumber} cannot be added under that number. Renumber one of them, or choose "Let Xero number them" in the integration settings.`
       )
     }
   }
@@ -1019,7 +1019,7 @@ async function pushInvoice(ctx: ConnectorContext, serviceRecordId: string): Prom
         const current = await readInvoice(ctx, link.remoteId)
         if (isGone(current)) {
           // Gone in Xero: with Xero numbering a new one is made below; under
-          // the same Torqvoice number Xero would refuse it.
+          // the same abcontrol number Xero would refuse it.
           if (!settings.xeroNumbers) return markGone(ctx, inv, current)
           await ctx.links.remove(INVOICE_ENTITY, serviceRecordId)
           link = null
@@ -1290,7 +1290,7 @@ async function pushPendingPayments(
           amount: due,
           date: inv.issuedAt ?? new Date(),
           method: 'other',
-          note: 'Marked as paid by hand in Torqvoice',
+          note: 'Marked as paid by hand in abcontrol',
           provider: null,
           externalId: null,
         },
@@ -1496,7 +1496,7 @@ async function pullChanges(ctx: ConnectorContext): Promise<JobOutcome> {
         })
         await ctx.log(
           'warn',
-          `Invoice ${remote.InvoiceNumber ?? remote.InvoiceID} was ${status} in Xero, and Xero does not give its number out again, so edits here are not sent. Give the invoice a new number in Torqvoice to send it as a new invoice.`
+          `Invoice ${remote.InvoiceNumber ?? remote.InvoiceID} was ${status} in Xero, and Xero does not give its number out again, so edits here are not sent. Give the invoice a new number in abcontrol to send it as a new invoice.`
         )
       }
       unlinked++
@@ -1566,7 +1566,7 @@ export const connector: ConnectorServer = {
         return {
           ok: false,
           message:
-            'The chosen Xero organisation is no longer connected to Torqvoice. Reconnect and allow it, or choose another.',
+            'The chosen Xero organisation is no longer connected to abcontrol. Reconnect and allow it, or choose another.',
         }
       }
       const org = await loadOrg(ctx, { refresh: true })
@@ -1664,7 +1664,7 @@ export const connector: ConnectorServer = {
     },
     'accounting.pull': pullChanges,
   },
-  /** Hand the refresh token back, which removes Torqvoice from the organisations it reached. */
+  /** Hand the refresh token back, which removes abcontrol from the organisations it reached. */
   async onDisconnect(ctx) {
     const spec = oauthSpec(manifest)
     const client = spec ? resolveClient(spec, ctx.credentials) : null

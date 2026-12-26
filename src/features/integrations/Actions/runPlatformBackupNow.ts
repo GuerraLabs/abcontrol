@@ -17,9 +17,9 @@ export async function runPlatformBackupNow() {
   return withAuth(
     async ({ organizationId, userId }): Promise<{ runId: string }> => {
       demoGuard()
-      if (!platformBackupConfig()) throw new Error('Backups by Torqvoice are not available here')
+      if (!platformBackupConfig()) throw new Error('Backups by abcontrol are not available here')
       if (!platformBackupAllowed(await getFeatures(organizationId))) {
-        throw new FeatureGatedError('platformBackups', 'Backups by Torqvoice are not in your plan.')
+        throw new FeatureGatedError('platformBackups', 'Backups by abcontrol are not in your plan.')
       }
       let runId: string
       try {
@@ -48,7 +48,7 @@ export async function runPlatformBackupNow() {
         entityId: result.runId,
         details: {
           key: 'backup_run_started',
-          params: { name: 'Backups by Torqvoice', connectorId: 'platform' },
+          params: { name: 'Backups by abcontrol', connectorId: 'platform' },
         },
       }),
     }

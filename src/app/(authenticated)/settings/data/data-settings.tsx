@@ -152,7 +152,7 @@ export function DataSettings({
   reauth?: ReauthRequirement
   /** Backup destinations connected under Integrations, with their last and next runs. */
   backupDestinations?: BackupDestinationSummary[]
-  /** Backups by Torqvoice; null on a server without them, where the card is not shown. */
+  /** Backups by abcontrol; null on a server without them, where the card is not shown. */
   platformBackup?: PlatformBackupOverview | null
 }) {
   const t = useTranslations('settings')
@@ -209,7 +209,7 @@ export function DataSettings({
       a.href = url
       a.download =
         fileNameFromDisposition(res.headers.get('Content-Disposition')) ??
-        `torqvoice-backup-${new Date().toISOString().slice(0, 10)}.zip`
+        `abcontrol-backup-${new Date().toISOString().slice(0, 10)}.zip`
       document.body.appendChild(a)
       a.click()
       a.remove()
@@ -530,7 +530,7 @@ export function DataSettings({
 
       <ReadOnlyWrapper>
         {/* What keeps the data safe comes before the tools that move it: the
-            restore points Torqvoice keeps, then the workshop's own destinations. */}
+            restore points abcontrol keeps, then the workshop's own destinations. */}
         {platformBackup && (
           <PlatformBackupsCard overview={platformBackup} reauth={reauth} now={now} />
         )}
@@ -678,7 +678,7 @@ export function DataSettings({
         {hasSampleData && <SampleDataCard />}
       </ReadOnlyWrapper>
 
-      {/* Restore a Torqvoice backup: destructive, so it lives behind a dialog */}
+      {/* Restore a abcontrol backup: destructive, so it lives behind a dialog */}
       <Dialog
         open={restoreOpen}
         onOpenChange={(open) => {
@@ -1309,7 +1309,7 @@ function ScheduledBackupsCard({
 }: {
   destinations: BackupDestinationSummary[]
   now: Date
-  /** Torqvoice backs the workshop up already, so this is the copy the workshop owns. */
+  /** abcontrol backs the workshop up already, so this is the copy the workshop owns. */
   extraCopy?: boolean
 }) {
   const t = useTranslations('settings.data.scheduledBackups')

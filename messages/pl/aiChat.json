@@ -57,5 +57,27 @@
     "questionTooBig": "To pytanie wymaga więcej, niż zostało z dzisiejszego limitu AI. Zadaj krótsze pytanie lub podłącz własnego dostawcę AI.",
     "chatTooBigPaused": "Ten czat wymaga więcej, niż na razie zostało z AI w cenie planu. Rozpocznij nowy czat lub podłącz własnego dostawcę AI.",
     "questionTooBigPaused": "To pytanie wymaga więcej, niż na razie zostało z AI w cenie planu. Zadaj krótsze pytanie lub podłącz własnego dostawcę AI."
+  },
+  "inventoryBot": {
+    "title": "Bot magazynowy",
+    "subtitle": "Czat testowy, tylko odczyt",
+    "typing": "Pisze...",
+    "reset": "Wyczyść czat",
+    "intro": "Pytaj o części tak jak w WhatsAppie. Bot odczytuje magazyn tego warsztatu i niczego nie zmienia.",
+    "suggestion1": "Czy mamy klocki hamulcowe?",
+    "suggestion2": "Które części się kończą?",
+    "suggestion3": "Gdzie są filtry oleju?",
+    "placeholder": "Napisz wiadomość",
+    "send": "Wyślij",
+    "error": "Coś poszło nie tak. Spróbuj ponownie.",
+    "noAnswer": "Bot nie odpowiedział. Zadaj pytanie inaczej.",
+    "cutShort": "Powyższa odpowiedź została ucięta.",
+    "noSearch": "Odpowiedź bez przeszukania magazynu",
+    "allParts": "Wszystkie części",
+    "lowStock": "niski stan",
+    "found": "znaleziono: {count}",
+    "usage": "{model} · {seconds} s · tokeny: {input} wejściowe, {output} wyjściowe",
+    "notConnected": "Połącz dostawcę AI, na przykład własny serwer Ollama lub Anthropic, i wybierz model, aby korzystać z bota.",
+    "connect": "Otwórz integracje"
   }
 }

@@ -109,7 +109,7 @@ export function QuoteView({
   token,
   certificateUrl,
   logoUrl,
-  showTorqvoiceBranding,
+  showAbcontrolBranding,
   stillValid = true,
   expiryNote,
   dateFormat,
@@ -135,7 +135,7 @@ export function QuoteView({
   /** Where the linked inspection's certificate downloads, when there is one to give. */
   certificateUrl?: string
   logoUrl?: string
-  showTorqvoiceBranding?: boolean
+  showAbcontrolBranding?: boolean
   /** False once the quote's last valid day has passed at the workshop: it can be read, not answered. */
   stillValid?: boolean
   /** The line saying when this link closes. Page chrome, never part of the sheet. */
@@ -188,7 +188,7 @@ export function QuoteView({
   const tz = timezone || undefined
   const createdDate = fmtDate(quote.createdAt, df, tz)
   const validUntilDate = quote.validUntil ? fmtDate(quote.validUntil, df, tz) : null
-  const shopName = workshop.name || 'Torqvoice'
+  const shopName = workshop.name || 'abcontrol'
 
   // Layout config overrides for header field visibility & ordering
   const headerVisibleFields = getVisibleFieldsForSection(layoutConfig, 'header')
@@ -473,13 +473,13 @@ export function QuoteView({
           </div>
         )}
 
-        {/* Torqvoice branding near totals */}
-        {showTorqvoiceBranding && (
+        {/* abcontrol branding near totals */}
+        {showAbcontrolBranding && (
           <div className="mt-3 flex items-center justify-end gap-1.5 print:hidden">
             <span className="text-xs text-gray-400">{tc('poweredBy')}</span>
-            <img src="/torqvoice_app_logo.png" alt="Torqvoice" className="h-3.5 w-3.5" />
+            <img src="/torqvoice_app_logo.png" alt="abcontrol" className="h-3.5 w-3.5" />
             <span className="text-xs font-semibold text-gray-500 dark:text-gray-400">
-              Torqvoice
+              abcontrol
             </span>
           </div>
         )}
@@ -497,17 +497,17 @@ export function QuoteView({
       )}
 
       <div className="mt-4 flex items-center justify-center gap-1.5 print:hidden">
-        {showTorqvoiceBranding ? (
+        {showAbcontrolBranding ? (
           <>
             <span className="text-xs text-gray-400">{tc('poweredBy')}</span>
-            <img src="/torqvoice_app_logo.png" alt="Torqvoice" className="h-4 w-4" />
+            <img src="/torqvoice_app_logo.png" alt="abcontrol" className="h-4 w-4" />
             <a
               href="https://torqvoice.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs font-semibold text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300"
             >
-              Torqvoice
+              abcontrol
             </a>
           </>
         ) : (

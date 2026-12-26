@@ -22,8 +22,8 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
 
   return {
     id: '/',
-    name: named ? branding.name : 'TorqVoice - Workshop Management',
-    short_name: named ? branding.name : 'TorqVoice',
+    name: named ? branding.name : 'abcontrol - Workshop Management',
+    short_name: named ? branding.name : 'abcontrol',
     description:
       'Workshop management platform for automotive service businesses. Manage work orders, invoices, customers, inventory, and vehicle service history.',
     start_url: '/',
@@ -35,8 +35,8 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
     display_override: ['fullscreen', 'standalone'],
     display: 'standalone',
     orientation: 'any',
-    background_color: '#09090b',
-    theme_color: '#09090b',
+    background_color: '#010d24',
+    theme_color: '#021d49',
     // The upload route stores every icon as a 512px square PNG.
     icons: branding.iconUrl
       ? [

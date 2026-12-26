@@ -1,5 +1,5 @@
 /**
- * The unread count in the browser tab: "(3) Messages · Torqvoice" while
+ * The unread count in the browser tab: "(3) Messages · abcontrol" while
  * something is unread, the plain title once nothing is, and never a badge on
  * top of a badge when the title is rewritten by a navigation.
  */

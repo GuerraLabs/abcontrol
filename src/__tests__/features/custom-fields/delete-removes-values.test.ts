@@ -45,9 +45,9 @@ vi.mock('@/features/inventory/Lib/reconcileStock', () => ({
   reconcileInventoryForParts: vi.fn(),
 }))
 vi.mock('@/features/settings/Lib/armFeatureHints', () => ({ armFeatureHints: vi.fn() }))
-vi.mock('@/lib/torqvoice-com', () => ({
+vi.mock('@/lib/abcontrol-com', () => ({
   billingRequest: vi.fn(),
-  isTorqvoiceComBillingConfigured: vi.fn(() => false),
+  isAbcontrolComBillingConfigured: vi.fn(() => false),
 }))
 vi.mock('@/lib/files/collect', () => ({
   serviceRecordFileUrls: vi.fn(async () => []),

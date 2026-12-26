@@ -199,7 +199,7 @@ model BackupRun {
   organizationId   String
   organization     Organization           @relation(fields: [organizationId], references: [id], onDelete: Cascade)
   /// destination: the workshop's own bucket or folder (connectionId set).
-  /// platform: the repository Torqvoice keeps for the workshop on the cloud
+  /// platform: the repository abcontrol keeps for the workshop on the cloud
   /// instance (no connection).
   kind             String                 @default("destination")
   connectionId     String?
@@ -232,7 +232,7 @@ model BackupRun {
   @@map("backup_runs")
 }
 
-/// The backups Torqvoice runs for a workshop on the cloud instance: one
+/// The backups abcontrol runs for a workshop on the cloud instance: one
 /// restic repository per workshop in a bucket of ours, hourly, Pro and up.
 /// One row per workshop that has ever been in the cycle; the run rows carry
 /// the history, this row carries where the schedule stands.

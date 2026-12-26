@@ -142,7 +142,7 @@ export async function sendQuoteEmail(input: {
       if (attachPdf) {
         // The same builder the download and the share link use. Rendered on
         // its own, this copy went out with no print labels at all — "Labor"
-        // where the others said "Labor & Services" — and no Torqvoice mark.
+        // where the others said "Labor & Services" — and no abcontrol mark.
         const rendered = await buildQuotePdfBuffer(quoteId, organizationId, locale)
         if (!rendered) throw new Error('Quote not found')
         pdfBuffer = Buffer.from(rendered.buffer)
@@ -328,7 +328,7 @@ export async function sendInvoiceEmail(input: {
         // The same renderer the download and the share link use, so what is
         // attached here is the document the customer would have seen either
         // way. Rendered on its own, this copy went out without the portal
-        // link, the Telegram code and the Torqvoice mark.
+        // link, the Telegram code and the abcontrol mark.
         pdfBuffer = Buffer.from(await renderInvoicePdf(assembly, locale))
       }
       // The certificate of the inspection linked to the job goes with it.

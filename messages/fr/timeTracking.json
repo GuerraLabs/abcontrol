@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Aucun temps pointé sur cette période",
-      "body": "Les techniciens pointent depuis l'application Torqvoice Technicians ou depuis Mes travaux actifs sur le tableau de bord. Les entrées apparaissent ici dès qu'un pointage démarre.",
+      "body": "Les techniciens pointent depuis l'application abcontrol Technicians ou depuis Mes travaux actifs sur le tableau de bord. Les entrées apparaissent ici dès qu'un pointage démarre.",
       "noTechnicians": "Personne dans l'équipe n'est encore configuré comme technicien. Associez des membres de l'équipe à des techniciens dans Paramètres, Équipe.",
       "teamLink": "Ouvrir les paramètres de l'équipe"
     },

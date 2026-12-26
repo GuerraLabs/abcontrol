@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "No hay tiempo registrado en este rango",
-      "body": "Los técnicos fichan desde la app Torqvoice Technicians o desde Mis trabajos activos en el panel. Las entradas aparecen aquí en cuanto arranca un reloj.",
+      "body": "Los técnicos fichan desde la app abcontrol Technicians o desde Mis trabajos activos en el panel. Las entradas aparecen aquí en cuanto arranca un reloj.",
       "noTechnicians": "Nadie del equipo está configurado como técnico todavía. Vincula miembros del equipo con técnicos en Ajustes, Equipo.",
       "teamLink": "Abrir ajustes del equipo"
     },

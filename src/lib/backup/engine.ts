@@ -69,7 +69,7 @@ import { connectMessage, ensureCacheDir, repositoryPassword, sanitizeRepository 
  *
  * Two kinds of target: a destination the workshop connected (its own bucket
  * or folder, settings and keys on the connection), and the platform
- * repository Torqvoice keeps for it on the cloud instance (keys from the
+ * repository abcontrol keeps for it on the cloud instance (keys from the
  * environment, fixed settings, state on the workshop's `PlatformBackup` row).
  * The run itself is the same for both.
  */
@@ -92,10 +92,10 @@ function newRollup() {
 // On globalThis, like the backup lock: a server action and the cron can load
 // separate copies of this module, and both must count into the same total.
 const rollupHolder = globalThis as unknown as {
-  __torqvoiceBackupRollup?: ReturnType<typeof newRollup>
+  __abcontrolBackupRollup?: ReturnType<typeof newRollup>
 }
-rollupHolder.__torqvoiceBackupRollup ??= newRollup()
-const rollup = rollupHolder.__torqvoiceBackupRollup
+rollupHolder.__abcontrolBackupRollup ??= newRollup()
+const rollup = rollupHolder.__abcontrolBackupRollup
 
 export function reportBackupRollup(): void {
   rollup.add({})
@@ -105,12 +105,12 @@ export const RETRY_AFTER_MS = 30 * 60 * 1000
 
 type Lock = { runId: string; since: number }
 const g = globalThis as unknown as {
-  __torqvoiceBackupLock?: Lock | null
-  __torqvoiceBackupDraining?: boolean
+  __abcontrolBackupLock?: Lock | null
+  __abcontrolBackupDraining?: boolean
 }
 
 export function backupLockHolder(): Lock | null {
-  return g.__torqvoiceBackupLock ?? null
+  return g.__abcontrolBackupLock ?? null
 }
 
 /**
@@ -118,13 +118,13 @@ export function backupLockHolder(): Lock | null {
  * between the two: a restore replaces the rows a backup would be reading.
  */
 export function acquireBackupLock(runId: string): boolean {
-  if (g.__torqvoiceBackupLock) return false
-  g.__torqvoiceBackupLock = { runId, since: Date.now() }
+  if (g.__abcontrolBackupLock) return false
+  g.__abcontrolBackupLock = { runId, since: Date.now() }
   return true
 }
 
 export function releaseBackupLock(runId: string): void {
-  if (g.__torqvoiceBackupLock?.runId === runId) g.__torqvoiceBackupLock = null
+  if (g.__abcontrolBackupLock?.runId === runId) g.__abcontrolBackupLock = null
 }
 
 export class BackupBusyError extends Error {
@@ -594,7 +594,7 @@ export async function runBackup(runId: string): Promise<BackupRunView> {
     // workshop outside the plan. A restore during the grace period is not
     // a backup and does not come through here.
     if (run.kind === 'platform' && !platformBackupAllowed(await getFeatures(organizationId))) {
-      throw new Error('Backups by Torqvoice are not in this workshop\u2019s plan')
+      throw new Error('Backups by abcontrol are not in this workshop\u2019s plan')
     }
     target = await openTarget(toRunTarget(run))
     if (target.organizationId !== organizationId) {
@@ -786,8 +786,8 @@ const WAITED_ON: BackupTrigger[] = ['restore', 'manual']
  * returns at once.
  */
 export async function drainBackupQueue(): Promise<number> {
-  if (g.__torqvoiceBackupDraining) return 0
-  g.__torqvoiceBackupDraining = true
+  if (g.__abcontrolBackupDraining) return 0
+  g.__abcontrolBackupDraining = true
   let ran = 0
   try {
     for (;;) {
@@ -816,7 +816,7 @@ export async function drainBackupQueue(): Promise<number> {
       ran++
     }
   } finally {
-    g.__torqvoiceBackupDraining = false
+    g.__abcontrolBackupDraining = false
   }
   return ran
 }

@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ snapshotI
 /**
  * A restore point opened read-only: what the workshop held when the backup
  * was taken, record by record. `source` names the repository it is read
- * from, `platform` for Backups by Torqvoice or a destination's connector id.
+ * from, `platform` for Backups by abcontrol or a destination's connector id.
  * Owners and administrators only; the actions behind the page check again.
  */
 export default async function RestorePointPage({

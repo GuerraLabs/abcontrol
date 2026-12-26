@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Предстои: {title}",
     "emailSubject": "Предстои: {title}, {when}",
-    "emailFooter": "Зададохте това известие в календара на сервиза в Torqvoice.",
+    "emailFooter": "Зададохте това известие в календара на сервиза в abcontrol.",
     "customerSubject": "Вашият час в {workshop}",
     "customerBody": "Здравейте, {name}, това е напомняне за часа ви в {workshop} на {when}. До скоро!"
   }

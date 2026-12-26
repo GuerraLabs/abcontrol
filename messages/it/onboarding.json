@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Questa installazione ha già la sua officina",
-    "description": "Torqvoice qui gestisce un'unica officina, già configurata. Per lavorarci, chiedi al proprietario di invitare {email} da Impostazioni, poi Team.",
+    "description": "abcontrol qui gestisce un'unica officina, già configurata. Per lavorarci, chiedi al proprietario di invitare {email} da Impostazioni, poi Team.",
     "signOut": "Esci"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Lingua",
       "languageBoth": "Le tue schermate e le fatture, i preventivi e le email ai tuoi clienti la usano.",
       "languageFromCountry": "Suggerita per {country}. Le tue schermate e le fatture, i preventivi e le email ai tuoi clienti la usano.",
-      "languageMissing": "Torqvoice non è ancora disponibile in {language}, quindi per {country} è suggerito l'inglese. Scegli un'altra lingua se preferisci.",
+      "languageMissing": "abcontrol non è ancora disponibile in {language}, quindi per {country} è suggerito l'inglese. Scegli un'altra lingua se preferisci.",
       "languageScreensOnly": "Usata sulle tue schermate.",
       "customerLanguageDifferent": "Usa un'altra lingua per i clienti",
       "customerLanguageSame": "Uguale alla mia ({language})",
@@ -191,7 +191,7 @@
       "yes": "Sì",
       "no": "No",
       "rate": "Aliquota ordinaria",
-      "rateHint": "Scritta da te. Torqvoice non indovina mai un'aliquota; verificala con il tuo commercialista.",
+      "rateHint": "Scritta da te. abcontrol non indovina mai un'aliquota; verificala con il tuo commercialista.",
       "rateInvalid": "Inserisci un'aliquota tra 0 e 100.",
       "name": "Nome sulle fatture",
       "namePlaceholder": "Imposta",
@@ -246,7 +246,7 @@
       "customerAddress": "Via Roma 12, 20121 Milano",
       "laborLine": "Cambio olio e controllo",
       "partLine": "Filtro dell'olio",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Olio motore 5W-30",
       "part3": "Filtro aria",
       "part4": "Spazzole tergicristallo",

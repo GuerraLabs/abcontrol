@@ -6,8 +6,8 @@ import {
   checkoutUrl,
   createHandoffToken,
   isBillingInterval,
-  isTorqvoiceComBillingConfigured,
-} from '@/lib/torqvoice-com'
+  isAbcontrolComBillingConfigured,
+} from '@/lib/abcontrol-com'
 
 /**
  * Starts a purchase. The answer is a link to the checkout page on
@@ -49,7 +49,7 @@ export async function POST(request: Request) {
       )
     }
 
-    if (!isTorqvoiceComBillingConfigured()) {
+    if (!isAbcontrolComBillingConfigured()) {
       return NextResponse.json({ error: 'Billing is not configured' }, { status: 500 })
     }
 

@@ -5,20 +5,20 @@ import { tripletexOrigin } from './mapping'
  * Tripletex: issued invoices, their customers and their payments go to the
  * books, and payments recorded in Tripletex come back.
  *
- * Tripletex takes an invoice under the number Torqvoice gave it, as long as
+ * Tripletex takes an invoice under the number abcontrol gave it, as long as
  * that number is a whole number, or numbers it itself when the workshop
  * says so. It works out the VAT from each line's VAT code and books each
  * line to the income account of its product, so the products and VAT codes
  * the bookkeeper chooses are settings. A Tripletex invoice cannot be edited,
  * only credited, so a changed or cancelled invoice gets a credit note. It is
- * never sent to the customer from Tripletex: Torqvoice delivers it.
+ * never sent to the customer from Tripletex: abcontrol delivers it.
  *
  * There are two ways in, and the install decides which one its workshops
  * get. With a Tripletex partner integration on the server (client id and
  * secret), a workshop connects with OAuth: PKCE is required, the client
  * authenticates with HTTP Basic, there are no scopes, and the consent names
  * the one company. Without one, a workshop pastes a token: an employee token
- * made for Torqvoice's consumer when the server holds that consumer token,
+ * made for abcontrol's consumer when the server holds that consumer token,
  * or, on a self-hosted install, the company's own API token, which Tripletex
  * allows for an integration serving that one company. `TRIPLETEX_API_URL`
  * points a development install at Tripletex's test environment.
@@ -29,7 +29,7 @@ export const CLIENT_ENV = {
   clientId: 'TRIPLETEX_INTEGRATION_CLIENT_ID',
   clientSecret: 'TRIPLETEX_INTEGRATION_CLIENT_SECRET',
 } as const
-/** Torqvoice's consumer token, which employee tokens are made for. */
+/** abcontrol's consumer token, which employee tokens are made for. */
 export const CONSUMER_ENV = 'TRIPLETEX_CONSUMER_TOKEN'
 
 export type ConnectMode = 'oauth' | 'token'
@@ -88,7 +88,7 @@ export const manifest: ConnectorManifest = {
   countries: ['NO'],
   logo: '/images/integrations/tripletex.svg',
   docs: '/docs/integrations/tripletex',
-  // The cloud connects through Torqvoice's Tripletex partner app only, so
+  // The cloud connects through abcontrol's Tripletex partner app only, so
   // until Tripletex has approved it the card says Coming soon there.
   cloudRequiresEnv: [CLIENT_ENV.clientId, CLIENT_ENV.clientSecret],
   auth: authFor(process.env),
@@ -120,7 +120,7 @@ export const manifest: ConnectorManifest = {
       help: 'invoiceNumbersHelp',
       default: 'torqvoice',
       options: [
-        { value: 'torqvoice', label: 'invoiceNumbersTorqvoice' },
+        { value: 'torqvoice', label: 'invoiceNumbersAbcontrol' },
         { value: 'tripletex', label: 'invoiceNumbersTripletex' },
       ],
       showWhen: { key: 'pushInvoices', equals: true },

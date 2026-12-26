@@ -268,7 +268,7 @@ function resultsForCanvas(
   }
 }
 
-/** The Torqvoice mark by address, where the print embeds it. */
+/** The abcontrol mark by address, where the print embeds it. */
 const brandingMark = (present: boolean) => (present ? '/torqvoice_app_logo.png' : undefined)
 
 interface LoadOptions {
@@ -356,7 +356,7 @@ async function loadInvoice(
           .filter((file) => !isPdf(file) && !file.fileType.startsWith('image/'))
           .map((file) => file.fileName),
         signer: assembly.signer,
-        torqvoiceLogoDataUri: brandingMark(!features.brandingRemoved),
+        abcontrolLogoDataUri: brandingMark(!features.brandingRemoved),
         portalUrl:
           settingsMap['portal.enabled'] === 'true'
             ? `${getAppBaseUrl()}/portal/${org?.portalSlug || organizationId}`
@@ -399,7 +399,7 @@ async function loadQuote(
       input: {
         ...input,
         data: quoteData(input.data),
-        torqvoiceLogoDataUri: brandingMark(Boolean(input.torqvoiceLogoDataUri)),
+        abcontrolLogoDataUri: brandingMark(Boolean(input.abcontrolLogoDataUri)),
         pdfAttachmentNames: attached.filter(isPdf).map((file) => file.fileName),
         otherAttachmentNames: attached
           .filter((file) => !isPdf(file) && !file.fileType.startsWith('image/'))
@@ -441,7 +441,7 @@ async function loadCertificate(
       input: {
         ...input,
         data: certificateData(input.data),
-        torqvoiceLogoDataUri: brandingMark(Boolean(input.torqvoiceLogoDataUri)),
+        abcontrolLogoDataUri: brandingMark(Boolean(input.abcontrolLogoDataUri)),
         portalUrl:
           settingsMap['portal.enabled'] === 'true'
             ? `${getAppBaseUrl()}/portal/${org?.portalSlug || organizationId}`

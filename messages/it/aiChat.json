@@ -57,5 +57,27 @@
     "questionTooBig": "Questa domanda richiede più IA di quanta ne resti per oggi. Fare una domanda più breve o collegare il proprio fornitore di IA.",
     "chatTooBigPaused": "Questa chat richiede più IA inclusa di quanta ne resti per ora. Iniziare una nuova chat o collegare il proprio fornitore di IA.",
     "questionTooBigPaused": "Questa domanda richiede più IA inclusa di quanta ne resti per ora. Fare una domanda più breve o collegare il proprio fornitore di IA."
+  },
+  "inventoryBot": {
+    "title": "Bot del magazzino",
+    "subtitle": "Chat di prova, sola lettura",
+    "typing": "Sta scrivendo...",
+    "reset": "Svuota la chat",
+    "intro": "Chiedi dei ricambi come faresti su WhatsApp. Il bot legge il magazzino di questa officina e non modifica nulla.",
+    "suggestion1": "Abbiamo pastiglie dei freni?",
+    "suggestion2": "Quali ricambi stanno finendo?",
+    "suggestion3": "Dove sono i filtri dell'olio?",
+    "placeholder": "Scrivi un messaggio",
+    "send": "Invia",
+    "error": "Qualcosa è andato storto. Riprova.",
+    "noAnswer": "Il bot non ha risposto. Prova a chiederlo in un altro modo.",
+    "cutShort": "La risposta sopra è stata troncata.",
+    "noSearch": "Risposto senza cercare in magazzino",
+    "allParts": "Tutti i ricambi",
+    "lowStock": "scorte basse",
+    "found": "trovati: {count}",
+    "usage": "{model} · {seconds} s · {input} token in entrata, {output} in uscita",
+    "notConnected": "Collega un fornitore di IA, come il tuo server Ollama o Anthropic, e scegli un modello per usare il bot.",
+    "connect": "Apri le integrazioni"
   }
 }

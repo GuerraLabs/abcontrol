@@ -118,7 +118,7 @@ const PROPS = {
   },
   logoUrl: '',
   primaryColor: '#d97706',
-  showTorqvoiceBranding: false,
+  showAbcontrolBranding: false,
   publicToken: 'pub-tok-legacy',
   orgId: 'org-1',
   hasExistingQuoteRequest: false,

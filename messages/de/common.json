@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Anmelden",
     "save": "Speichern",
@@ -57,7 +57,7 @@
     "backToDashboard": "Zurück zum Dashboard"
   },
   "updateBanner": {
-    "updated": "Torqvoice wurde auf {version} aktualisiert",
+    "updated": "abcontrol wurde auf {version} aktualisiert",
     "whatsNew": "Neuigkeiten ansehen",
     "dismiss": "Schließen"
   },
@@ -83,8 +83,8 @@
       "down": "Nein, nicht das, was ich erwartet habe",
       "askUp": "Was gefällt Ihnen daran? (optional)",
       "askDown": "Was hat nicht so funktioniert, wie Sie es erwartet haben?",
-      "privacyIdentified": "Wird mit Ihrer E-Mail-Adresse an das Torqvoice-Team gesendet, damit wir antworten können.",
-      "privacyAnonymous": "Wird ohne Ihren Namen und Ihre E-Mail-Adresse an das Torqvoice-Team gesendet.",
+      "privacyIdentified": "Wird mit Ihrer E-Mail-Adresse an das abcontrol-Team gesendet, damit wir antworten können.",
+      "privacyAnonymous": "Wird ohne Ihren Namen und Ihre E-Mail-Adresse an das abcontrol-Team gesendet.",
       "skip": "Überspringen",
       "send": "Senden",
       "thanks": "Danke, Ihr Kommentar wurde gesendet.",
@@ -114,7 +114,7 @@
     "installOwn": "Eigene Instanz installieren",
     "install": "Installieren",
     "installApp": "App installieren",
-    "installTorqvoice": "Torqvoice installieren",
+    "installAbcontrol": "abcontrol installieren",
     "dismiss": "Schließen",
     "useCamera": "Kamera verwenden",
     "enterManually": "Manuell eingeben",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "Die Kamera braucht HTTPS",
-        "body": "Browser erlauben die Kamera nur über eine sichere Verbindung, und diese Seite läuft über HTTP ({host}). Öffnen Sie Torqvoice über HTTPS, um zu scannen, oder geben Sie den Code unten ein."
+        "body": "Browser erlauben die Kamera nur über eine sichere Verbindung, und diese Seite läuft über HTTP ({host}). Öffnen Sie abcontrol über HTTPS, um zu scannen, oder geben Sie den Code unten ein."
       },
       "notFound": {
         "title": "Keine Kamera gefunden",
@@ -149,8 +149,8 @@
     "title": "Upgrade, um weiterzumachen",
     "maxCustomers": "Ihr Tarif umfasst bis zu {limit} Kunden, und diese Zahl ist erreicht. Mit einem Upgrade legen Sie so viele an, wie Sie brauchen.",
     "maxUsers": "Ihr Tarif umfasst {limit, plural, one {ein Teammitglied} other {# Teammitglieder}}. Mit einem Upgrade laden Sie weitere Personen ein.",
-    "maxPlatformMail": "Ihr Tarif versendet bis zu {limit} E-Mails pro Tag über die Torqvoice-Adresse, und die heutigen sind aufgebraucht. Upgraden Sie, um so viele zu senden, wie Sie brauchen, oder senden Sie den Rest morgen.",
-    "maxPlatformSms": "Ihr Tarif versendet bis zu {limit} SMS pro Tag über die Torqvoice-Nummer, und die heutigen sind aufgebraucht. Upgraden Sie für ein höheres Limit, verbinden Sie Ihren eigenen SMS-Anbieter, um ohne Limit zu senden, oder senden Sie den Rest morgen.",
+    "maxPlatformMail": "Ihr Tarif versendet bis zu {limit} E-Mails pro Tag über die abcontrol-Adresse, und die heutigen sind aufgebraucht. Upgraden Sie, um so viele zu senden, wie Sie brauchen, oder senden Sie den Rest morgen.",
+    "maxPlatformSms": "Ihr Tarif versendet bis zu {limit} SMS pro Tag über die abcontrol-Nummer, und die heutigen sind aufgebraucht. Upgraden Sie für ein höheres Limit, verbinden Sie Ihren eigenen SMS-Anbieter, um ohne Limit zu senden, oder senden Sie den Rest morgen.",
     "generic": "Diese Funktion ist in Ihrem aktuellen Tarif nicht enthalten.",
     "featureNotIncluded": "{feature} ist in Ihrem aktuellen Tarif nicht enthalten.",
     "notNow": "Später"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "Die Kamera braucht HTTPS",
-      "body": "Browser erlauben die Kamera nur über eine sichere Verbindung, und diese Seite läuft über HTTP ({host}). Öffnen Sie Torqvoice über HTTPS, oder laden Sie stattdessen eine Datei hoch."
+      "body": "Browser erlauben die Kamera nur über eine sichere Verbindung, und diese Seite läuft über HTTP ({host}). Öffnen Sie abcontrol über HTTPS, oder laden Sie stattdessen eine Datei hoch."
     },
     "notFound": {
       "title": "Keine Kamera gefunden",
@@ -248,7 +248,7 @@
     "signIn": "Anmelden"
   },
   "connectionLost": {
-    "title": "Torqvoice ist nicht erreichbar",
+    "title": "abcontrol ist nicht erreichbar",
     "description": "Ihre letzte Änderung wurde möglicherweise nicht gespeichert. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
   },
   "sendDocument": {

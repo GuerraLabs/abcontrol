@@ -10,7 +10,7 @@
     "orgNumberValid": "Derīgs. Jūsu Peppol ID ir {peppolId}.",
     "orgNumberInvalid": "Šis nav derīgs organizācijas numurs valstī {country}.",
     "orgNumberShared": "Tas pats numurs tiek drukāts uz jūsu rēķiniem (Iestatījumi, Uzņēmums).",
-    "countryUnsupported": "E-rēķinus vēl nevar sūtīt no valsts {country}. Torqvoice sūta no Norvēģijas, Zviedrijas, Dānijas, Beļģijas un Nīderlandes.",
+    "countryUnsupported": "E-rēķinus vēl nevar sūtīt no valsts {country}. abcontrol sūta no Norvēģijas, Zviedrijas, Dānijas, Beļģijas un Nīderlandes.",
     "vatNumber": "PVN numurs",
     "vatNumberDerived": "Jūs piemērojat PVN (Iestatījumi, Nodokļi), tāpēc tas tiek norādīts katrā e-rēķinā.",
     "vatNumberTyped": "Ar valsts prefiksu, piemēram, {example}.",

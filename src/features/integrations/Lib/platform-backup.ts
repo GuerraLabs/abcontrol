@@ -12,7 +12,7 @@ import { workshopTimeZone } from '@/lib/workshop-timezone'
 import { platformBackupFrequency } from '@/lib/cron/backup-runs'
 
 /**
- * What the Backups by Torqvoice card on Settings, Data shows: where the
+ * What the Backups by abcontrol card on Settings, Data shows: where the
  * schedule stands, the restore points in the repository (stored after each
  * run, so the page never opens the repository), and the last runs. Null on a
  * server without platform backups, where the card does not exist.

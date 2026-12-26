@@ -1,5 +1,5 @@
 /**
- * The "Install Torqvoice" offer. It used to be a full-width bar pinned to the
+ * The "Install abcontrol" offer. It used to be a full-width bar pinned to the
  * bottom edge, which covered the sidebar foot with the account menu on a wide
  * screen and fought the phone tab bar for the same strip. It is now a floating
  * card lifted above the tab bar on a phone and kept to the bottom right

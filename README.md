@@ -1,11 +1,11 @@
 <br />
 <p align="center">
 	<a href="https://github.com/Torqvoice/torqvoice">
-		<img src="assets/logo/torqvoice_app_logo_padding.png" alt="Torqvoice Logo" width="120" height="120">
+		<img src="assets/logo/torqvoice_app_logo_padding.png" alt="abcontrol Logo" width="120" height="120">
 	</a>
 
    <p align="center">
-   	Torqvoice, modern workshop and service management.
+   	abcontrol, modern workshop and service management.
    	<br />
    	<br />
    	<a href="https://torqvoice.com/docs"><strong>Documentation</strong></a>
@@ -20,7 +20,7 @@
 </p>
 <br />
 
-Torqvoice is a self-hosted workshop management platform for automotive service businesses. It replaces scattered tools with one place to run customers, vehicles, work orders, quotes, invoicing and inventory.
+abcontrol is a self-hosted workshop management platform for automotive service businesses. It replaces scattered tools with one place to run customers, vehicles, work orders, quotes, invoicing and inventory.
 
 ## Documentation
 

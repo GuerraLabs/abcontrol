@@ -43,7 +43,7 @@
       "name": "Uzaicinājums komandai",
       "subject": "Uzaicinājums pievienoties komandai — {workshop_name}",
       "heading": "Pievienojieties komandai — {workshop_name}",
-      "intro": "Jūs esat uzaicināts pievienoties komandai ({workshop_name}) Torqvoice sistēmā. Jūsu loma: {role}.\n\nIzmantojiet zemāk esošo pogu, lai izveidotu kontu un pievienotos komandai.",
+      "intro": "Jūs esat uzaicināts pievienoties komandai ({workshop_name}) abcontrol sistēmā. Jūsu loma: {role}.\n\nIzmantojiet zemāk esošo pogu, lai izveidotu kontu un pievienotos komandai.",
       "button": "Pieņemt uzaicinājumu",
       "linkFallback": "Ja poga nedarbojas, iekopējiet šo saiti pārlūkprogrammā:\n{invite_link}",
       "outro": "Uzaicinājums ir spēkā līdz {invite_expires}. Ja to negaidījāt, varat šo e-pastu ignorēt."

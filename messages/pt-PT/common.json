@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Iniciar sessão",
     "save": "Guardar",
@@ -57,7 +57,7 @@
     "backToDashboard": "Voltar ao painel"
   },
   "updateBanner": {
-    "updated": "O Torqvoice foi atualizado para a versão {version}",
+    "updated": "O abcontrol foi atualizado para a versão {version}",
     "whatsNew": "Ver novidades",
     "dismiss": "Fechar"
   },
@@ -83,8 +83,8 @@
       "down": "Não, não era o que esperava",
       "askUp": "Do que gostou? (opcional)",
       "askDown": "O que não funcionou como esperava?",
-      "privacyIdentified": "Enviado à equipa da Torqvoice com o seu endereço de e-mail, para podermos responder.",
-      "privacyAnonymous": "Enviado à equipa da Torqvoice sem o seu nome nem endereço de e-mail.",
+      "privacyIdentified": "Enviado à equipa da abcontrol com o seu endereço de e-mail, para podermos responder.",
+      "privacyAnonymous": "Enviado à equipa da abcontrol sem o seu nome nem endereço de e-mail.",
       "skip": "Saltar",
       "send": "Enviar",
       "thanks": "Obrigado, o seu comentário foi enviado.",
@@ -114,7 +114,7 @@
     "installOwn": "Instale a sua",
     "install": "Instalar",
     "installApp": "Instalar aplicação",
-    "installTorqvoice": "Instalar o Torqvoice",
+    "installAbcontrol": "Instalar o abcontrol",
     "dismiss": "Fechar",
     "useCamera": "Usar a câmara",
     "enterManually": "Introduzir manualmente",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "A câmara precisa de HTTPS",
-        "body": "Os navegadores só permitem a câmara numa ligação segura, e esta página está em HTTP ({host}). Abra o Torqvoice por HTTPS para digitalizar, ou introduza o código abaixo."
+        "body": "Os navegadores só permitem a câmara numa ligação segura, e esta página está em HTTP ({host}). Abra o abcontrol por HTTPS para digitalizar, ou introduza o código abaixo."
       },
       "notFound": {
         "title": "Nenhuma câmara encontrada",
@@ -149,8 +149,8 @@
     "title": "Mude de plano para continuar",
     "maxCustomers": "O seu plano inclui até {limit} clientes e já atingiu esse número. Mude de plano para adicionar todos os clientes de que precisa.",
     "maxUsers": "O seu plano inclui {limit, plural, one {um membro da equipa} other {# membros da equipa}}. Mude de plano para convidar mais pessoas.",
-    "maxPlatformMail": "O seu plano envia até {limit} e-mails por dia a partir do endereço da Torqvoice, e os de hoje já foram utilizados. Atualize o plano para enviar quantos precisar ou envie os restantes amanhã.",
-    "maxPlatformSms": "O seu plano envia até {limit} SMS por dia a partir do número da Torqvoice, e os de hoje já foram utilizados. Atualize o plano para ter um limite maior, ligue o seu próprio fornecedor de SMS para enviar sem limite ou envie os restantes amanhã.",
+    "maxPlatformMail": "O seu plano envia até {limit} e-mails por dia a partir do endereço da abcontrol, e os de hoje já foram utilizados. Atualize o plano para enviar quantos precisar ou envie os restantes amanhã.",
+    "maxPlatformSms": "O seu plano envia até {limit} SMS por dia a partir do número da abcontrol, e os de hoje já foram utilizados. Atualize o plano para ter um limite maior, ligue o seu próprio fornecedor de SMS para enviar sem limite ou envie os restantes amanhã.",
     "generic": "Esta funcionalidade não está incluída no seu plano atual.",
     "featureNotIncluded": "{feature} não está incluído no seu plano atual.",
     "notNow": "Agora não"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "A câmara precisa de HTTPS",
-      "body": "Os navegadores só permitem a câmara numa ligação segura, e esta página está em HTTP ({host}). Abra o Torqvoice por HTTPS, ou carregue um ficheiro."
+      "body": "Os navegadores só permitem a câmara numa ligação segura, e esta página está em HTTP ({host}). Abra o abcontrol por HTTPS, ou carregue um ficheiro."
     },
     "notFound": {
       "title": "Nenhuma câmara encontrada",
@@ -248,7 +248,7 @@
     "signIn": "Iniciar sessão"
   },
   "connectionLost": {
-    "title": "Não foi possível contactar o Torqvoice",
+    "title": "Não foi possível contactar o abcontrol",
     "description": "A sua última alteração pode não ter sido guardada. Verifique a sua ligação e tente novamente."
   },
   "sendDocument": {

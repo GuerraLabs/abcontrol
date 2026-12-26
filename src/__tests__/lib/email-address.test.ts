@@ -36,8 +36,8 @@ describe('formatMailAddress', () => {
 
 describe('parseMailAddress', () => {
   it('reads both shapes a From address comes in', () => {
-    expect(parseMailAddress('Torqvoice <post@torqvoice.com>')).toEqual({
-      name: 'Torqvoice',
+    expect(parseMailAddress('abcontrol <post@torqvoice.com>')).toEqual({
+      name: 'abcontrol',
       email: 'post@torqvoice.com',
     })
     expect(parseMailAddress('"EF Moto" <post@torqvoice.com>')).toEqual({
@@ -51,7 +51,7 @@ describe('parseMailAddress', () => {
   })
 
   it('refuses what is not an address', () => {
-    expect(parseMailAddress('Torqvoice <not an address>')).toBeNull()
+    expect(parseMailAddress('abcontrol <not an address>')).toBeNull()
     expect(parseMailAddress('nope')).toBeNull()
     expect(parseMailAddress('')).toBeNull()
   })

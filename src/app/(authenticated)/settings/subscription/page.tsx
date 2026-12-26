@@ -2,10 +2,10 @@ import { getAuthContext } from '@/lib/get-auth-context'
 import { db } from '@/lib/db'
 import { redirect } from 'next/navigation'
 import { getFeatures, PLAN_FEATURES } from '@/lib/features'
-import { isCloudLinked } from '@/lib/torqvoice-com-link'
+import { isCloudLinked } from '@/lib/abcontrol-com-link'
 import { SubscriptionSettings } from '@/features/subscription/Components/subscription-settings'
 import { countCustomersTowardLimit } from '@/lib/customer-limit'
-import { fetchBillingPrices, isTorqvoiceComBillingConfigured } from '@/lib/torqvoice-com'
+import { fetchBillingPrices, isAbcontrolComBillingConfigured } from '@/lib/abcontrol-com'
 import { platformAiIncludedInEnterprise } from '@/lib/platform-ai'
 import { settingsPageTitle } from '@/lib/page-title'
 import { currentPlan } from '@/features/subscription/Lib/currentPlan'
@@ -68,7 +68,7 @@ export default async function SubscriptionPage({
       planInterval={subscription?.plan.interval ?? 'year'}
       hasStripeCustomer={!!subscription?.stripeCustomerId}
       justPurchased={justPurchased}
-      accountLinkAvailable={isTorqvoiceComBillingConfigured()}
+      accountLinkAvailable={isAbcontrolComBillingConfigured()}
       usage={{ customers: customerCount, members: memberCount }}
       features={features}
       prices={prices}

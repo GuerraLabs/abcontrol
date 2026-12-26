@@ -64,7 +64,7 @@ jobs:
           INBOUND_MAIL_BUCKET: ${{ secrets.CLOUD_INBOUND_MAIL_BUCKET }}
           INBOUND_MAIL_REGION: ${{ secrets.CLOUD_INBOUND_MAIL_REGION }}
           INBOUND_MAIL_TOPIC_ARN: ${{ secrets.CLOUD_INBOUND_MAIL_TOPIC_ARN }}
-          # Backups by Torqvoice: one restic repository per Pro workshop in a bucket of ours.
+          # Backups by abcontrol: one restic repository per Pro workshop in a bucket of ours.
           # Endpoint, bucket, access key, secret key and master key go together, or the schedule
           # stays off. The master key derives every repository password: keep it in the DR vault.
           # Region is optional and defaults to auto, right for Cloudflare R2; set it for a
@@ -106,7 +106,7 @@ jobs:
           # so it talks to tripletex.no.
           TRIPLETEX_INTEGRATION_CLIENT_ID: ${{ secrets.CLOUD_TRIPLETEX_INTEGRATION_CLIENT_ID }}
           TRIPLETEX_INTEGRATION_CLIENT_SECRET: ${{ secrets.CLOUD_TRIPLETEX_INTEGRATION_CLIENT_SECRET }}
-          # Torqvoice Codes, the fault code service, run beside the app. The address
+          # abcontrol Codes, the fault code service, run beside the app. The address
           # is the service's on the server's Docker network (http://torqvoice-codes:8090
           # when it joins the proxy network), and the key is one key with read:codes,
           # read:fixes and write:fixes (sharing fixes needs the last two), minted

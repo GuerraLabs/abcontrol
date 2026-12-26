@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Ingen tid registrert i denne perioden",
-      "body": "Teknikere stempler inn fra Torqvoice Technicians-appen eller fra Mine aktive jobber på dashbordet. Oppføringer vises her i det øyeblikket en klokke starter.",
+      "body": "Teknikere stempler inn fra abcontrol Technicians-appen eller fra Mine aktive jobber på dashbordet. Oppføringer vises her i det øyeblikket en klokke starter.",
       "noTechnicians": "Ingen på laget er satt opp som tekniker ennå. Koble teammedlemmer til teknikere under Innstillinger, Team.",
       "teamLink": "Åpne teaminnstillinger"
     },

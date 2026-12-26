@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Binnenkort: {title}",
     "emailSubject": "Binnenkort: {title}, {when}",
-    "emailFooter": "Je hebt deze melding ingesteld in de werkplaatskalender in Torqvoice.",
+    "emailFooter": "Je hebt deze melding ingesteld in de werkplaatskalender in abcontrol.",
     "customerSubject": "Uw afspraak bij {workshop}",
     "customerBody": "Hallo {name}, graag herinneren we u aan uw afspraak bij {workshop} op {when}. Tot dan!"
   }

@@ -145,7 +145,7 @@ export function BrandingCard({
               value={name}
               onChange={(event) => setName(event.target.value)}
               maxLength={BRANDING_APP_NAME_MAX_LENGTH}
-              placeholder="TorqVoice"
+              placeholder="abcontrol"
               className="sm:max-w-xs"
             />
             <Button onClick={saveName} disabled={isPending || unchanged}>

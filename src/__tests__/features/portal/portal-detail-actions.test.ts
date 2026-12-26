@@ -135,7 +135,7 @@ vi.mock('@/features/signatures/Lib/memberSignature.server', () => ({
   documentSigner: async () => ({ name: '' }),
 }))
 vi.mock('@/lib/features', () => ({ getFeatures: async () => ({ brandingRemoved: true }) }))
-vi.mock('@/lib/torqvoice-branding', () => ({ getTorqvoiceLogoDataUri: async () => undefined }))
+vi.mock('@/lib/abcontrol-branding', () => ({ getAbcontrolLogoDataUri: async () => undefined }))
 vi.mock('@/features/invoice-designer/Pdf/buildQuotePrint', () => ({
   buildQuotePrintSpec: () => ({ pages: [] }),
   quoteSupplierFrom: () => ({}),

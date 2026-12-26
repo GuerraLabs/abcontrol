@@ -463,7 +463,7 @@ describe('payments', () => {
       Account: { AccountID: 'card-acc' },
       Date: '2026-11-05',
       Amount: 362.99,
-      Reference: 'Torqvoice card',
+      Reference: 'abcontrol card',
     })
   })
 

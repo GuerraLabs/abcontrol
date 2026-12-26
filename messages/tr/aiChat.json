@@ -57,5 +57,27 @@
     "questionTooBig": "Bu soru, bugünden kalan yapay zekâ hakkından fazlasını gerektiriyor. Daha kısa bir soru sorun veya kendi yapay zekâ sağlayıcınızı bağlayın.",
     "chatTooBigPaused": "Bu sohbet, plana dahil yapay zekâdan şimdilik kalandan fazlasını gerektiriyor. Yeni bir sohbet başlatın veya kendi yapay zekâ sağlayıcınızı bağlayın.",
     "questionTooBigPaused": "Bu soru, plana dahil yapay zekâdan şimdilik kalandan fazlasını gerektiriyor. Daha kısa bir soru sorun veya kendi yapay zekâ sağlayıcınızı bağlayın."
+  },
+  "inventoryBot": {
+    "title": "Stok botu",
+    "subtitle": "Test sohbeti, salt okunur",
+    "typing": "Yazıyor...",
+    "reset": "Sohbeti temizle",
+    "intro": "Parçaları WhatsApp'ta soracağınız gibi sorun. Bot bu servisin stokunu okur ve hiçbir şeyi değiştirmez.",
+    "suggestion1": "Fren balatamız var mı?",
+    "suggestion2": "Hangi parçalar azalıyor?",
+    "suggestion3": "Yağ filtreleri nerede?",
+    "placeholder": "Bir mesaj yazın",
+    "send": "Gönder",
+    "error": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+    "noAnswer": "Bot yanıt vermedi. Başka bir şekilde sormayı deneyin.",
+    "cutShort": "Yukarıdaki yanıt yarıda kesildi.",
+    "noSearch": "Stokta arama yapmadan yanıtladı",
+    "allParts": "Tüm parçalar",
+    "lowStock": "düşük stok",
+    "found": "bulunan: {count}",
+    "usage": "{model} · {seconds} s · {input} token giriş, {output} çıkış",
+    "notConnected": "Botu kullanmak için kendi Ollama sunucunuz veya Anthropic gibi bir yapay zeka sağlayıcısı bağlayın ve bir model seçin.",
+    "connect": "Entegrasyonları aç"
   }
 }

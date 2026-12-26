@@ -1,7 +1,7 @@
 {
   "page": {
     "featureName": "SMS Mesajları",
-    "featureDescription": "Müşterilerinizle doğrudan Torqvoice üzerinden SMS mesajları gönderin ve alın.",
+    "featureDescription": "Müşterilerinizle doğrudan abcontrol üzerinden SMS mesajları gönderin ve alın.",
     "tabs": {
       "inbox": "Gelen kutusu",
       "scheduled": "Planlanmış",
@@ -48,7 +48,7 @@
     "deleteError": "Mesaj silinemedi",
     "sendError": "SMS gönderilemedi",
     "sendMessage": "Mesaj gönder",
-    "sharedNumber": "Paylaşılan bir Torqvoice numarasından gönderildi, günde en fazla {limit} SMS. Uzun bir SMS birden fazla sayılır. Bu numaraya gelen yanıtlar size ulaşmaz. Çift yönlü mesajlaşma için Ayarlar'dan kendi SMS sağlayıcınızı bağlayın."
+    "sharedNumber": "Paylaşılan bir abcontrol numarasından gönderildi, günde en fazla {limit} SMS. Uzun bir SMS birden fazla sayılır. Bu numaraya gelen yanıtlar size ulaşmaz. Çift yönlü mesajlaşma için Ayarlar'dan kendi SMS sağlayıcınızı bağlayın."
   },
   "sendDialog": {
     "send": "{label} gönder",
@@ -78,7 +78,7 @@
     "templates": "Şablonlar"
   },
   "errors": {
-    "countryNotAvailable": "Bu ülkeye Torqvoice numarasından SMS gönderilemiyor. Bu müşteriye SMS göndermek için Ayarlar'dan kendi SMS sağlayıcınızı bağlayın.",
+    "countryNotAvailable": "Bu ülkeye abcontrol numarasından SMS gönderilemiyor. Bu müşteriye SMS göndermek için Ayarlar'dan kendi SMS sağlayıcınızı bağlayın.",
     "countryNotAllowedOwn": "Twilio hesabınız bu ülkeye SMS gönderilmesine izin vermiyor. Twilio'da Geo permissions altından ülkeyi etkinleştirin, ardından tekrar gönderin."
   }
 }

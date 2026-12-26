@@ -9,7 +9,7 @@ import type { ConnectorManifest } from '@/features/integrations/Lib/types'
  * setting (picked by itself when only one was connected). Everything else a
  * bookkeeper decides lives in the settings: the status and number an invoice
  * gets, its reference, branding and tracking, the account and tax rate for
- * each kind of line, whether Xero or Torqvoice sends it to the customer, and
+ * each kind of line, whether Xero or abcontrol sends it to the customer, and
  * which bank or clearing account each kind of payment lands in.
  *
  * Apps created since 2 March 2026 get granular scopes only; offline_access
@@ -100,7 +100,7 @@ export const manifest: ConnectorManifest = {
       help: 'invoiceNumbersHelp',
       default: 'torqvoice',
       options: [
-        { value: 'torqvoice', label: 'invoiceNumbersTorqvoice' },
+        { value: 'torqvoice', label: 'invoiceNumbersAbcontrol' },
         { value: 'xero', label: 'invoiceNumbersXero' },
       ],
       showWhen: { key: 'pushInvoices', equals: true },

@@ -17,7 +17,7 @@ export const sendTestEmail: MessagingSendTest = async (
 ) => {
   await sendMailThroughConnection(connectorId, credentials, settings, {
     to: to.email,
-    subject: 'Email Test - Torqvoice',
+    subject: 'Email Test - abcontrol',
     html: `
       <div style="font-family: sans-serif; max-width: 480px; margin: 0 auto;">
         <h2>Email Configuration Test</h2>

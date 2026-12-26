@@ -43,7 +43,7 @@
     "inYourWorkshop": "Jūsu darbnīcā",
     "noJobs": "Jūsu darbnīcā vēl nav nolasīts neviens darbs ar šo kodu.",
     "resolved": "Novērsts",
-    "notConnected": "Savienojiet Torqvoice Codes, lai redzētu, ko kodi nozīmē.",
+    "notConnected": "Savienojiet abcontrol Codes, lai redzētu, ko kodi nozīmē.",
     "connect": "Savienot",
     "serviceDown": "Nozīme pašlaik nav pieejama. Jūsu darbi ir zemāk.",
     "pendingCheck": "Līdz teksta pārbaudei tiek rādīts tikai nosaukums.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Dalieties ar savu risinājumu",
-    "description": "Pastāstiet citām darbnīcām, kas novērsa {code}. Torqvoice darbinieks pārbauda katru risinājumu, pirms to redz citi.",
+    "description": "Pastāstiet citām darbnīcām, kas novērsa {code}. abcontrol darbinieks pārbauda katru risinājumu, pirms to redz citi.",
     "yourFixes": "Jūsu risinājumi kodam {code}",
     "whatFixedIt": "Kas to novērsa",
     "placeholder": "Nolūzis vads pie aizmugurējā O2 sensora spraudņa aiz ātrumkārbas. Salabots, kods notīrīts pēc brauciena.",
@@ -130,10 +130,10 @@
       "demo": "Risinājumu kopīgošana demonstrācijā ir izslēgta."
     },
     "invite": "Novērsāt {code}? Pastāstiet citām darbnīcām, kas palīdzēja.",
-    "inviteHint": "Savos vārdos, ja ir, ar dažām fotogrāfijām. Torqvoice darbinieks pārbauda katru risinājumu, pirms to redz citas darbnīcas.",
+    "inviteHint": "Savos vārdos, ja ir, ar dažām fotogrāfijām. abcontrol darbinieks pārbauda katru risinājumu, pirms to redz citas darbnīcas.",
     "start": "Dalieties ar savu risinājumu",
     "dialogTitle": "Dalīties ar risinājumu kodam {code}",
-    "dialogDescription": "Citas darbnīcas to redzēs, kad Torqvoice darbinieks to būs pārbaudījis.",
+    "dialogDescription": "Citas darbnīcas to redzēs, kad abcontrol darbinieks to būs pārbaudījis.",
     "characters": "{count} / {max}",
     "writingHint": "Kas bija nepareizi, kā to atradāt un kas palīdzēja. Detaļu numuri un rādījumi citiem palīdz visvairāk.",
     "dropHere": "vai ievelciet tās šeit",
@@ -204,7 +204,7 @@
     "lookupLabel": "Kods vai vārdi",
     "lookupPlaceholder": "P0420 vai lean bank 1",
     "lookup": "Meklēt",
-    "cloudOnly": "Kļūdu kodu nozīmes nāk no Torqvoice Codes, kas ir daļa no Torqvoice Cloud. Kodi, ko jūsu darbnīca ir nolasījusi, šeit tiek rādīti jebkurā gadījumā.",
+    "cloudOnly": "Kļūdu kodu nozīmes nāk no abcontrol Codes, kas ir daļa no abcontrol Cloud. Kodi, ko jūsu darbnīca ir nolasījusi, šeit tiek rādīti jebkurā gadījumā.",
     "results": "Kodi, kas atbilst „{query}“",
     "noResults": "Neviens kods neatbilst „{query}“",
     "recent": "Nesen nolasīti jūsu darbnīcā",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Meklēt risinājumu tiešsaistē",
-    "invite": "Meklējam ražotāju dokumentos, servisa biļetenos un darbnīcu forumos kodam {code}. Tiek saglabāta tikai konkrēta atbilde ar avotiem, un Torqvoice darbinieks to pārbauda.",
+    "invite": "Meklējam ražotāju dokumentos, servisa biļetenos un darbnīcu forumos kodam {code}. Tiek saglabāta tikai konkrēta atbilde ar avotiem, un abcontrol darbinieks to pārbauda.",
     "button": "Meklēt risinājumu",
     "working": "Meklē {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Pārbaudīt vēlreiz",
     "title": "Atrastais risinājums",
     "pending": "Gaida, kamēr darbinieks to pārbaudīs",
-    "published": "Pārbaudījis Torqvoice",
+    "published": "Pārbaudījis abcontrol",
     "pendingHint": "Atrasts ar MI no zemāk norādītajiem avotiem. Pirms detaļu nomaiņas salīdziniet ar automašīnu.",
     "sources": "Avoti",
     "helpfulQuestion": "Vai tas novērsa problēmu?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Signālformu pašlaik nevarēja atsaukt. Mēģiniet vēlreiz pēc brīža.",
     "shareDialog": {
       "title": "Kopīgot signālformu kodam {code}",
-      "description": "Citas darbnīcas to redzēs, kad Torqvoice darbinieks to būs pārbaudījis.",
+      "description": "Citas darbnīcas to redzēs, kad abcontrol darbinieks to būs pārbaudījis.",
       "meaningHint": "Šis kods citās vadības vienībās nozīmē ko citu. Jūsu signālforma tiek kopīgota tikai šai nozīmei.",
       "kind": "Ko tā parāda?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Palīdzēt uzlabot",
     "title": "Palīdziet mums uzlabot kļūdu kodus",
-    "description": "Zināt, kur ir publicēti ražotāja pašu kodi, pamanījāt kļūdu vai jums ir ideja? Pastāstiet mums. Tas nonāk tieši pie Torqvoice komandas.",
+    "description": "Zināt, kur ir publicēti ražotāja pašu kodi, pamanījāt kļūdu vai jums ir ideja? Pastāstiet mums. Tas nonāk tieši pie abcontrol komandas.",
     "topic": "Par ko tas ir? (nav obligāti)",
     "topics": {
       "makes": "Kodi, kas mums trūkst",
@@ -489,7 +489,7 @@
     "replyHint": "Atbildam uz e-pastu jūsu kontā.",
     "cancel": "Atcelt",
     "send": "Nosūtīt",
-    "sent": "Paldies. Jūsu ziņojums ir ceļā uz Torqvoice komandu.",
+    "sent": "Paldies. Jūsu ziņojums ir ceļā uz abcontrol komandu.",
     "errors": {
       "failed": "Jūsu ziņojumu pašlaik nevarēja nosūtīt. Mēģiniet vēlreiz pēc brīža.",
       "limited": "Jūs jau esat nosūtījis vairākus ziņojumus. Mēģiniet vēlreiz pēc stundas."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importēt",
     "title": "Importēt kļūdu kodus",
-    "description": "Pievienojiet ražotāja pašu kodus vai vairāk informācijas par mums jau esošajiem kodiem. Torqvoice darbinieks pārbauda katru kodu, pirms to redz kāda darbnīca.",
+    "description": "Pievienojiet ražotāja pašu kodus vai vairāk informācijas par mums jau esošajiem kodiem. abcontrol darbinieks pārbauda katru kodu, pirms to redz kāda darbnīca.",
     "yours": "Jūsu importi",
     "codes": "{count, plural, one {# kods} other {# kodi}}",
     "status": {

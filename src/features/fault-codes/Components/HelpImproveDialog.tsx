@@ -39,7 +39,7 @@ function linkHosts(text: string): string[] {
 /**
  * "Help us improve" for fault codes: where a make's codes are published, a meaning that is
  * wrong, a link worth reading, or an idea, written or pasted in a few words and mailed to the
- * Torqvoice team. A topic is a tap and optional; the code on screen goes with it unless taken
+ * abcontrol team. A topic is a tap and optional; the code on screen goes with it unless taken
  * off. What was written stays when the dialog is closed, until it is sent.
  */
 export function HelpImproveDialog({

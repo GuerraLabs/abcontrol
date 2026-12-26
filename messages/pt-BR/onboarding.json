@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Esta instalação já tem sua oficina",
-    "description": "O Torqvoice aqui roda uma oficina, e ela já foi configurada. Para trabalhar nela, peça ao proprietário que convide {email} em Configurações, depois Equipe.",
+    "description": "O abcontrol aqui roda uma oficina, e ela já foi configurada. Para trabalhar nela, peça ao proprietário que convide {email} em Configurações, depois Equipe.",
     "signOut": "Sair"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Idioma",
       "languageBoth": "Suas telas e as faturas, orçamentos e e-mails dos seus clientes usam esse idioma.",
       "languageFromCountry": "Sugerido para {country}. Suas telas e as faturas, orçamentos e e-mails dos seus clientes usam esse idioma.",
-      "languageMissing": "O Torqvoice ainda não está disponível em {language}, então o inglês é sugerido para {country}. Escolha outro idioma se preferir.",
+      "languageMissing": "O abcontrol ainda não está disponível em {language}, então o inglês é sugerido para {country}. Escolha outro idioma se preferir.",
       "languageScreensOnly": "Usado nas suas telas.",
       "customerLanguageDifferent": "Usar outro idioma para os clientes",
       "customerLanguageSame": "Igual ao meu ({language})",
@@ -191,7 +191,7 @@
       "yes": "Sim",
       "no": "Não",
       "rate": "Alíquota padrão",
-      "rateHint": "Digitada por você. O Torqvoice nunca adivinha uma alíquota; confira com o seu contador.",
+      "rateHint": "Digitada por você. O abcontrol nunca adivinha uma alíquota; confira com o seu contador.",
       "rateInvalid": "Digite uma alíquota entre 0 e 100.",
       "name": "Nome nas faturas",
       "namePlaceholder": "Imposto",
@@ -246,7 +246,7 @@
       "customerAddress": "Rua das Flores, 12, São Paulo",
       "laborLine": "Troca de óleo e revisão",
       "partLine": "Filtro de óleo",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Óleo do motor 5W-30",
       "part3": "Filtro de ar",
       "part4": "Palhetas do limpador",

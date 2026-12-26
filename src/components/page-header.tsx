@@ -213,6 +213,7 @@ const breadcrumbMap: Record<string, BreadcrumbSegment[]> = {
   ],
   '/settings/customer-portal': [{ key: 'settings', href: '/settings' }, { key: 'customerPortal' }],
   '/ai': [{ key: 'aiAssistant' }],
+  '/ai/inventory-bot': [{ key: 'inventoryBot' }],
   '/audit-log': [{ key: 'auditLog' }],
   '/observations': [{ key: 'observations' }],
   '/fault-codes': [{ key: 'faultCodes' }],

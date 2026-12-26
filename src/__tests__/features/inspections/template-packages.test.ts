@@ -57,7 +57,7 @@ describe('package format', () => {
     expect(parsed.contents).toHaveLength(1)
   })
 
-  it('says plainly when a package is from a newer Torqvoice', () => {
+  it('says plainly when a package is from a newer abcontrol', () => {
     // Rather than failing as a list of unrecognised fields.
     expect(() =>
       parsePackage({ ...packageFor(TEMPLATE), formatVersion: PACKAGE_FORMAT_VERSION + 1 })
@@ -77,9 +77,9 @@ describe('package format', () => {
 
   it('builds a filename that survives a downloads folder', () => {
     expect(packageFileName({ name: 'Norway — EU-kontroll' })).toBe(
-      'torqvoice-norway-eu-kontroll.json'
+      'abcontrol-norway-eu-kontroll.json'
     )
-    expect(packageFileName({ name: '///' })).toBe('torqvoice-template.json')
+    expect(packageFileName({ name: '///' })).toBe('abcontrol-template.json')
   })
 })
 

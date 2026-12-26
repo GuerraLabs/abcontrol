@@ -346,7 +346,7 @@ export async function sendOrgSms(
         if (error instanceof SmsCountryRefusedError) {
           error.platform = true
           error.message =
-            'Texts to this country are not available from the Torqvoice number. ' +
+            'Texts to this country are not available from the abcontrol number. ' +
             'Connect your own SMS provider to text this customer.'
         }
         throw error

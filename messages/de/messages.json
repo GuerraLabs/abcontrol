@@ -1,7 +1,7 @@
 {
   "page": {
     "featureName": "SMS-Nachrichten",
-    "featureDescription": "Senden und empfangen Sie SMS-Nachrichten mit Ihren Kunden direkt über Torqvoice.",
+    "featureDescription": "Senden und empfangen Sie SMS-Nachrichten mit Ihren Kunden direkt über abcontrol.",
     "tabs": {
       "inbox": "Posteingang",
       "scheduled": "Geplant",
@@ -48,7 +48,7 @@
     "deleteError": "Nachricht konnte nicht gelöscht werden",
     "sendError": "SMS konnte nicht gesendet werden",
     "sendMessage": "Nachricht senden",
-    "sharedNumber": "Gesendet von einer gemeinsam genutzten Torqvoice-Nummer, bis zu {limit} SMS pro Tag. Eine lange SMS zählt als mehrere. Antworten darauf erreichen Sie nicht. Verbinden Sie in den Einstellungen Ihren eigenen SMS-Anbieter, um SMS in beide Richtungen auszutauschen."
+    "sharedNumber": "Gesendet von einer gemeinsam genutzten abcontrol-Nummer, bis zu {limit} SMS pro Tag. Eine lange SMS zählt als mehrere. Antworten darauf erreichen Sie nicht. Verbinden Sie in den Einstellungen Ihren eigenen SMS-Anbieter, um SMS in beide Richtungen auszutauschen."
   },
   "sendDialog": {
     "send": "{label} senden",
@@ -78,7 +78,7 @@
     "templates": "Vorlagen"
   },
   "errors": {
-    "countryNotAvailable": "SMS in dieses Land können nicht über die Torqvoice-Nummer gesendet werden. Verbinden Sie in den Einstellungen Ihren eigenen SMS-Anbieter, um diesem Kunden eine SMS zu senden.",
+    "countryNotAvailable": "SMS in dieses Land können nicht über die abcontrol-Nummer gesendet werden. Verbinden Sie in den Einstellungen Ihren eigenen SMS-Anbieter, um diesem Kunden eine SMS zu senden.",
     "countryNotAllowedOwn": "Ihr Twilio-Konto erlaubt keine SMS in dieses Land. Aktivieren Sie das Land in Twilio unter Geo permissions und senden Sie dann erneut."
   }
 }

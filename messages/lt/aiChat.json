@@ -57,5 +57,27 @@
     "questionTooBig": "Šiam klausimui reikia daugiau, nei liko šiandienos DI. Užduokite trumpesnį klausimą arba prijunkite savo DI paslaugų teikėją.",
     "chatTooBigPaused": "Šiam pokalbiui reikia daugiau, nei šiuo metu liko į planą įtraukto DI. Pradėkite naują pokalbį arba prijunkite savo DI paslaugų teikėją.",
     "questionTooBigPaused": "Šiam klausimui reikia daugiau, nei šiuo metu liko į planą įtraukto DI. Užduokite trumpesnį klausimą arba prijunkite savo DI paslaugų teikėją."
+  },
+  "inventoryBot": {
+    "title": "Sandėlio botas",
+    "subtitle": "Bandomasis pokalbis, tik skaitymas",
+    "typing": "Rašo...",
+    "reset": "Išvalyti pokalbį",
+    "intro": "Klauskite apie dalis taip, kaip klaustumėte „WhatsApp“. Botas skaito šio serviso sandėlį ir nieko nekeičia.",
+    "suggestion1": "Ar turime stabdžių kaladėlių?",
+    "suggestion2": "Kurios dalys baigiasi?",
+    "suggestion3": "Kur yra alyvos filtrai?",
+    "placeholder": "Rašykite žinutę",
+    "send": "Siųsti",
+    "error": "Įvyko klaida. Bandykite dar kartą.",
+    "noAnswer": "Botas neatsakė. Pabandykite paklausti kitaip.",
+    "cutShort": "Aukščiau esantis atsakymas buvo nutrauktas.",
+    "noSearch": "Atsakyta neieškant sandėlyje",
+    "allParts": "Visos dalys",
+    "lowStock": "mažas likutis",
+    "found": "rasta: {count}",
+    "usage": "{model} · {seconds} s · žetonai: {input} įvesties, {output} išvesties",
+    "notConnected": "Prijunkite DI teikėją, pvz., savo „Ollama“ serverį arba „Anthropic“, ir pasirinkite modelį, kad galėtumėte naudoti botą.",
+    "connect": "Atidaryti integracijas"
   }
 }

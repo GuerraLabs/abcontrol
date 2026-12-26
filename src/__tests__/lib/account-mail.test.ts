@@ -20,11 +20,11 @@ describe('renderAccountMail', () => {
   it('wraps the mail in the shared shell', () => {
     const html = mail.html
     expect(html).toContain('max-width: 560px')
-    expect(html).toContain('>Torqvoice</td>')
+    expect(html).toContain('>abcontrol</td>')
     expect(html).toContain('<h1 style=')
     expect(html).toContain('>Reset your password</h1>')
     expect(html).toContain(
-      'You are receiving this because this is the address on your Torqvoice account: a@b.test'
+      'You are receiving this because this is the address on your abcontrol account: a@b.test'
     )
     expect(html.indexOf('<h1')).toBeLessThan(html.indexOf('Hi Kari'))
   })
@@ -67,7 +67,7 @@ describe('renderAccountMail', () => {
         '',
         "If you didn't ask for this, ignore it.",
         '',
-        'Torqvoice',
+        'abcontrol',
       ].join('\n')
     )
   })

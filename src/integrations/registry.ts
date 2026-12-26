@@ -40,7 +40,7 @@ import { manifest as speechToText } from './speech-to-text/manifest'
 import { manifest as stripe } from './stripe/manifest'
 import { manifest as telegram } from './telegram/manifest'
 import { manifest as telnyxSms } from './telnyx-sms/manifest'
-import { manifest as torqvoiceCodes } from './torqvoice-codes/manifest'
+import { manifest as abcontrolCodes } from './torqvoice-codes/manifest'
 import { manifest as twilioSms } from './twilio-sms/manifest'
 import { manifest as vegvesen } from './vegvesen/manifest'
 import { manifest as vipps } from './vipps/manifest'
@@ -69,7 +69,7 @@ const ALL_ENTRIES: readonly RegistryEntry[] = [
   { manifest: regcheck, load: () => import('./regcheck/server') },
   { manifest: nhtsa, load: () => import('./nhtsa/server') },
   { manifest: openLaborProject, load: () => import('./openlaborproject/server') },
-  { manifest: torqvoiceCodes, load: () => import('./torqvoice-codes/server') },
+  { manifest: abcontrolCodes, load: () => import('./torqvoice-codes/server') },
   { manifest: twilioSms, load: () => import('./twilio-sms/server') },
   { manifest: vonageSms, load: () => import('./vonage-sms/server') },
   { manifest: telnyxSms, load: () => import('./telnyx-sms/server') },
@@ -137,7 +137,7 @@ function forThisInstall(manifest: ConnectorManifest): ConnectorManifest {
 }
 
 /**
- * A key the server holds for every workshop, for a service Torqvoice pays
+ * A key the server holds for every workshop, for a service abcontrol pays
  * for on their behalf. While its variable is set the workshop's own key is
  * optional: left empty, the server's is used. A field marked
  * `hiddenWhenServerKey` goes altogether, so the server's key is the only one.

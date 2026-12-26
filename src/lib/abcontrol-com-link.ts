@@ -1,4 +1,4 @@
-import { billingRequest, isTorqvoiceComBillingConfigured, TorqvoiceComError } from './torqvoice-com'
+import { billingRequest, isAbcontrolComBillingConfigured, AbcontrolComError } from './abcontrol-com'
 
 /**
  * Whether this app is the one torqvoice.com bills for.
@@ -40,7 +40,7 @@ async function ask(): Promise<Answer> {
     return result.linked === true ? 'yes' : 'no'
   } catch (error) {
     const refused =
-      error instanceof TorqvoiceComError &&
+      error instanceof AbcontrolComError &&
       (error.upstreamStatus === 401 || error.upstreamStatus === 403)
     if (refused) {
       console.error(
@@ -74,7 +74,7 @@ function refresh(now: number): Promise<boolean> {
 }
 
 export async function isCloudLinked(now = Date.now()): Promise<boolean> {
-  if (!isTorqvoiceComBillingConfigured()) return false
+  if (!isAbcontrolComBillingConfigured()) return false
 
   if (!state) return refresh(now)
 

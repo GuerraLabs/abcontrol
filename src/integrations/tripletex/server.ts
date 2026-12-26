@@ -199,7 +199,7 @@ async function createSession(apiToken: string): Promise<string> {
   if (isCompanyApiToken(apiToken)) {
     if (isCloudInstance()) {
       throw new Error(
-        "This is a company API key, which Tripletex allows only for an integration of your own. Create a user key for Torqvoice instead: in Tripletex, the person's «API-tilgang» tab, «Ny nøkkel»."
+        "This is a company API key, which Tripletex allows only for an integration of your own. Create a user key for abcontrol instead: in Tripletex, the person's «API-tilgang» tab, «Ny nøkkel»."
       )
     }
     res = await fetch(`${API}/token/session/:createFromRefreshToken`, {
@@ -632,7 +632,7 @@ async function retireInvoice(
     await creditInvoice(
       ctx,
       remote,
-      why === 'cancelled' ? 'Cancelled in Torqvoice' : 'Deleted in Torqvoice'
+      why === 'cancelled' ? 'Cancelled in abcontrol' : 'Deleted in abcontrol'
     )
     await ctx.links.remove(INVOICE_ENTITY, serviceRecordId)
     return { summary: `invoice ${number} credited` }
@@ -738,7 +738,7 @@ async function loadPdf(ctx: ConnectorContext, inv: AccountingInvoice) {
 }
 
 /**
- * A new invoice in Tripletex, booked and never sent from there: Torqvoice
+ * A new invoice in Tripletex, booked and never sent from there: abcontrol
  * delivers the invoice itself, by email or EHF, and a second copy from
  * Tripletex would reach the customer, or their books, twice.
  */
@@ -889,7 +889,7 @@ async function existingInvoice(
   for (const c of candidates) {
     if (c.isCreditNote || c.isCredited) continue
     if (bookedTotals(c)?.gross !== billed.gross) continue
-    if (!(c.invoiceComment ?? '').startsWith(`Torqvoice ${inv.invoiceNumber}`)) continue
+    if (!(c.invoiceComment ?? '').startsWith(`abcontrol ${inv.invoiceNumber}`)) continue
     if (await ctx.links.byRemoteId(INVOICE_ENTITY, String(c.id))) continue
     return { kind: 'ours', remote: c }
   }
@@ -995,7 +995,7 @@ async function pushInvoice(ctx: ConnectorContext, serviceRecordId: string): Prom
           }
           action = 'left as it is in Tripletex, has payments'
         } else if (settings.tripletexNumbers) {
-          await creditInvoice(ctx, remote, 'Changed in Torqvoice')
+          await creditInvoice(ctx, remote, 'Changed in abcontrol')
           await ctx.links.remove(INVOICE_ENTITY, serviceRecordId)
           link = null
           action = 'credited and entered again'

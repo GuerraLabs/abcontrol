@@ -286,7 +286,7 @@ describe('QuickBooks: pushing an invoice', () => {
       PrimaryEmailAddr: { Address: 'anna@example.com' },
       PrimaryPhone: { FreeFormNumber: '+44 20 7946 0958' },
       BillAddr: { Line1: '1 High Street', Line2: 'London' },
-      Notes: 'Torqvoice customer C-0042',
+      Notes: 'abcontrol customer C-0042',
       Taxable: true,
     })
 
@@ -328,7 +328,7 @@ describe('QuickBooks: pushing an invoice', () => {
           },
         },
       ],
-      PrivateNote: 'Torqvoice https://shop.example.com/vehicles/veh1/service/svc1',
+      PrivateNote: 'abcontrol https://shop.example.com/vehicles/veh1/service/svc1',
       BillEmail: { Address: 'anna@example.com' },
       GlobalTaxCalculation: 'TaxExcluded',
     })
@@ -510,7 +510,7 @@ describe('QuickBooks: pushing an invoice', () => {
           return {
             QueryResponse: {
               Invoice: [
-                { Id: '77', SyncToken: '1', DocNumber: 'INV-1001', PrivateNote: 'Torqvoice x' },
+                { Id: '77', SyncToken: '1', DocNumber: 'INV-1001', PrivateNote: 'abcontrol x' },
               ],
             },
           }
@@ -541,7 +541,7 @@ describe('QuickBooks: pushing an invoice', () => {
           return {
             QueryResponse: {
               Invoice: [
-                { Id: '77', SyncToken: '1', DocNumber: 'INV-1001', PrivateNote: 'Torqvoice x' },
+                { Id: '77', SyncToken: '1', DocNumber: 'INV-1001', PrivateNote: 'abcontrol x' },
               ],
             },
           }
@@ -602,7 +602,7 @@ describe('QuickBooks: pushing an invoice', () => {
           return {
             QueryResponse: {
               Invoice: [
-                { Id: '77', SyncToken: '1', DocNumber: 'INV-1001', PrivateNote: 'Torqvoice x' },
+                { Id: '77', SyncToken: '1', DocNumber: 'INV-1001', PrivateNote: 'abcontrol x' },
               ],
             },
           }
@@ -948,7 +948,7 @@ describe('QuickBooks: pushing an invoice', () => {
     expect(t.state.walkInCustomerId).toBe('58')
     const inv = t.calls.find((c) => c.method === 'POST' && c.path.endsWith('/invoice'))
     expect((inv?.body?.Line as unknown[]).length).toBe(2)
-    expect(inv?.body?.PrivateNote).toBe('Torqvoice https://shop.example.com/sales/svc1')
+    expect(inv?.body?.PrivateNote).toBe('abcontrol https://shop.example.com/sales/svc1')
   })
 
   it('creates a Labour item under the income account when none is chosen', async () => {
@@ -1032,7 +1032,7 @@ describe('QuickBooks: payments', () => {
       TotalAmt: 360,
       TxnDate: '2026-09-05',
       PaymentRefNum: 'pi_123',
-      PrivateNote: 'Torqvoice payment, card. via stripe',
+      PrivateNote: 'abcontrol payment, card. via stripe',
       DepositToAccountRef: { value: '35' },
       Line: [{ Amount: 360, LinkedTxn: [{ TxnId: '100', TxnType: 'Invoice' }] }],
     })

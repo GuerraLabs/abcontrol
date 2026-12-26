@@ -43,7 +43,7 @@
     "inYourWorkshop": "Dans votre atelier",
     "noJobs": "Pas encore lu sur un travail de votre atelier.",
     "resolved": "Résolu",
-    "notConnected": "Connectez Torqvoice Codes pour voir ce que signifient les codes.",
+    "notConnected": "Connectez abcontrol Codes pour voir ce que signifient les codes.",
     "connect": "Connecter",
     "serviceDown": "La signification est indisponible pour le moment. Vos travaux figurent ci-dessous.",
     "pendingCheck": "Seul le titre est affiché tant que le texte n'a pas été vérifié.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Partagez votre solution",
-    "description": "Dites aux autres ateliers ce qui a résolu {code}. Une personne chez Torqvoice vérifie chaque solution avant que d'autres la voient.",
+    "description": "Dites aux autres ateliers ce qui a résolu {code}. Une personne chez abcontrol vérifie chaque solution avant que d'autres la voient.",
     "yourFixes": "Vos solutions pour {code}",
     "whatFixedIt": "Ce qui a résolu le problème",
     "placeholder": "Fil frotté au connecteur de la sonde lambda arrière, derrière la boîte de vitesses. Réparé, code effacé après un essai routier.",
@@ -130,10 +130,10 @@
       "demo": "Le partage de solutions est désactivé dans la démo."
     },
     "invite": "Vous avez résolu {code} ? Dites aux autres garages ce qui a marché.",
-    "inviteHint": "Avec vos propres mots et, si vous en avez, quelques photos. Une personne chez Torqvoice vérifie chaque solution avant que d’autres garages la voient.",
+    "inviteHint": "Avec vos propres mots et, si vous en avez, quelques photos. Une personne chez abcontrol vérifie chaque solution avant que d’autres garages la voient.",
     "start": "Partager votre solution",
     "dialogTitle": "Partager votre solution pour {code}",
-    "dialogDescription": "Les autres garages la verront une fois qu’une personne chez Torqvoice l’aura vérifiée.",
+    "dialogDescription": "Les autres garages la verront une fois qu’une personne chez abcontrol l’aura vérifiée.",
     "characters": "{count} / {max}",
     "writingHint": "Ce qui n’allait pas, comment vous l’avez trouvé et ce qui l’a résolu. Les références de pièces et les mesures aident le plus les autres.",
     "dropHere": "ou déposez-les ici",
@@ -204,7 +204,7 @@
     "lookupLabel": "Code ou mots",
     "lookupPlaceholder": "P0420 ou pauvre rangée 1",
     "lookup": "Rechercher",
-    "cloudOnly": "Les significations des codes défaut proviennent de Torqvoice Codes, qui fait partie de Torqvoice Cloud. Les codes lus par votre atelier s'affichent ici dans tous les cas.",
+    "cloudOnly": "Les significations des codes défaut proviennent de abcontrol Codes, qui fait partie de abcontrol Cloud. Les codes lus par votre atelier s'affichent ici dans tous les cas.",
     "results": "Codes correspondant à « {query} »",
     "noResults": "Aucun code ne correspond à « {query} »",
     "recent": "Lus récemment dans votre atelier",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Rechercher une solution en ligne",
-    "invite": "Nous cherchons {code} dans la documentation constructeur, les notes techniques et les forums d’ateliers. Seule une réponse précise et sourcée est gardée, et une personne de Torqvoice la vérifie.",
+    "invite": "Nous cherchons {code} dans la documentation constructeur, les notes techniques et les forums d’ateliers. Seule une réponse précise et sourcée est gardée, et une personne de abcontrol la vérifie.",
     "button": "Rechercher une solution",
     "working": "Recherche sur {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Vérifier à nouveau",
     "title": "Solution recherchée",
     "pending": "En attente de vérification par une personne",
-    "published": "Vérifié par Torqvoice",
+    "published": "Vérifié par abcontrol",
     "pendingHint": "Trouvé par l’IA à partir des sources ci-dessous. Vérifiez sur le véhicule avant de remplacer des pièces.",
     "sources": "Sources",
     "helpfulQuestion": "Est-ce que ça a résolu le problème ?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "L'oscillogramme n'a pas pu être retiré pour le moment. Réessayez dans un instant.",
     "shareDialog": {
       "title": "Partager un oscillogramme pour {code}",
-      "description": "Les autres ateliers le voient dès qu'une personne chez Torqvoice l'a vérifié.",
+      "description": "Les autres ateliers le voient dès qu'une personne chez abcontrol l'a vérifié.",
       "meaningHint": "Ce code a un autre sens dans d'autres calculateurs. Votre oscillogramme est partagé pour ce sens uniquement.",
       "kind": "Que montre-t-il ?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Aidez-nous à progresser",
     "title": "Aidez-nous à améliorer les codes défaut",
-    "description": "Vous savez où une marque publie ses propres codes, vous avez repéré une erreur ou vous avez une idée ? Dites-le-nous. Le message va directement à l'équipe Torqvoice.",
+    "description": "Vous savez où une marque publie ses propres codes, vous avez repéré une erreur ou vous avez une idée ? Dites-le-nous. Le message va directement à l'équipe abcontrol.",
     "topic": "De quoi s'agit-il ? (facultatif)",
     "topics": {
       "makes": "Codes qui manquent",
@@ -489,7 +489,7 @@
     "replyHint": "Nous répondons à l'e-mail de votre compte.",
     "cancel": "Annuler",
     "send": "Envoyer",
-    "sent": "Merci. Votre message est en route vers l'équipe Torqvoice.",
+    "sent": "Merci. Votre message est en route vers l'équipe abcontrol.",
     "errors": {
       "failed": "Votre message n'a pas pu être envoyé pour le moment. Réessayez dans un instant.",
       "limited": "Vous avez déjà envoyé plusieurs messages. Réessayez dans une heure."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importer",
     "title": "Importer des codes défaut",
-    "description": "Ajoutez les codes propres à une marque, ou plus d'informations sur des codes que nous avons. Une personne chez Torqvoice vérifie chaque code avant qu'un atelier ne le voie.",
+    "description": "Ajoutez les codes propres à une marque, ou plus d'informations sur des codes que nous avons. Une personne chez abcontrol vérifie chaque code avant qu'un atelier ne le voie.",
     "yours": "Vos imports",
     "codes": "{count, plural, one {# code} other {# codes}}",
     "status": {

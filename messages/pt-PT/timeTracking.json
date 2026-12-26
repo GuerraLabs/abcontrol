@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Nenhum tempo registado neste período",
-      "body": "Os técnicos registam a entrada na aplicação Torqvoice Technicians ou em Os meus trabalhos ativos no painel. Os registos aparecem aqui assim que um relógio é iniciado.",
+      "body": "Os técnicos registam a entrada na aplicação abcontrol Technicians ou em Os meus trabalhos ativos no painel. Os registos aparecem aqui assim que um relógio é iniciado.",
       "noTechnicians": "Ainda ninguém da equipa está configurado como técnico. Associe membros da equipa a técnicos em Definições, Equipa.",
       "teamLink": "Abrir definições da equipa"
     },

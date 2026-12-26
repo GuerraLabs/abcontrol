@@ -60,6 +60,7 @@
     "allReminders": "All Reminders",
     "auditLog": "Audit Log",
     "aiAssistant": "AI Assistant",
+    "inventoryBot": "Inventory bot",
     "observations": "Observations",
     "tireHotel": "Tire Hotel",
     "allTireSets": "All Tire Sets",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Your license expires tomorrow.",
   "licenseExpiresDays": "Your license expires in {days} days.",
   "licenseRenew": "Renew",
-  "licenseUnverifiedDays": "Your license could not be verified. Torqvoice branding returns in {days} days unless this server can reach torqvoice.com.",
-  "licenseUnverifiedNow": "Your license could not be verified and Torqvoice branding has returned.",
+  "licenseUnverifiedDays": "Your license could not be verified. abcontrol branding returns in {days} days unless this server can reach torqvoice.com.",
+  "licenseUnverifiedNow": "Your license could not be verified and abcontrol branding has returned.",
   "licenseVerify": "Verify",
   "sidebar": {
     "expandMenu": "Expand menu",

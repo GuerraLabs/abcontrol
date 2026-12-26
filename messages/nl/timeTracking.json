@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Geen tijd geklokt in deze periode",
-      "body": "Monteurs klokken in vanuit de Torqvoice Technicians-app of via Mijn actieve klussen op het dashboard. Registraties verschijnen hier zodra een klok start.",
+      "body": "Monteurs klokken in vanuit de abcontrol Technicians-app of via Mijn actieve klussen op het dashboard. Registraties verschijnen hier zodra een klok start.",
       "noTechnicians": "Nog niemand in het team is ingesteld als monteur. Koppel teamleden aan monteurs onder Instellingen, Team.",
       "teamLink": "Teaminstellingen openen"
     },

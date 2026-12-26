@@ -8,7 +8,7 @@ vi.mock('@/lib/cloud-instance', () => ({
 
 vi.mock('@/lib/db', () => ({ db: {} }))
 
-import { isCloudLinked, resetCloudLinkForTests } from '@/lib/torqvoice-com-link'
+import { isCloudLinked, resetCloudLinkForTests } from '@/lib/abcontrol-com-link'
 
 const T0 = 1_700_000_000_000
 

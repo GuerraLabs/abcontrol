@@ -31,7 +31,7 @@ export interface ImportPreset {
 export const IMPORT_PRESETS: readonly ImportPreset[] = [
   {
     id: 'torqvoice-template',
-    name: 'Torqvoice template',
+    name: 'abcontrol template',
     entity: 'customers',
     signature: ['customername', 'email', 'phone'],
     headerMap: {

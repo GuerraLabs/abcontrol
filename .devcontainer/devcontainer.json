@@ -1,5 +1,5 @@
 {
-  "name": "Torqvoice",
+  "name": "abcontrol",
   "dockerComposeFile": "docker-compose.yml",
   "service": "app",
   "workspaceFolder": "/workspace",

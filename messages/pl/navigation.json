@@ -60,6 +60,7 @@
     "allReminders": "Wszystkie przypomnienia",
     "auditLog": "Dziennik audytu",
     "aiAssistant": "Asystent AI",
+    "inventoryBot": "Bot magazynowy",
     "observations": "Obserwacje",
     "tireHotel": "Hotel opon",
     "allTireSets": "Wszystkie komplety",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Twoja licencja wygasa jutro.",
   "licenseExpiresDays": "Twoja licencja wygasa za {days} dni.",
   "licenseRenew": "Odnów",
-  "licenseUnverifiedDays": "Nie udało się zweryfikować licencji. Oznaczenie Torqvoice wróci za {days} dni, jeśli ten serwer nie połączy się z torqvoice.com.",
-  "licenseUnverifiedNow": "Nie udało się zweryfikować licencji i oznaczenie Torqvoice wróciło.",
+  "licenseUnverifiedDays": "Nie udało się zweryfikować licencji. Oznaczenie abcontrol wróci za {days} dni, jeśli ten serwer nie połączy się z torqvoice.com.",
+  "licenseUnverifiedNow": "Nie udało się zweryfikować licencji i oznaczenie abcontrol wróciło.",
   "licenseVerify": "Zweryfikuj",
   "sidebar": {
     "expandMenu": "Rozwiń menu",

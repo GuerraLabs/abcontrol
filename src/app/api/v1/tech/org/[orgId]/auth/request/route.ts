@@ -163,7 +163,7 @@ async function deliver(
         to: email,
         // The code in the subject, so it is readable from the notification
         // without opening anything.
-        subject: `${code} is your Torqvoice Tech sign-in code`,
+        subject: `${code} is your abcontrol Tech sign-in code`,
         html: emailBody(code, workshop),
       })
     } else {
@@ -184,7 +184,7 @@ async function deliver(
 function emailBody(code: string, workshop: string): string {
   return [
     '<div style="font-family:system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.5">',
-    `<p>Your Torqvoice Tech sign-in code for <strong>${escapeHtml(workshop)}</strong>:</p>`,
+    `<p>Your abcontrol Tech sign-in code for <strong>${escapeHtml(workshop)}</strong>:</p>`,
     `<p style="font-size:30px;font-weight:600;letter-spacing:6px;margin:20px 0">${code}</p>`,
     '<p>It expires in five minutes and can be used once.</p>',
     '<p style="color:#666;font-size:13px">If you did not ask for this, you can ignore it.</p>',

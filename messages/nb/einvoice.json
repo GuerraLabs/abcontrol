@@ -10,7 +10,7 @@
     "orgNumberValid": "Gyldig. Peppol-ID-en din er {peppolId}.",
     "orgNumberInvalid": "Dette er ikke et gyldig organisasjonsnummer i {country}.",
     "orgNumberShared": "Det samme nummeret står på fakturaene dine (Innstillinger, Bedrift).",
-    "countryUnsupported": "E-faktura kan ikke sendes fra {country} ennå. Torqvoice sender fra Norge, Sverige, Danmark, Belgia og Nederland.",
+    "countryUnsupported": "E-faktura kan ikke sendes fra {country} ennå. abcontrol sender fra Norge, Sverige, Danmark, Belgia og Nederland.",
     "vatNumber": "MVA-nummer",
     "vatNumberDerived": "Du tar merverdiavgift (Innstillinger, Avgift), så dette står på hver e-faktura.",
     "vatNumberTyped": "Med landsprefiks, for eksempel {example}.",

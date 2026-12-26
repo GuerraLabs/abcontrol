@@ -10,14 +10,14 @@ vi.mock('@/lib/db', () => ({
   },
 }))
 
-vi.mock('@/lib/torqvoice-com', async () => {
-  const actual = await vi.importActual<typeof import('@/lib/torqvoice-com')>('@/lib/torqvoice-com')
+vi.mock('@/lib/abcontrol-com', async () => {
+  const actual = await vi.importActual<typeof import('@/lib/abcontrol-com')>('@/lib/abcontrol-com')
   return { ...actual, billingRequest: vi.fn() }
 })
 
 import { getAuthContext } from '@/lib/get-auth-context'
 import { db } from '@/lib/db'
-import { billingRequest, TorqvoiceComError } from '@/lib/torqvoice-com'
+import { billingRequest, AbcontrolComError } from '@/lib/abcontrol-com'
 import { POST } from '@/app/api/protected/subscription/upgrade-preview/route'
 
 const mockGetAuthContext = vi.mocked(getAuthContext)
@@ -75,7 +75,7 @@ describe('POST /api/protected/subscription/upgrade-preview', () => {
       stripeCustomerId: 'cus_123',
       status: 'active',
     } as never)
-    mockBillingRequest.mockRejectedValue(new TorqvoiceComError('Subscription is not active', 400))
+    mockBillingRequest.mockRejectedValue(new AbcontrolComError('Subscription is not active', 400))
 
     const res = await POST()
     expect(res.status).toBe(400)

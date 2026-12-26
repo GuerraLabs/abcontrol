@@ -16,7 +16,7 @@ describe('newDeviceMail', () => {
 
   it('puts device, address and time in a card, not in a sentence', () => {
     expect(mail.paragraphs[0]).toBe(
-      'A device we have not seen before just signed in to your Torqvoice account.'
+      'A device we have not seen before just signed in to your abcontrol account.'
     )
     expect(mail.heading).toBe('New sign-in to your account')
     expect(mail.paragraphs[1]).toEqual({

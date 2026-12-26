@@ -14,7 +14,7 @@
     "availableDescription": "Ekleyebileceğiniz hizmetler. Her biri bir kez kurulur ve arka planda çalışır.",
     "allConnected": "Kullanılabilir tüm hizmetler bağlı.",
     "cloudOnly": "Yalnızca bulut",
-    "cloudOnlyHint": "Torqvoice Cloud'da kullanılabilir",
+    "cloudOnlyHint": "abcontrol Cloud'da kullanılabilir",
     "comingSoon": "Yakında",
     "comingSoonHint": "Henüz kullanılamıyor",
     "searchPlaceholder": "Entegrasyonlarda ara",
@@ -113,13 +113,13 @@
     "reconnect": "Yeniden bağlan",
     "disconnect": "Bağlantıyı kes",
     "disconnectTitle": "{name} bağlantısı kesilsin mi?",
-    "disconnectDescription": "Torqvoice hesabı unutur ve kullanmayı bırakır. {name} hizmetine zaten gönderilen veya orada saklanan hiçbir şeye dokunulmaz.",
-    "disconnectDescriptionCalendar": "Torqvoice hesabı unutur ve eşitlemeyi bırakır. {name} takvimine zaten eklenmiş iş emirleri orada kalır. O takvimden gösterilen dolu zaman Torqvoice takviminden kaldırılır.",
-    "disconnectDescriptionConferencing": "Torqvoice hesabı unutur ve toplantı oluşturmayı bırakır. Zaten oluşturulmuş toplantılar {name} içinde kalır, iş emirlerindeki bağlantılar korunur.",
-    "disconnectDescriptionAccounting": "Torqvoice hesabı unutur; göndermeyi ve okumayı bırakır. {name} içinde zaten bulunan faturalar, müşteriler ve ödemeler orada kalır.",
+    "disconnectDescription": "abcontrol hesabı unutur ve kullanmayı bırakır. {name} hizmetine zaten gönderilen veya orada saklanan hiçbir şeye dokunulmaz.",
+    "disconnectDescriptionCalendar": "abcontrol hesabı unutur ve eşitlemeyi bırakır. {name} takvimine zaten eklenmiş iş emirleri orada kalır. O takvimden gösterilen dolu zaman abcontrol takviminden kaldırılır.",
+    "disconnectDescriptionConferencing": "abcontrol hesabı unutur ve toplantı oluşturmayı bırakır. Zaten oluşturulmuş toplantılar {name} içinde kalır, iş emirlerindeki bağlantılar korunur.",
+    "disconnectDescriptionAccounting": "abcontrol hesabı unutur; göndermeyi ve okumayı bırakır. {name} içinde zaten bulunan faturalar, müşteriler ve ödemeler orada kalır.",
     "removeSetup": "Kaldır",
     "removeSetupTitle": "{name} kaldırılsın mı?",
-    "removeSetupDescription": "Henüz hiçbir şey bağlı değil. Torqvoice girilenleri unutur ve {name} kullanılabilir hizmetler listesine geri döner.",
+    "removeSetupDescription": "Henüz hiçbir şey bağlı değil. abcontrol girilenleri unutur ve {name} kullanılabilir hizmetler listesine geri döner.",
     "removeSetupDone": "{name} kaldırıldı",
     "removeSetupHint": "Devam etmeyecek misiniz? Kaldırın, hizmet aşağıdaki listeye geri döner.",
     "disconnected": "Bağlantı kesildi",
@@ -157,7 +157,7 @@
     "inboundUrl": "Gelen webhook URL'si",
     "inboundHintSecret": "Bu URL'yi sağlayıcının gelen mesaj ayarlarına yapıştırın. Atölyenizi tanımlayan bir sır içerdiği için gizli tutun.",
     "inboundHintMeta": "Bu URL'yi, yukarıda girdiğiniz doğrulama tokeniyle birlikte Meta uygulamanızda geri çağırma URL'si olarak yapıştırın ve mesajlara abone olun.",
-    "inboundHintStripe": "Bu URL'yi Stripe panelinde ekleyin: Workbench'i, ardından Webhooks'u açın, Create an event destination'ı seçin ve checkout.session.completed olayına abone olun. Stripe daha sonra bu uç nokta için bir imza sırrı gösterir; her bildirimin imzasıyla doğrulanması için onu buradaki imza sırrı alanına yapıştırın. O zamana kadar Torqvoice her bildirimi, ödemeyi Stripe'a sorarak doğrular.",
+    "inboundHintStripe": "Bu URL'yi Stripe panelinde ekleyin: Workbench'i, ardından Webhooks'u açın, Create an event destination'ı seçin ve checkout.session.completed olayına abone olun. Stripe daha sonra bu uç nokta için bir imza sırrı gösterir; her bildirimin imzasıyla doğrulanması için onu buradaki imza sırrı alanına yapıştırın. O zamana kadar abcontrol her bildirimi, ödemeyi Stripe'a sorarak doğrular.",
     "inboundHintVipps": "Bu URL'yi Vipps MobilePay portalında geri çağırma URL'si olarak girin. Vipps ayrıca yayımlanmış satış koşulları ister; bunlar Ayarlar, Ödeme altında ayarlanır.",
     "inboundHintPaypal": "Bu URL'yi PayPal geliştirici panelinde Webhooks altında PAYMENT.CAPTURE.COMPLETED olayına abone olarak ekleyin.",
     "inboundHintPaystack": "Bu URL'yi Paystack panelinde Settings, API Keys & Webhooks altında Webhook URL olarak yapıştırın. Paystack test modu için bir, canlı mod için bir adres tutar; anahtarınızın ait olduğu modda ayarlayın.",
@@ -186,14 +186,14 @@
     },
     "supersedes": "{next} bağlandığında {current} bağlantısı kesilir. Aynı anda yalnızca biri geçerli olabilir; {next} devreye girdiği anda {current} kullanılmayı bırakır.",
     "platformHandlesBackupsTitle": "Yedekleme zaten dahil",
-    "platformHandlesBackups": "Torqvoice bu atölyeyi zaten her saat yedekliyor ve geri yükleme noktalarını 30 gün saklıyor. Torqvoice olmadan da okunabilen, size ait bir kopya da istiyorsanız bir bucket bağlayın.",
+    "platformHandlesBackups": "abcontrol bu atölyeyi zaten her saat yedekliyor ve geri yükleme noktalarını 30 gün saklıyor. abcontrol olmadan da okunabilen, size ait bir kopya da istiyorsanız bir bucket bağlayın.",
     "platformHandlesBackupsLink": "Geri yükleme noktalarını görün",
     "batchRetried": "{count, plural, =0 {Yeniden denenecek bir şey yok} one {# iş yeniden kuyruğa alındı} other {# iş yeniden kuyruğa alındı}}",
     "advanced": "Gelişmiş",
     "generate": "Oluştur",
     "show": "Göster",
     "hide": "Gizle",
-    "generatedPasswordWarning": "Bu parolanın bir kopyasını bu sunucudan uzakta, güvenli bir yerde saklayın. Parola olmadan bu yedekleri kimse açamaz, Torqvoice bile.",
+    "generatedPasswordWarning": "Bu parolanın bir kopyasını bu sunucudan uzakta, güvenli bir yerde saklayın. Parola olmadan bu yedekleri kimse açamaz, abcontrol bile.",
     "backup": {
       "title": "Yedekler",
       "description": "Bu hedefe son başarılı yedeğin ne zaman alındığı, bir sonrakinin ne zaman çalışacağı ve son çalıştırmalar.",
@@ -314,7 +314,7 @@
     "exchange": "Sağlayıcı oturum açmayı reddetti. Uygulama kimlik bilgilerini kontrol edip yeniden deneyin.",
     "identify": "Bağlandı, ancak hesap okunamadı. Yeniden bağlanmayı deneyin.",
     "backupRunning": "Zaten çalışan bir yedekleme var.",
-    "restoreOwnerOnly": "Torqvoice Cloud'da bir yedeği yalnızca atölyenin sahibi geri yükleyebilir.",
+    "restoreOwnerOnly": "abcontrol Cloud'da bir yedeği yalnızca atölyenin sahibi geri yükleyebilir.",
     "restoreBusy": "Bu sunucuda zaten bir yedekleme veya geri yükleme çalışıyor. İşlem bitince yeniden deneyin."
   },
   "meeting": {
@@ -329,7 +329,7 @@
   },
   "connectors": {
     "google-calendar": {
-      "description": "Planlanmış iş emirlerini bir Google Calendar takvimine ekleyin, Google Meet bağlantısı ekleyin ve takvimin meşgul zamanlarını Torqvoice içinde görün.",
+      "description": "Planlanmış iş emirlerini bir Google Calendar takvimine ekleyin, Google Meet bağlantısı ekleyin ve takvimin meşgul zamanlarını abcontrol içinde görün.",
       "tenantHelp": "Google Cloud Console'da (APIs & Services → Credentials) bir OAuth istemcisi oluşturun, Google Calendar API'sini etkinleştirin, aşağıdaki yönlendirme URI'sini ekleyin ve istemci kimliği ile gizli anahtarı buraya yapıştırın.",
       "fields": {
         "clientId": "İstemci kimliği",
@@ -341,13 +341,13 @@
         "includeCustomer": "Etkinliğe müşterinin adını ve telefonunu ekle",
         "addConference": "Planlanan her iş emrine Google Meet toplantısı ekle",
         "addConferenceHelp": "Açık: takvime gönderilen her iş emri bir Google Meet toplantısı alır ve bağlantı iş emrinde görünür. Kapalı: tek bir iş emrine kendi sayfasından Google Meet toplantısı ekleyin. Her durumda müşteri bağlantıyı yalnızca siz gönderdiğinizde alır.",
-        "pullEnabled": "Bu takvimin meşgul zamanlarını Torqvoice takviminde göster",
+        "pullEnabled": "Bu takvimin meşgul zamanlarını abcontrol takviminde göster",
         "pullEnabledHelp": "Salt okunur. 15 dakikada bir yenilenir; bir hafta geriye ve iki ay ileriye."
       }
     },
     "microsoft-365": {
       "name": "Microsoft 365 Takvimi",
-      "description": "Planlanmış iş emirlerini bir Outlook takvimine ekleyin, Microsoft Teams bağlantısı ekleyin ve takvimin meşgul zamanlarını Torqvoice içinde görün.",
+      "description": "Planlanmış iş emirlerini bir Outlook takvimine ekleyin, Microsoft Teams bağlantısı ekleyin ve takvimin meşgul zamanlarını abcontrol içinde görün.",
       "tenantHelp": "Microsoft Entra'da (App registrations) bir uygulama kaydedin, kişisel ve iş hesaplarına izin verin, aşağıdaki yönlendirme URI'sini Web platformu olarak ekleyin, bir istemci gizli anahtarı oluşturun ve her ikisini buraya yapıştırın.",
       "fields": {
         "clientId": "Uygulama (istemci) kimliği",
@@ -359,7 +359,7 @@
         "includeCustomer": "Etkinliğe müşterinin adını ve telefonunu ekle",
         "addConference": "Planlanan her iş emrine Microsoft Teams toplantısı ekle",
         "addConferenceHelp": "Açık: takvime gönderilen her iş emri bir Microsoft Teams toplantısı alır ve bağlantı iş emrinde görünür. Kapalı: tek bir iş emrine kendi sayfasından Microsoft Teams toplantısı ekleyin. Her durumda müşteri bağlantıyı yalnızca siz gönderdiğinizde alır.",
-        "pullEnabled": "Bu takvimin meşgul zamanlarını Torqvoice takviminde göster",
+        "pullEnabled": "Bu takvimin meşgul zamanlarını abcontrol takviminde göster",
         "pullEnabledHelp": "Salt okunur. 15 dakikada bir yenilenir; bir hafta geriye ve iki ay ileriye."
       }
     },
@@ -659,7 +659,7 @@
       "description": "Servis açıklamaları, geçmiş özetleri, belge okuma ve asistan, OpenAI sohbet API'sini konuşan herhangi bir sunucu tarafından yanıtlanır: Ollama, Open WebUI, LocalAI, vLLM, LM Studio, LiteLLM ve benzerleri. Verileriniz kendi donanımınızda kalır.",
       "fields": {
         "baseUrl": "Temel URL",
-        "baseUrlHelp": "Sunucunun OpenAI tarzı API'sinin başladığı yer, yol dahil: Ollama, vLLM, LocalAI ve LM Studio için /v1, Open WebUI için /api. Torqvoice buna /models ve /chat/completions ekler.",
+        "baseUrlHelp": "Sunucunun OpenAI tarzı API'sinin başladığı yer, yol dahil: Ollama, vLLM, LocalAI ve LM Studio için /v1, Open WebUI için /api. abcontrol buna /models ve /chat/completions ekler.",
         "apiKey": "API anahtarı",
         "apiKeyHelp": "Yalnızca sunucu isterse. Ollama ve vLLM genellikle anahtarsız çalışır; Open WebUI anahtarı Ayarlar, Hesap altında verir."
       },
@@ -669,13 +669,13 @@
       }
     },
     "stripe": {
-      "description": "Fatura bağlantısından kendi Stripe hesabınıza kart ödemesi. Müşteri öder, Stripe Torqvoice'a bildirir ve fatura kendini ödendi olarak işaretler.",
+      "description": "Fatura bağlantısından kendi Stripe hesabınıza kart ödemesi. Müşteri öder, Stripe abcontrol'a bildirir ve fatura kendini ödendi olarak işaretler.",
       "fields": {
         "secretKey": "Gizli anahtar",
         "secretKeyHelp": "Stripe panelinde Developers, API keys altından. Test anahtarları gerçek hiçbir şeyi işlemez; önce onlarla bir ödeme deneyin, sonra canlı anahtarlara geçin.",
         "publishableKey": "Yayımlanabilir anahtar",
         "webhookSecret": "Webhook imza sırrı",
-        "webhookSecretHelp": "İsteğe bağlıdır ve bağlandıktan sonra da eklenebilir. Bu sayfadaki bildirim URL'si uç nokta olarak eklendiğinde Stripe bunu Reveal secret altında gösterir. Onunla her bildirim imzasıyla doğrulanır; onsuz Torqvoice bir ödemeyi kaydetmeden önce Stripe'a ödemeyi sorar."
+        "webhookSecretHelp": "İsteğe bağlıdır ve bağlandıktan sonra da eklenebilir. Bu sayfadaki bildirim URL'si uç nokta olarak eklendiğinde Stripe bunu Reveal secret altında gösterir. Onunla her bildirim imzasıyla doğrulanır; onsuz abcontrol bir ödemeyi kaydetmeden önce Stripe'a ödemeyi sorar."
       },
       "settings": {
         "enabled": "Fatura bağlantılarında sun",
@@ -750,24 +750,24 @@
         "partsItemIdHelp": "Boş bırakın; ilk seferde gelir hesabınızın altında Parts adlı bir kalem oluşturulur.",
         "taxAmounts": "Vergi tutarları",
         "taxAmountsHelp": "Faturadaki gibi, vergiyi müşterinin aldığı faturadaki haliyle gönderir; böylece iki sistem kuruşuna kadar uyuşur. QuickBooks hesaplasın, QuickBooks'un vergi kodunun oranını, ABD'de ise müşterinin adresini uygulamasına izin verir; toplamlar farklıysa günlük bildirir.",
-        "taxAmountsBilled": "Torqvoice faturasındaki gibi",
+        "taxAmountsBilled": "abcontrol faturasındaki gibi",
         "taxAmountsQuickbooks": "QuickBooks hesaplasın",
         "taxCodeId": "Vergili faturalar için vergi kodu",
-        "taxCodeIdHelp": "QuickBooks vergiyi bir vergi koduna işler. Torqvoice her fatura için oranı eşleşen kodu kendisi seçer; hiçbiri eşleşmezse bu kod kullanılır. ABD şirketi başka bir kod seçmediğiniz sürece TAX kullanır.",
+        "taxCodeIdHelp": "QuickBooks vergiyi bir vergi koduna işler. abcontrol her fatura için oranı eşleşen kodu kendisi seçer; hiçbiri eşleşmezse bu kod kullanılır. ABD şirketi başka bir kod seçmediğiniz sürece TAX kullanır.",
         "zeroTaxCodeId": "Vergisiz faturalar için vergi kodu",
         "zeroTaxCodeIdHelp": "Faturada vergi yoksa veya müşteri vergiden muafsa kullanılır. ABD şirketi başka bir kod seçmediğiniz sürece NON kullanır.",
         "pushPayments": "Ödemeleri QuickBooks'a kaydet",
         "depositAccountId": "Ödemeleri şuraya yatır",
         "depositAccountIdHelp": "Undeposited Funds kullanmak için boş bırakın.",
         "manualPaidAsPayment": "Fatura elle ödendi olarak işaretlendiğinde ödeme kaydet",
-        "manualPaidAsPaymentHelp": "Torqvoice'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, QuickBooks'ta hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
+        "manualPaidAsPaymentHelp": "abcontrol'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, QuickBooks'ta hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
         "pullPayments": "QuickBooks'ta kaydedilen ödemeleri geri al",
-        "pullPaymentsHelp": "Her 30 dakikada bir. QuickBooks'ta bir Torqvoice faturası için alınan ödeme burada faturaya kaydedilir."
+        "pullPaymentsHelp": "Her 30 dakikada bir. QuickBooks'ta bir abcontrol faturası için alınan ödeme burada faturaya kaydedilir."
       }
     },
     "xero": {
       "description": "Kesilen faturaları, müşterilerini ve ödemelerini Xero'ya gönderin ve orada kaydedilen ödemeleri geri alın.",
-      "tenantHelp": "developer.xero.com adresinde My Apps altında bir Web app oluşturun. Configuration sayfasında client id'yi kopyalayın, bir secret oluşturun ve aşağıdaki yönlendirme URI'sini ekleyin. Xero'da kaydedilen ödemelerin hemen gelmesi için uygulamanın Webhooks sayfasını açın, Torqvoice adresinizin sonuna /api/webhooks/xero ekleyip bunu adres olarak girin, Invoices ile Payments'ı işaretleyin ve webhook anahtarını aşağıya yazın.",
+      "tenantHelp": "developer.xero.com adresinde My Apps altında bir Web app oluşturun. Configuration sayfasında client id'yi kopyalayın, bir secret oluşturun ve aşağıdaki yönlendirme URI'sini ekleyin. Xero'da kaydedilen ödemelerin hemen gelmesi için uygulamanın Webhooks sayfasını açın, abcontrol adresinizin sonuna /api/webhooks/xero ekleyip bunu adres olarak girin, Invoices ile Payments'ı işaretleyin ve webhook anahtarını aşağıya yazın.",
       "fields": {
         "clientId": "İstemci kimliği",
         "clientSecret": "İstemci gizli anahtarı",
@@ -788,14 +788,14 @@
         "invoiceStatusSubmitted": "Onay bekliyor",
         "invoiceStatusDraft": "Taslak",
         "invoiceNumbers": "Fatura numaraları",
-        "invoiceNumbersHelp": "İki sistemin uyuşması için Torqvoice numarasını koruyun ya da Xero'nun faturayı kendi sırasıyla numaralandırmasına izin verin. Xero numaralandırmasında her faturayı yeniden bulmak için referans olarak Torqvoice fatura numarasını seçin.",
-        "invoiceNumbersTorqvoice": "Torqvoice numarasını kullan",
+        "invoiceNumbersHelp": "İki sistemin uyuşması için abcontrol numarasını koruyun ya da Xero'nun faturayı kendi sırasıyla numaralandırmasına izin verin. Xero numaralandırmasında her faturayı yeniden bulmak için referans olarak abcontrol fatura numarasını seçin.",
+        "invoiceNumbersAbcontrol": "abcontrol numarasını kullan",
         "invoiceNumbersXero": "Xero numaralandırsın",
         "reference": "Referans",
         "referenceHelp": "Faturanın Xero'daki Reference alanına yazılan bilgi; faturada ve oradaki listelerle aramalarda görünür.",
         "referenceVehicle": "Araç ve plaka",
         "referenceTitle": "İş başlığı",
-        "referenceInvoiceNumber": "Torqvoice fatura numarası",
+        "referenceInvoiceNumber": "abcontrol fatura numarası",
         "referenceCustomerReference": "İş emrindeki Referans / sipariş no (yoksa araç ve plaka)",
         "referenceNone": "Hiçbiri",
         "includeVehicle": "Aracı faturada belirt",
@@ -824,10 +824,10 @@
         "matchItemsByPartNumberHelp": "Numarası Xero'daki bir kalemin koduyla aynı olan parça o kalem olarak satılır; böylece Xero'da takip edilen stok düşer. Takip edilen bir kalemin eldeki miktarı yetmezse Xero faturayı reddeder.",
         "taxAmounts": "Vergi tutarları",
         "taxAmountsHelp": "Faturadaki gibi, her satırın vergisini müşterinin aldığı faturadaki haliyle gönderir; böylece iki sistem kuruşuna kadar uyuşur. Xero hesaplasın, Xero'nun her satırın vergi oranını uygulamasına izin verir; toplamlar farklıysa günlük bildirir.",
-        "taxAmountsBilled": "Torqvoice faturasındaki gibi",
+        "taxAmountsBilled": "abcontrol faturasındaki gibi",
         "taxAmountsXero": "Xero hesaplasın",
         "taxType": "Vergili satırlar için vergi oranı",
-        "taxTypeHelp": "Torqvoice, yüzdesi her faturayla eşleşen Xero vergi oranını seçer; örneğin GST on Income. Her zaman birini kullanmak için burada seçin.",
+        "taxTypeHelp": "abcontrol, yüzdesi her faturayla eşleşen Xero vergi oranını seçer; örneğin GST on Income. Her zaman birini kullanmak için burada seçin.",
         "zeroTaxType": "Vergisiz satırlar için vergi oranı",
         "zeroTaxTypeHelp": "Vergisiz satırlar ve vergiden muaf müşteriler için kullanılır. Kuruluşta hangisi varsa GST Free Income, Zero Rated veya No GST kullanmak için boş bırakın.",
         "tracking1": "İzleme seçeneği",
@@ -835,11 +835,11 @@
         "tracking2": "İkinci izleme seçeneği",
         "tracking2Help": "Kuruluşta iki izleme kategorisi varsa diğerinden bir seçenek.",
         "sendFromXero": "Faturayı müşteriye Xero'dan e-postayla gönder",
-        "sendFromXeroHelp": "Xero, faturanın kendi kopyasını Xero'da ayarlanmış çevrimiçi ödeme seçenekleriyle birlikte müşterinin e-postasına gönderir. Torqvoice faturayı zaten gönderiyorsa müşteri iki kez almasın diye bunu kapatın.",
+        "sendFromXeroHelp": "Xero, faturanın kendi kopyasını Xero'da ayarlanmış çevrimiçi ödeme seçenekleriyle birlikte müşterinin e-postasına gönderir. abcontrol faturayı zaten gönderiyorsa müşteri iki kez almasın diye bunu kapatın.",
         "markAsSent": "Faturaları Xero'da gönderildi olarak işaretle",
-        "markAsSentHelp": "Faturayı Torqvoice teslim eder; böylece Xero, birinin oradan göndermesini beklemek yerine onu gönderildi olarak gösterir. Onaylanmış faturalar için geçerlidir.",
+        "markAsSentHelp": "Faturayı abcontrol teslim eder; böylece Xero, birinin oradan göndermesini beklemek yerine onu gönderildi olarak gösterir. Onaylanmış faturalar için geçerlidir.",
         "attachPdf": "Fatura PDF'ini ekle",
-        "attachPdfHelp": "Müşterinin Torqvoice'tan aldığı fatura, Xero'daki faturaya eklenir.",
+        "attachPdfHelp": "Müşterinin abcontrol'tan aldığı fatura, Xero'daki faturaya eklenir.",
         "updateContacts": "Müşteri bilgilerini Xero'da güncel tut",
         "updateContactsHelp": "Burada bir müşterinin adında, e-postasında, telefonunda, adresinde veya vergi numarasında yapılan değişiklik Xero'daki kişisine kopyalanır. Kapalıysa kişiler yalnızca oluşturulur, sonra muhasebecinin bıraktığı gibi kalır.",
         "sameEmail": "Aynı e-postaya sahip müşteriler",
@@ -850,7 +850,7 @@
         "voidOnDeleteHelp": "Xero'da ödemesi olan bir fatura asla iptal edilmez; günlük, faturaya dokunulmadığını bildirir.",
         "pushPayments": "Ödemeleri Xero'ya kaydet",
         "paymentAccount": "Ödemeleri şuraya yatır",
-        "paymentAccountHelp": "Torqvoice'ta kaydedilen ödemelerin Xero'da yatırıldığı banka hesabı. İlk banka hesabını kullanmak için boş bırakın.",
+        "paymentAccountHelp": "abcontrol'ta kaydedilen ödemelerin Xero'da yatırıldığı banka hesabı. İlk banka hesabını kullanmak için boş bırakın.",
         "cashAccount": "Nakit ödemeleri şuraya yatır",
         "cardAccount": "Kart ödemelerini şuraya yatır",
         "transferAccount": "Havaleleri şuraya yatır",
@@ -858,9 +858,9 @@
         "methodAccountHelp": "Yukarıdaki hesabı kullanmak için boş bırakın.",
         "onlineAccountHelp": "Stripe, PayPal, Vipps ve diğer ödeme entegrasyonları üzerinden alınan ödemeler; genellikle bir ara hesap. Yukarıdaki hesabı kullanmak için boş bırakın.",
         "manualPaidAsPayment": "Fatura elle ödendi olarak işaretlendiğinde ödeme kaydet",
-        "manualPaidAsPaymentHelp": "Torqvoice'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Xero'da hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
+        "manualPaidAsPaymentHelp": "abcontrol'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Xero'da hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
         "pullPayments": "Xero'da kaydedilen ödemeleri geri al",
-        "pullPaymentsHelp": "Xero'da bir Torqvoice faturası için kaydedilen ödeme burada faturaya kaydedilir; webhook ile hemen, aksi halde 30 dakika içinde."
+        "pullPaymentsHelp": "Xero'da bir abcontrol faturası için kaydedilen ödeme burada faturaya kaydedilir; webhook ile hemen, aksi halde 30 dakika içinde."
       }
     },
     "zoho-books": {
@@ -883,14 +883,14 @@
         "invoiceStatusSent": "Gönderildi",
         "invoiceStatusDraft": "Taslak",
         "invoiceNumbers": "Fatura numaraları",
-        "invoiceNumbersHelp": "İki sistemin uyuşması için Torqvoice numarasını koruyun ya da Zoho Books'un faturayı kendi sırasıyla numaralandırmasına izin verin. Zoho numaralandırmasında her faturayı yeniden bulmak için referans olarak Torqvoice fatura numarasını seçin.",
-        "invoiceNumbersTorqvoice": "Torqvoice numarasını kullan",
+        "invoiceNumbersHelp": "İki sistemin uyuşması için abcontrol numarasını koruyun ya da Zoho Books'un faturayı kendi sırasıyla numaralandırmasına izin verin. Zoho numaralandırmasında her faturayı yeniden bulmak için referans olarak abcontrol fatura numarasını seçin.",
+        "invoiceNumbersAbcontrol": "abcontrol numarasını kullan",
         "invoiceNumbersZoho": "Zoho Books numaralandırsın",
         "reference": "Referans",
         "referenceHelp": "Faturanın Zoho Books'taki Reference# alanına yazılan bilgi; faturada ve oradaki listelerle aramalarda görünür.",
         "referenceVehicle": "Araç ve plaka",
         "referenceTitle": "İş başlığı",
-        "referenceInvoiceNumber": "Torqvoice fatura numarası",
+        "referenceInvoiceNumber": "abcontrol fatura numarası",
         "referenceCustomerReference": "İş emrindeki Referans / sipariş no (yoksa araç ve plaka)",
         "referenceNone": "Hiçbiri",
         "includeVehicle": "Aracı faturada belirt",
@@ -921,15 +921,15 @@
         "matchItemsByPartNumber": "Parçaları parça numarasına göre Zoho kalemleriyle eşleştir",
         "matchItemsByPartNumberHelp": "Numarası Zoho Books'taki bir kalemin SKU'suyla aynı olan parça o kalem olarak satılır; böylece Zoho'da takip edilen stok düşer. Bir şey bulunabilmesi için Zoho Books'ta Settings, Items altında SKU'ları açın.",
         "taxId": "Vergili satırlar için vergi",
-        "taxIdHelp": "Torqvoice, yüzdesi her faturayla eşleşen Zoho Books vergisini seçer. Birden fazla verginin yüzdesi aynıysa ya da hiçbiri eşleşmiyorsa kullanılacak olanı burada seçin.",
+        "taxIdHelp": "abcontrol, yüzdesi her faturayla eşleşen Zoho Books vergisini seçer. Birden fazla verginin yüzdesi aynıysa ya da hiçbiri eşleşmiyorsa kullanılacak olanı burada seçin.",
         "zeroTaxId": "Vergisiz satırlar için vergi",
         "zeroTaxIdHelp": "Kuruluşta bunlar için %0 bir vergi varsa, vergisiz satırlar ve vergiden muaf müşteriler için kullanılır. Bu satırları vergisiz göndermek için boş bırakın.",
         "roundingAdjustment": "Toplamı kuruşu kuruşuna eşitle",
         "roundingAdjustmentHelp": "Zoho Books vergiyi kendisi hesaplar. Toplamı müşterinin aldığı faturadan bir iki kuruş farklı çıkarsa fark Zoho'nun yuvarlama düzeltmesi olarak girilir ve iki sistem uyuşur. Kapalıysa farklılık olduğunda günlük bunu bildirir.",
         "sendFromZoho": "Faturayı müşteriye Zoho Books'tan e-postayla gönder",
-        "sendFromZohoHelp": "Zoho Books, faturanın kendi kopyasını Zoho'da ayarlanmış çevrimiçi ödeme seçenekleriyle birlikte müşterinin e-postasına gönderir. Torqvoice faturayı zaten gönderiyorsa müşteri iki kez almasın diye bunu kapatın.",
+        "sendFromZohoHelp": "Zoho Books, faturanın kendi kopyasını Zoho'da ayarlanmış çevrimiçi ödeme seçenekleriyle birlikte müşterinin e-postasına gönderir. abcontrol faturayı zaten gönderiyorsa müşteri iki kez almasın diye bunu kapatın.",
         "attachPdf": "Fatura PDF'ini ekle",
-        "attachPdfHelp": "Müşterinin Torqvoice'tan aldığı fatura, Zoho Books'taki faturaya eklenir ve değiştiğinde yenisiyle değiştirilir.",
+        "attachPdfHelp": "Müşterinin abcontrol'tan aldığı fatura, Zoho Books'taki faturaya eklenir ve değiştiğinde yenisiyle değiştirilir.",
         "updateContacts": "Müşteri bilgilerini Zoho Books'ta güncel tut",
         "updateContactsHelp": "Burada bir müşterinin adında, e-postasında, telefonunda veya adresinde yapılan değişiklik Zoho Books'taki kişisine kopyalanır. Kapalıysa kişiler yalnızca oluşturulur, sonra muhasebecinin bıraktığı gibi kalır.",
         "sameEmail": "Aynı e-postaya sahip müşteriler",
@@ -940,7 +940,7 @@
         "voidOnDeleteHelp": "Taslak silinir, gönderilmiş fatura iptal edilir. Zoho Books'ta ödemesi olan bir faturaya asla dokunulmaz; günlük, faturanın olduğu gibi bırakıldığını bildirir.",
         "pushPayments": "Ödemeleri Zoho Books'a kaydet",
         "paymentAccount": "Şuraya yatır",
-        "paymentAccountHelp": "Torqvoice'ta kaydedilen ödemelerin Zoho Books'ta yatırıldığı hesap. Undeposited Funds kullanmak için boş bırakın.",
+        "paymentAccountHelp": "abcontrol'ta kaydedilen ödemelerin Zoho Books'ta yatırıldığı hesap. Undeposited Funds kullanmak için boş bırakın.",
         "cashAccount": "Nakit ödemeleri şuraya yatır",
         "cardAccount": "Kart ödemelerini şuraya yatır",
         "transferAccount": "Havaleleri şuraya yatır",
@@ -948,9 +948,9 @@
         "methodAccountHelp": "Yukarıdaki hesabı kullanmak için boş bırakın.",
         "onlineAccountHelp": "Stripe, PayPal, Vipps, Paystack ve diğer ödeme entegrasyonları üzerinden alınan ödemeler; genellikle bir ara hesap. Yukarıdaki hesabı kullanmak için boş bırakın.",
         "manualPaidAsPayment": "Fatura elle ödendi olarak işaretlendiğinde ödeme kaydet",
-        "manualPaidAsPaymentHelp": "Torqvoice'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Zoho Books'ta hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
+        "manualPaidAsPaymentHelp": "abcontrol'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Zoho Books'ta hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
         "pullPayments": "Zoho Books'ta kaydedilen ödemeleri geri al",
-        "pullPaymentsHelp": "Zoho Books'ta bir Torqvoice faturası için kaydedilen ödeme 30 dakika içinde burada faturaya kaydedilir, orada silinen bir ödeme de buradan kaldırılır."
+        "pullPaymentsHelp": "Zoho Books'ta bir abcontrol faturası için kaydedilen ödeme 30 dakika içinde burada faturaya kaydedilir, orada silinen bir ödeme de buradan kaldırılır."
       }
     },
     "fiken": {
@@ -969,7 +969,7 @@
         "startDate": "Yalnızca şu tarih ve sonrasındaki faturalar",
         "startDateHelp": "Kesilen her faturayı göndermek için boş bırakın. Eski faturaların iki kez girilmemesi için defterlerinizin Fiken'e taşındığı tarihi kullanın.",
         "attachPdf": "Fatura PDF'ini ekle",
-        "attachPdfHelp": "Bir fatura Fiken'e Torqvoice numarasıyla bir satış (Annet salg) olarak girer. Bu açıkken, müşterinin aldığı PDF satışa belge olarak eklenir.",
+        "attachPdfHelp": "Bir fatura Fiken'e abcontrol numarasıyla bir satış (Annet salg) olarak girer. Bu açıkken, müşterinin aldığı PDF satışa belge olarak eklenir.",
         "customerReferenceInText": "Müşteri referansını / sipariş no'yu satış metnine ekle",
         "customerReferenceInTextHelp": "Fiken'deki bir satışta referans alanı yoktur; bu yüzden iş emrindeki Referans / sipariş no ilk satırın önüne Deres ref. olarak yazılır. Fiken, kaydedilen bir satışı değiştiremez: fatura aktarıldıktan sonra eklenen referans gönderilmez.",
         "laborAccount": "İşçilik için gelir hesabı",
@@ -989,16 +989,16 @@
         "paymentAccount": "Ödemeleri şuraya yatır",
         "paymentAccountHelp": "Şirketin ilk banka hesabını kullanmak için boş bırakın.",
         "manualPaidAsPayment": "Fatura elle ödendi olarak işaretlendiğinde ödeme kaydet",
-        "manualPaidAsPaymentHelp": "Torqvoice'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Fiken'de hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
+        "manualPaidAsPaymentHelp": "abcontrol'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Fiken'de hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
         "pullPayments": "Fiken'de kaydedilen ödemeleri geri al",
-        "pullPaymentsHelp": "Her 30 dakikada bir. Fiken'de bir Torqvoice faturası için alınan ödeme burada faturaya kaydedilir."
+        "pullPaymentsHelp": "Her 30 dakikada bir. Fiken'de bir abcontrol faturası için alınan ödeme burada faturaya kaydedilir."
       }
     },
     "tripletex": {
       "description": "Kesilen faturaları, müşterilerini ve ödemelerini Tripletex'e gönderin ve orada kaydedilen ödemeleri geri alın.",
       "fields": {
         "apiToken": "Tripletex anahtarı",
-        "apiTokenHelpEmployee": "Tripletex'te bir kullanıcı anahtarı oluşturun: kişiyi “Lønn > Ansatte” (veya “Kunde > Kontakter”) altında açın, “API-tilgang” sekmesine gidin ve “Ny nøkkel” seçeneğini seçin. “Applikasjon” altında Torqvoice'u seçin (veya “Tilpasset oppsett” seçeneğini seçip “Applikasjonsnavn” olarak Torqvoice yazın), “Gi nøkkelen et navn” alanını doldurun ve “Opprett nøkkel” seçeneğini seçin. Anahtarı buraya yapıştırın; Tripletex onu yalnızca bir kez gösterir.",
+        "apiTokenHelpEmployee": "Tripletex'te bir kullanıcı anahtarı oluşturun: kişiyi “Lønn > Ansatte” (veya “Kunde > Kontakter”) altında açın, “API-tilgang” sekmesine gidin ve “Ny nøkkel” seçeneğini seçin. “Applikasjon” altında abcontrol'u seçin (veya “Tilpasset oppsett” seçeneğini seçip “Applikasjonsnavn” olarak abcontrol yazın), “Gi nøkkelen et navn” alanını doldurun ve “Opprett nøkkel” seçeneğini seçin. Anahtarı buraya yapıştırın; Tripletex onu yalnızca bir kez gösterir.",
         "apiTokenHelpCompany": "Tripletex'te “Selskap > API-nøkler” altında “Opprett nøkkel” ile bir API anahtarı oluşturun (bunu bir kullanıcı yöneticisi yapabilir; “Integrasjoner” ek hizmeti etkin olmalıdır). Son kullanma tarihini boş bırakın, aksi halde bağlantı o gün durur. Anahtarı buraya yapıştırın; Tripletex onu yalnızca bir kez gösterir."
       },
       "settings": {
@@ -1010,14 +1010,14 @@
         "startDate": "Yalnızca şu tarih ve sonrasındaki faturalar",
         "startDateHelp": "Kesilen her faturayı göndermek için boş bırakın. Eski faturaların iki kez girilmemesi için defterlerinizin Tripletex'e taşındığı tarihi kullanın.",
         "invoiceNumbers": "Fatura numaraları",
-        "invoiceNumbersHelp": "Tripletex, Torqvoice numarasını yalnızca 20261043 gibi bir tam sayı olduğunda alır. 2026-1043 gibi harf veya tire içeren bir numara gönderilmez: Ayarlar, Fatura Düzeni, Genel altındaki Fatura Numara Formatı'nı değiştirin ya da faturaları Tripletex'in numaralandırmasına izin verip Torqvoice numarasını fatura yorumunda tutun. Tripletex kendi alacak dekontlarını 1'den başlayarak numaralandırır, bu yüzden '{year}' gibi uzun bir biçim onları fatura numaralarından ayrı tutar.",
-        "invoiceNumbersTorqvoice": "Torqvoice numarasını kullan",
+        "invoiceNumbersHelp": "Tripletex, abcontrol numarasını yalnızca 20261043 gibi bir tam sayı olduğunda alır. 2026-1043 gibi harf veya tire içeren bir numara gönderilmez: Ayarlar, Fatura Düzeni, Genel altındaki Fatura Numara Formatı'nı değiştirin ya da faturaları Tripletex'in numaralandırmasına izin verip abcontrol numarasını fatura yorumunda tutun. Tripletex kendi alacak dekontlarını 1'den başlayarak numaralandırır, bu yüzden '{year}' gibi uzun bir biçim onları fatura numaralarından ayrı tutar.",
+        "invoiceNumbersAbcontrol": "abcontrol numarasını kullan",
         "invoiceNumbersTripletex": "Tripletex numaralandırsın",
         "reference": "Referans",
         "referenceHelp": "Siparişin Tripletex'teki Reference alanına yazılan bilgi; oradaki faturada görünür.",
         "referenceVehicle": "Araç ve plaka",
         "referenceTitle": "İş başlığı",
-        "referenceInvoiceNumber": "Torqvoice fatura numarası",
+        "referenceInvoiceNumber": "abcontrol fatura numarası",
         "referenceCustomerReference": "İş emrindeki Referans / sipariş no (yoksa araç ve plaka)",
         "referenceNone": "Hiçbiri",
         "includeVehicle": "Aracı faturada belirt",
@@ -1037,14 +1037,14 @@
         "department": "Departman",
         "departmentHelp": "İsteğe bağlı. Konum veya ekip bazında raporlar için her fatura Tripletex'te bu departmana kaydedilir.",
         "attachPdf": "Fatura PDF'ini ekle",
-        "attachPdfHelp": "Müşterinin Torqvoice'tan aldığı PDF, Tripletex'te faturanın muhasebe belgesine eklenir.",
+        "attachPdfHelp": "Müşterinin abcontrol'tan aldığı PDF, Tripletex'te faturanın muhasebe belgesine eklenir.",
         "updateContacts": "Müşteri bilgilerini Tripletex'te güncel tut",
         "updateContactsHelp": "Burada bir müşterinin adında, e-postasında, telefonunda veya kuruluş numarasında yapılan değişiklik Tripletex'e kopyalanır. Kapalıysa müşteriler yalnızca oluşturulur, sonra muhasebecinin bıraktığı gibi kalır.",
         "creditOnDelete": "İş burada silindiğinde Tripletex faturasına alacak dekontu kes",
         "creditOnDeleteHelp": "Tripletex'te ödemesi olan bir faturaya asla alacak dekontu kesilmez; günlük, faturaya dokunulmadığını bildirir.",
         "pushPayments": "Ödemeleri Tripletex'e kaydet",
         "paymentType": "Ödeme türü",
-        "paymentTypeHelp": "Torqvoice'ta kaydedilen ödemeler Tripletex'te bu ödeme türüyle kaydedilir; paranın hangi hesaba gideceğini bu belirler. Oradaki ilk ödeme türünü kullanmak için boş bırakın.",
+        "paymentTypeHelp": "abcontrol'ta kaydedilen ödemeler Tripletex'te bu ödeme türüyle kaydedilir; paranın hangi hesaba gideceğini bu belirler. Oradaki ilk ödeme türünü kullanmak için boş bırakın.",
         "cashPaymentType": "Nakit için ödeme türü",
         "cardPaymentType": "Kart için ödeme türü",
         "transferPaymentType": "Banka havaleleri için ödeme türü",
@@ -1052,13 +1052,13 @@
         "methodPaymentTypeHelp": "Yukarıdaki ödeme türünü kullanmak için boş bırakın.",
         "onlinePaymentTypeHelp": "Stripe, PayPal, Vipps ve diğer ödeme entegrasyonları üzerinden alınan ödemeler; genellikle bir ara hesap. Yukarıdaki ödeme türünü kullanmak için boş bırakın.",
         "manualPaidAsPayment": "Fatura elle ödendi olarak işaretlendiğinde ödeme kaydet",
-        "manualPaidAsPaymentHelp": "Torqvoice'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Tripletex'te hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
+        "manualPaidAsPaymentHelp": "abcontrol'ta ödeme kaydı olmadan ödendi olarak işaretlenen bir fatura, Tripletex'te hâlâ alacak görünen tutar kadar tek bir ödeme alır. Kapalıysa bir ödeme kaydedilene kadar orada açık kalır.",
         "pullPayments": "Tripletex'te kaydedilen ödemeleri geri al",
-        "pullPaymentsHelp": "Her 30 dakikada bir. Tripletex'te bir Torqvoice faturası için kaydedilen ödeme burada faturaya kaydedilir, orada geri alınan bir ödeme ise yeniden kaldırılır."
+        "pullPaymentsHelp": "Her 30 dakikada bir. Tripletex'te bir abcontrol faturası için kaydedilen ödeme burada faturaya kaydedilir, orada geri alınan bir ödeme ise yeniden kaldırılır."
       }
     },
     "billit": {
-      "description": "Faturaları ve iade faturalarını kendi Billit hesabınız üzerinden Peppol ile (Norveç'te EHF) e-fatura olarak gönderin. Torqvoice her e-faturayı hazırlar ve alıcının alıp alamayacağını kontrol eder, Billit de onu alıcının muhasebe sistemine teslim eder. Billit her belgeyi gönderilmeden önce Peppol kurallarına göre denetler ve gönderdikleriniz için hesabınızdan ücret alır.",
+      "description": "Faturaları ve iade faturalarını kendi Billit hesabınız üzerinden Peppol ile (Norveç'te EHF) e-fatura olarak gönderin. abcontrol her e-faturayı hazırlar ve alıcının alıp alamayacağını kontrol eder, Billit de onu alıcının muhasebe sistemine teslim eder. Billit her belgeyi gönderilmeden önce Peppol kurallarına göre denetler ve gönderdikleriniz için hesabınızdan ücret alır.",
       "fields": {
         "apiKey": "API anahtarı",
         "apiKeyHelp": "API anahtarını Billit hesabınızdan (my.billit.be) kopyalayın. Bir sandbox hesabının (my.sandbox.billit.be) kendi anahtarı vardır.",
@@ -1124,7 +1124,7 @@
         "apiKey": "API anahtarı",
         "apiKeyHelp": "platform.openai.com adresinde API keys bölümünden alınan bir OpenAI anahtarı; OpenAI kullanımı dakika başına faturalandırır. Kendi sunucunuz için yalnızca sunucu bir anahtar isterse.",
         "baseUrl": "Sunucu adresi",
-        "baseUrlHelp": "OpenAI kullanmak için boş bırakın. Kendi sunucunuz için (yerel bir Whisper, LocalAI, Groq) OpenAI tarzı API'sinin başladığı adres, yol dahil, örneğin /v1. Torqvoice bunun sonuna /audio/transcriptions ekler."
+        "baseUrlHelp": "OpenAI kullanmak için boş bırakın. Kendi sunucunuz için (yerel bir Whisper, LocalAI, Groq) OpenAI tarzı API'sinin başladığı adres, yol dahil, örneğin /v1. abcontrol bunun sonuna /audio/transcriptions ekler."
       },
       "settings": {
         "model": "Model",
@@ -1140,10 +1140,10 @@
       "description": "Bu atölyenin Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner Object Storage veya başka bir S3 uyumlu depolamadaki size ait bir bucket'a, seçtiğiniz zamanlamayla şifreli yedekleri. İlk çalıştırmadan sonra yalnızca değişenler yüklenir, bu yüzden saatlik yedekler ucuz kalır.",
       "fields": {
         "accessKeyId": "Erişim anahtarı kimliği",
-        "accessKeyIdHelp": "Depolama sağlayıcınızdan, bucket'taki nesneleri listeleme, okuma, yazma ve silme izni olan bir anahtar. Tek başına iptal edilebilmesi için yalnızca Torqvoice'a özel bir anahtar oluşturun.",
+        "accessKeyIdHelp": "Depolama sağlayıcınızdan, bucket'taki nesneleri listeleme, okuma, yazma ve silme izni olan bir anahtar. Tek başına iptal edilebilmesi için yalnızca abcontrol'a özel bir anahtar oluşturun.",
         "secretAccessKey": "Gizli erişim anahtarı",
         "password": "Yedekleme parolası",
-        "passwordHelp": "Her yedek bu parolayla şifrelenir. Bir parola belirleyin ya da Oluştur'a basın ve bir kopyasını bu sunucudan uzakta saklayın: parola olmadan bu yedekleri kimse açamaz, Torqvoice bile. Zaten Torqvoice yedekleri bulunan bir depolamayı yeniden bağlamak için yedeklerin oluşturulduğu parolayı girin.",
+        "passwordHelp": "Her yedek bu parolayla şifrelenir. Bir parola belirleyin ya da Oluştur'a basın ve bir kopyasını bu sunucudan uzakta saklayın: parola olmadan bu yedekleri kimse açamaz, abcontrol bile. Zaten abcontrol yedekleri bulunan bir depolamayı yeniden bağlamak için yedeklerin oluşturulduğu parolayı girin.",
         "endpoint": "Özel uç nokta",
         "endpointHelp": "Yalnızca Diğer S3 uyumlu depolama seçeneği için: kendi depolamanızın S3 adresi, örneğin bir MinIO sunucusu, ana bilgisayar adı olarak ve gerekirse bağlantı noktasıyla."
       },
@@ -1182,7 +1182,7 @@
         "monthDay": "Ayın günü",
         "monthDayLast": "Son gün",
         "contents": "İçerik",
-        "contentsHelp": "Gizli anahtarlar, bu atölyenin Torqvoice'a girdiği anahtarlardır: ödeme, yapay zeka ve webhook anahtarları. Her yedek her durumda yedekleme parolasıyla şifrelenir. Bir yedek, atölyenin kayıtlarını ve seçildiğinde dosyalarını içerir. Kullanıcı hesapları ve parolalar yedekte yer almaz: yeni bir sunucuda oturum açar, ekibi davet eder ve verileri o atölyeye geri yüklersiniz.",
+        "contentsHelp": "Gizli anahtarlar, bu atölyenin abcontrol'a girdiği anahtarlardır: ödeme, yapay zeka ve webhook anahtarları. Her yedek her durumda yedekleme parolasıyla şifrelenir. Bir yedek, atölyenin kayıtlarını ve seçildiğinde dosyalarını içerir. Kullanıcı hesapları ve parolalar yedekte yer almaz: yeni bir sunucuda oturum açar, ekibi davet eder ve verileri o atölyeye geri yüklersiniz.",
         "contentsData": "Yalnızca veriler",
         "contentsDataAndSecrets": "Veriler ve gizli anahtarlar",
         "includeFiles": "Fotoğrafları ve dosyaları dahil et",
@@ -1200,7 +1200,7 @@
       "description": "Bu atölyenin, bu sunucudaki bir klasöre şifreli yedekleri: compose dosyasındaki yedek birimi veya oraya bağlanmış bir ağ sürücüsü. Veritabanıyla aynı diskteki bir kopya tek başına güvenli değildir; başka bir yerdeki depolamayla birlikte kullanın.",
       "fields": {
         "password": "Yedekleme parolası",
-        "passwordHelp": "Her yedek bu parolayla şifrelenir. Bir parola belirleyin ya da Oluştur'a basın ve bir kopyasını bu sunucudan uzakta saklayın: parola olmadan bu yedekleri kimse açamaz, Torqvoice bile. Zaten Torqvoice yedekleri bulunan bir depolamayı yeniden bağlamak için yedeklerin oluşturulduğu parolayı girin."
+        "passwordHelp": "Her yedek bu parolayla şifrelenir. Bir parola belirleyin ya da Oluştur'a basın ve bir kopyasını bu sunucudan uzakta saklayın: parola olmadan bu yedekleri kimse açamaz, abcontrol bile. Zaten abcontrol yedekleri bulunan bir depolamayı yeniden bağlamak için yedeklerin oluşturulduğu parolayı girin."
       },
       "settings": {
         "folder": "Klasör",
@@ -1224,7 +1224,7 @@
         "monthDay": "Ayın günü",
         "monthDayLast": "Son gün",
         "contents": "İçerik",
-        "contentsHelp": "Gizli anahtarlar, bu atölyenin Torqvoice'a girdiği anahtarlardır: ödeme, yapay zeka ve webhook anahtarları. Her yedek her durumda yedekleme parolasıyla şifrelenir. Bir yedek, atölyenin kayıtlarını ve seçildiğinde dosyalarını içerir. Kullanıcı hesapları ve parolalar yedekte yer almaz: yeni bir sunucuda oturum açar, ekibi davet eder ve verileri o atölyeye geri yüklersiniz.",
+        "contentsHelp": "Gizli anahtarlar, bu atölyenin abcontrol'a girdiği anahtarlardır: ödeme, yapay zeka ve webhook anahtarları. Her yedek her durumda yedekleme parolasıyla şifrelenir. Bir yedek, atölyenin kayıtlarını ve seçildiğinde dosyalarını içerir. Kullanıcı hesapları ve parolalar yedekte yer almaz: yeni bir sunucuda oturum açar, ekibi davet eder ve verileri o atölyeye geri yüklersiniz.",
         "contentsData": "Yalnızca veriler",
         "contentsDataAndSecrets": "Veriler ve gizli anahtarlar",
         "includeFiles": "Fotoğrafları ve dosyaları dahil et",
@@ -1238,10 +1238,10 @@
       }
     },
     "torqvoice-codes": {
-      "description": "Önünüzdeki araçta bir arıza kodunun ne anlama geldiğini kendi dilinizde görün: anlamı, olası nedenleri ve ilgili kodlar. Kodları bir iş emrine yazın veya yapıştırın; anlamı kaydedilmiş gözlemlere dönüşürler, böylece çıktılar ve geçmiş hiçbir zaman bir bağlantıyı beklemez. Torqvoice tarafından işletilir ve tüm bulut planlarına dahildir. Bir sorgu yalnızca marka, model, yıl ve motoru gönderir; asla VIN, plaka veya müşteri bilgisi göndermez.",
+      "description": "Önünüzdeki araçta bir arıza kodunun ne anlama geldiğini kendi dilinizde görün: anlamı, olası nedenleri ve ilgili kodlar. Kodları bir iş emrine yazın veya yapıştırın; anlamı kaydedilmiş gözlemlere dönüşürler, böylece çıktılar ve geçmiş hiçbir zaman bir bağlantıyı beklemez. abcontrol tarafından işletilir ve tüm bulut planlarına dahildir. Bir sorgu yalnızca marka, model, yıl ve motoru gönderir; asla VIN, plaka veya müşteri bilgisi göndermez.",
       "fields": {
         "apiToken": "Erişim anahtarı",
-        "apiTokenHelp": "Torqvoice'un kod hizmeti için size verdiği anahtar."
+        "apiTokenHelp": "abcontrol'un kod hizmeti için size verdiği anahtar."
       },
       "settings": {}
     }
@@ -1286,12 +1286,12 @@
     "overdueNever": "{name} için henüz hiçbir yedekleme tamamlanmadı.",
     "overdueSubject": "{name} için yedekleme gecikti",
     "openToSee": "Neyin ters gittiğini görmek için Ayarlar, Entegrasyonlar, {name} bölümünü açın.",
-    "platformName": "Torqvoice yedekleri",
+    "platformName": "abcontrol yedekleri",
     "restoredTitle": "Atölye geri yüklendi",
     "restoredSubject": "Atölyeniz bir yedekten geri yüklendi",
     "restoredIntro": "{name}: atölye {time} tarihinde {snapshot} geri yükleme noktasına döndürüldü. O noktadan sonra girilen her şey artık atölyede yok.",
     "restoredByMember": "Bu geri yüklemeyi atölyenizin bir üyesi istedi.",
-    "restoredBySupport": "Bunu Torqvoice destek ekibi sizin isteğiniz üzerine yaptı. Belirtilen neden: {reason}",
+    "restoredBySupport": "Bunu abcontrol destek ekibi sizin isteğiniz üzerine yaptı. Belirtilen neden: {reason}",
     "noReason": "belirtilmedi",
     "restoredUndo": "Önce atölyenin geri yüklemeden hemen önceki hâlinin bir güvenlik kopyası alındı ve 90 gün saklanıyor. Ona geri dönmek için destek ekibiyle iletişime geçin."
   },

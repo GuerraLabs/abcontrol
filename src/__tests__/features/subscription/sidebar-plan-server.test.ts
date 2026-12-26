@@ -24,7 +24,7 @@ vi.mock('@/lib/demo', () => ({
     return state.demoMode
   },
 }))
-vi.mock('@/lib/torqvoice-com-link', () => ({ isCloudLinked: vi.fn(async () => state.linked) }))
+vi.mock('@/lib/abcontrol-com-link', () => ({ isCloudLinked: vi.fn(async () => state.linked) }))
 vi.mock('@/lib/get-auth-context', () => ({ getAuthContext: vi.fn(async () => state.ctx) }))
 vi.mock('@/lib/customer-limit', () => ({
   countCustomersTowardLimit: vi.fn(async () => state.customers),

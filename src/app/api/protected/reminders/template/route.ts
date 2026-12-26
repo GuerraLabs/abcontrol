@@ -9,7 +9,7 @@ export async function GET(request: NextRequest) {
   if (!ctx) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
 
   return spreadsheetTemplateResponse({
-    fileBase: 'torqvoice-reminders-template',
+    fileBase: 'abcontrol-reminders-template',
     sheetName: 'reminders',
     headers: REMINDER_COLUMNS.map((c) => c.header),
     rows: REMINDER_TEMPLATE_ROWS,

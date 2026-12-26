@@ -43,7 +43,7 @@
       "name": "Zaproszenie do zespołu",
       "subject": "Zaproszenie do dołączenia do {workshop_name}",
       "heading": "Dołącz do {workshop_name}",
-      "intro": "Zaproszono Cię do dołączenia do {workshop_name} w Torqvoice jako {role}.\n\nUżyj przycisku poniżej, aby utworzyć konto i dołączyć do zespołu.",
+      "intro": "Zaproszono Cię do dołączenia do {workshop_name} w abcontrol jako {role}.\n\nUżyj przycisku poniżej, aby utworzyć konto i dołączyć do zespołu.",
       "button": "Przyjmij zaproszenie",
       "linkFallback": "Jeśli przycisk nie działa, skopiuj ten link do przeglądarki:\n{invite_link}",
       "outro": "Zaproszenie jest ważne do {invite_expires}. Jeśli się go nie spodziewasz, możesz zignorować tę wiadomość."

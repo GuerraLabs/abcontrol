@@ -1,7 +1,7 @@
 {
   "page": {
     "featureName": "SMS žinutės",
-    "featureDescription": "Siųskite ir gaukite SMS žinutes su klientais tiesiogiai iš Torqvoice.",
+    "featureDescription": "Siųskite ir gaukite SMS žinutes su klientais tiesiogiai iš abcontrol.",
     "tabs": {
       "inbox": "Gauta",
       "scheduled": "Suplanuota",
@@ -48,7 +48,7 @@
     "deleteError": "Nepavyko ištrinti žinutės",
     "sendError": "Nepavyko išsiųsti SMS",
     "sendMessage": "Siųsti žinutę",
-    "sharedNumber": "Išsiųsta iš bendro Torqvoice numerio, iki {limit} SMS per dieną. Ilga SMS žinutė skaičiuojama kaip kelios. Atsakymai į jį jūsų nepasieks. Prijunkite savo SMS tiekėją skiltyje Nustatymai, kad galėtumėte ir siųsti, ir gauti žinutes."
+    "sharedNumber": "Išsiųsta iš bendro abcontrol numerio, iki {limit} SMS per dieną. Ilga SMS žinutė skaičiuojama kaip kelios. Atsakymai į jį jūsų nepasieks. Prijunkite savo SMS tiekėją skiltyje Nustatymai, kad galėtumėte ir siųsti, ir gauti žinutes."
   },
   "sendDialog": {
     "send": "Siųsti {label}",
@@ -78,7 +78,7 @@
     "templates": "Šablonai"
   },
   "errors": {
-    "countryNotAvailable": "SMS žinutės į šią šalį iš Torqvoice numerio negalimos. Prijunkite savo SMS paslaugų teikėją skiltyje Nustatymai, kad galėtumėte siųsti žinutes šiam klientui.",
+    "countryNotAvailable": "SMS žinutės į šią šalį iš abcontrol numerio negalimos. Prijunkite savo SMS paslaugų teikėją skiltyje Nustatymai, kad galėtumėte siųsti žinutes šiam klientui.",
     "countryNotAllowedOwn": "Jūsų Twilio paskyra neleidžia siųsti SMS žinučių į šią šalį. Įjunkite šią šalį Twilio skiltyje Geo permissions ir siųskite dar kartą."
   }
 }

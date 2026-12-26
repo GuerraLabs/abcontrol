@@ -5,8 +5,8 @@ import { isDemoMode } from '@/lib/demo'
 import {
   accountLinkUrl,
   createAccountLinkToken,
-  isTorqvoiceComBillingConfigured,
-} from '@/lib/torqvoice-com'
+  isAbcontrolComBillingConfigured,
+} from '@/lib/abcontrol-com'
 
 /**
  * A link that signs the current person into their account on torqvoice.com,
@@ -26,7 +26,7 @@ export async function POST() {
     if (!ctx.isAdmin) {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
     }
-    if (!isTorqvoiceComBillingConfigured()) {
+    if (!isAbcontrolComBillingConfigured()) {
       return NextResponse.json({ error: 'Billing is not configured' }, { status: 500 })
     }
 

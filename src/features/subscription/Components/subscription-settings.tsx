@@ -35,7 +35,7 @@ import {
   resumeSubscription,
 } from '@/features/subscription/Actions/subscriptionActions'
 import type { PlanFeatures } from '@/lib/features'
-import type { BillingInterval, BillingPlan, BillingPriceList } from '@/lib/torqvoice-com'
+import type { BillingInterval, BillingPlan, BillingPriceList } from '@/lib/abcontrol-com'
 
 type Props = {
   plan: string
@@ -601,7 +601,7 @@ export function SubscriptionSettings({
             })}
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
-            {t('subscription.checkoutOnTorqvoice')}
+            {t('subscription.checkoutOnAbcontrol')}
           </p>
         </AppCard>
       )}
@@ -664,7 +664,7 @@ export function SubscriptionSettings({
         <AppCard
           id="subscription-manage"
           title={t('subscription.manageTitle')}
-          description={accountLinkAvailable ? t('subscription.accountOnTorqvoice') : undefined}
+          description={accountLinkAvailable ? t('subscription.accountOnAbcontrol') : undefined}
           contentClassName="flex flex-wrap gap-3"
         >
           {hasStripeCustomer && (
@@ -684,7 +684,7 @@ export function SubscriptionSettings({
               ) : (
                 <ExternalLink className="mr-2 h-4 w-4" />
               )}
-              {t('subscription.openTorqvoiceAccount')}
+              {t('subscription.openAbcontrolAccount')}
             </Button>
           )}
 

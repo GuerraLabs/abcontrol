@@ -105,7 +105,7 @@ function backupEntries(overview: PlatformBackupOverview): BackupEntry[] {
 }
 
 /**
- * Backups by Torqvoice, on Settings, Data of the cloud instance: when the
+ * Backups by abcontrol, on Settings, Data of the cloud instance: when the
  * last good one ran, when the next is due, and one list of the workshop's
  * backups by day, each restore point with its Explore and Restore actions
  * and the runs that left none (in progress, failed, or a restore) in their

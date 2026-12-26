@@ -1,5 +1,5 @@
 /**
- * Backups by Torqvoice on a plan without them. The card used to be one line
+ * Backups by abcontrol on a plan without them. The card used to be one line
  * of text, so a workshop deciding whether to pay could not see what it would
  * get. It now shows an example of the real card, labelled as one so nobody
  * takes it for their own backups, with the way to the plans in its header.
@@ -45,7 +45,7 @@ function renderCard(overview: PlatformBackupOverview = locked) {
   return render(<PlatformBackupsCard overview={overview} reauth="none" now={NOW} />)
 }
 
-describe('Backups by Torqvoice without a plan that includes them', () => {
+describe('Backups by abcontrol without a plan that includes them', () => {
   it('says what Pro adds and links to the plans', () => {
     renderCard()
 
@@ -56,7 +56,7 @@ describe('Backups by Torqvoice without a plan that includes them', () => {
     )
     expect(
       screen.getByText(
-        'Available on Pro: hourly backups run by Torqvoice with restore points you can go back to.'
+        'Available on Pro: hourly backups run by abcontrol with restore points you can go back to.'
       )
     ).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Back up now/ })).not.toBeInTheDocument()

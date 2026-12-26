@@ -108,7 +108,7 @@ export interface WorkOrderPrintInput {
   /** Who signs for the workshop: whoever opened the job, with their saved signature. */
   signer?: { name: string; dataUri?: string }
   template?: TemplateConfig
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   labels?: Record<string, string>
   /** The document's language, the one its labels are in; numbers are written its way. */
   locale?: string
@@ -267,7 +267,7 @@ export function buildWorkOrderPrintSpec(input: WorkOrderPrintInput): DocumentSpe
   const openedOn = day(data.startDateTime ?? data.serviceDate)
   const printedOn = day(job.printedAt)
 
-  const shopDisplayName = workshop?.name || data.shopName || 'Torqvoice'
+  const shopDisplayName = workshop?.name || data.shopName || 'abcontrol'
   const customer = data.customer ?? data.vehicle?.customer
   const vehicleName = data.vehicle ? `${vehicleNameOf(data.vehicle)}` : ''
   // The technician first, then whoever is on the job with them.
@@ -523,7 +523,7 @@ export function buildWorkOrderPrintSpec(input: WorkOrderPrintInput): DocumentSpe
       expires: data.warrantyExpiresAt ? day(data.warrantyExpiresAt) : undefined,
     }),
     payment: workOrderSupplier(shopDisplayName, workshop?.address, invoiceSettings, L),
-    branding: input.torqvoiceLogoDataUri ? { logoDataUri: input.torqvoiceLogoDataUri } : undefined,
+    branding: input.abcontrolLogoDataUri ? { logoDataUri: input.abcontrolLogoDataUri } : undefined,
     sectionLabels: {
       customer: L('customer', 'Customer'),
       vehicle: L('vehicle', 'Vehicle'),

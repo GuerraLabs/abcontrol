@@ -69,10 +69,10 @@ async function jsonMeta(
 }
 
 /**
- * Importing fault codes from a file: a make's own codes Torqvoice does not have yet, or more
+ * Importing fault codes from a file: a make's own codes abcontrol does not have yet, or more
  * text for codes it has. The examples show the shape; the file is read and every code checked
  * the moment it is dropped, so the person sees what is new, what adds to ours and what to fix
- * before anything is sent. What is sent waits for a person at Torqvoice to publish it.
+ * before anything is sent. What is sent waits for a person at abcontrol to publish it.
  */
 export function ImportCodesDialog({
   open,

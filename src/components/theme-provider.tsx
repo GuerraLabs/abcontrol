@@ -8,7 +8,7 @@ import {
   type ThemePreference,
   applyTheme,
   getThemeMode,
-  isThemePreference,
+  readThemePreference,
 } from '@/lib/themes'
 
 interface ThemeContextType {
@@ -45,8 +45,8 @@ export function ThemeProvider({
 }) {
   const [theme, setTheme] = useState<ThemePreference>(() => {
     if (typeof window !== 'undefined') {
-      const stored = localStorage.getItem(THEME_STORAGE_KEY)
-      if (isThemePreference(stored)) return stored
+      const stored = readThemePreference(localStorage.getItem(THEME_STORAGE_KEY))
+      if (stored) return stored
     }
     return defaultTheme
   })

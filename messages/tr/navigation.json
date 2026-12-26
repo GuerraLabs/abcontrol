@@ -60,6 +60,7 @@
     "allReminders": "Tüm hatırlatmalar",
     "auditLog": "Denetim günlüğü",
     "aiAssistant": "AI Asistanı",
+    "inventoryBot": "Stok botu",
     "observations": "Gözlemler",
     "tireHotel": "Lastik oteli",
     "allTireSets": "Tüm lastik takımları",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Lisansınız yarın sona eriyor.",
   "licenseExpiresDays": "Lisansınız {days} gün içinde sona eriyor.",
   "licenseRenew": "Yenile",
-  "licenseUnverifiedDays": "Lisansınız doğrulanamadı. Bu sunucu torqvoice.com'a erişemezse Torqvoice markası {days} gün içinde geri döner.",
-  "licenseUnverifiedNow": "Lisansınız doğrulanamadı ve Torqvoice markası geri döndü.",
+  "licenseUnverifiedDays": "Lisansınız doğrulanamadı. Bu sunucu torqvoice.com'a erişemezse abcontrol markası {days} gün içinde geri döner.",
+  "licenseUnverifiedNow": "Lisansınız doğrulanamadı ve abcontrol markası geri döndü.",
   "licenseVerify": "Doğrula",
   "sidebar": {
     "expandMenu": "Menüyü genişlet",

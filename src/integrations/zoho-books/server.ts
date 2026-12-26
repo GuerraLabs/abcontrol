@@ -626,7 +626,7 @@ function hasMoney(inv: ZohoInvoice): boolean {
 }
 
 /**
- * An invoice voided in Zoho keeps its number for good. With Torqvoice
+ * An invoice voided in Zoho keeps its number for good. With abcontrol
  * numbers it is left out, and the link remembers that so later edits are
  * skipped without failing; given a new number here, it is sent as a new
  * invoice. With Zoho numbering it simply goes over again as new.
@@ -645,7 +645,7 @@ async function markGone(
   )
   await ctx.log(
     'warn',
-    `Invoice ${inv.invoiceNumber} was voided in Zoho Books, and Zoho keeps its number, so edits here are not sent. Give the invoice a new number in Torqvoice to send it as a new invoice, or mark it as draft again in Zoho Books.`
+    `Invoice ${inv.invoiceNumber} was voided in Zoho Books, and Zoho keeps its number, so edits here are not sent. Give the invoice a new number in abcontrol to send it as a new invoice, or mark it as draft again in Zoho Books.`
   )
   return { summary: `invoice ${inv.invoiceNumber} voided in Zoho Books; not sent again` }
 }
@@ -708,7 +708,7 @@ async function currencyFor(ctx: ConnectorContext, org: OrgInfo): Promise<string 
   const id = catalog.currencies[ours]
   if (!id) {
     throw new Error(
-      `Torqvoice bills in ${ours} but the Zoho Books organisation works in ${org.currencyCode} and has no ${ours} currency. Add ${ours} under Settings, Currencies in Zoho Books.`
+      `abcontrol bills in ${ours} but the Zoho Books organisation works in ${org.currencyCode} and has no ${ours} currency. Add ${ours} under Settings, Currencies in Zoho Books.`
     )
   }
   return id
@@ -847,7 +847,7 @@ function checkTotals(
 }
 
 /**
- * A new invoice in Zoho. When the Torqvoice number is used and Zoho already
+ * A new invoice in Zoho. When the abcontrol number is used and Zoho already
  * has an invoice of that number for the same customer, an earlier push lost
  * its link and that invoice is adopted instead of doubled.
  */
@@ -1227,7 +1227,7 @@ async function pushPendingPayments(
           amount: due,
           date: inv.issuedAt ?? new Date(),
           method: 'other',
-          note: 'Marked as paid by hand in Torqvoice',
+          note: 'Marked as paid by hand in abcontrol',
           provider: null,
           externalId: null,
         },
@@ -1370,7 +1370,7 @@ async function pullChanges(ctx: ConnectorContext): Promise<JobOutcome> {
         })
         await ctx.log(
           'warn',
-          `Invoice ${remote.invoice_number ?? remote.invoice_id} was voided in Zoho Books, and Zoho keeps its number, so edits here are not sent. Give the invoice a new number in Torqvoice to send it as a new invoice, or mark it as draft again in Zoho Books.`
+          `Invoice ${remote.invoice_number ?? remote.invoice_id} was voided in Zoho Books, and Zoho keeps its number, so edits here are not sent. Give the invoice a new number in abcontrol to send it as a new invoice, or mark it as draft again in Zoho Books.`
         )
       }
       unlinked++

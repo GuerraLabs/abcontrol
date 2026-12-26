@@ -122,7 +122,7 @@ export async function POST(request: NextRequest) {
   return new Response(Readable.toWeb(archive) as ReadableStream, {
     headers: {
       'Content-Type': 'application/zip',
-      'Content-Disposition': `attachment; filename="torqvoice-backup-${dateStr}.zip"`,
+      'Content-Disposition': `attachment; filename="abcontrol-backup-${dateStr}.zip"`,
     },
   })
 }

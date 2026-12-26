@@ -10,7 +10,7 @@
     "orgNumberValid": "Geçerli. Peppol kimliğiniz: {peppolId}.",
     "orgNumberInvalid": "Bu, {country} için geçerli bir kuruluş numarası değil.",
     "orgNumberShared": "Aynı numara faturalarınızda da yazılır (Ayarlar, Şirket).",
-    "countryUnsupported": "{country} ülkesinden henüz e-fatura gönderilemiyor. Torqvoice Norveç, İsveç, Danimarka, Belçika ve Hollanda'dan gönderir.",
+    "countryUnsupported": "{country} ülkesinden henüz e-fatura gönderilemiyor. abcontrol Norveç, İsveç, Danimarka, Belçika ve Hollanda'dan gönderir.",
     "vatNumber": "KDV numarası",
     "vatNumberDerived": "KDV uyguluyorsunuz (Ayarlar, Vergi), bu yüzden bu numara her e-faturada yer alır.",
     "vatNumberTyped": "Ülke önekiyle, örneğin {example}.",

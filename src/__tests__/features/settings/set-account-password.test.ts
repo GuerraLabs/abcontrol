@@ -85,7 +85,7 @@ describe('setting a first password', () => {
     expect(sendAccountMail).toHaveBeenCalledWith(
       expect.objectContaining({
         to: 'google-person@x.test',
-        subject: 'A password was added to your Torqvoice account',
+        subject: 'A password was added to your abcontrol account',
       })
     )
     expect(logAudit).toHaveBeenCalledWith(

@@ -2,14 +2,14 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 
 vi.mock('@/lib/get-auth-context', () => ({ getAuthContext: vi.fn() }))
 vi.mock('@/lib/db', () => ({ db: { subscription: { findUnique: vi.fn() } } }))
-vi.mock('@/lib/torqvoice-com', async () => {
-  const actual = await vi.importActual<typeof import('@/lib/torqvoice-com')>('@/lib/torqvoice-com')
+vi.mock('@/lib/abcontrol-com', async () => {
+  const actual = await vi.importActual<typeof import('@/lib/abcontrol-com')>('@/lib/abcontrol-com')
   return { ...actual, billingRequest: vi.fn() }
 })
 
 import { getAuthContext } from '@/lib/get-auth-context'
 import { db } from '@/lib/db'
-import { billingRequest, TorqvoiceComError } from '@/lib/torqvoice-com'
+import { billingRequest, AbcontrolComError } from '@/lib/abcontrol-com'
 import { POST } from '@/app/api/protected/subscription/billing-portal/route'
 
 const mockGetAuthContext = vi.mocked(getAuthContext)
@@ -51,7 +51,7 @@ describe('POST /api/protected/subscription/billing-portal', () => {
     setupAuth()
     mockFindSubscription.mockResolvedValue({ stripeCustomerId: 'cus_1' } as never)
     mockBillingRequest.mockRejectedValue(
-      new TorqvoiceComError('Billing is temporarily unavailable', 502, 401)
+      new AbcontrolComError('Billing is temporarily unavailable', 502, 401)
     )
     const res = await POST()
     expect(res.status).toBe(502)

@@ -12,8 +12,8 @@
 export function describeUserAgent(userAgent: string | null | undefined): string {
   const ua = userAgent ?? ''
   if (!ua) return 'Unknown device'
-  if (/Torqvoice|Expo|okhttp|Dart|CFNetwork/i.test(ua) && !/Mozilla/i.test(ua)) {
-    return 'Torqvoice technician app'
+  if (/abcontrol|Expo|okhttp|Dart|CFNetwork/i.test(ua) && !/Mozilla/i.test(ua)) {
+    return 'abcontrol technician app'
   }
   const os = /iPhone/.test(ua)
     ? 'iPhone'
@@ -53,7 +53,7 @@ export type DeviceKind = 'phone' | 'tablet' | 'desktop' | 'app' | 'unknown'
 export function classifyUserAgent(userAgent: string | null | undefined): DeviceKind {
   const ua = userAgent ?? ''
   if (!ua) return 'unknown'
-  if (/Torqvoice|Expo|okhttp|Dart|CFNetwork/i.test(ua) && !/Mozilla/i.test(ua)) return 'app'
+  if (/abcontrol|Expo|okhttp|Dart|CFNetwork/i.test(ua) && !/Mozilla/i.test(ua)) return 'app'
   if (/iPad|Tablet|PlayBook|Silk/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua))) {
     return 'tablet'
   }

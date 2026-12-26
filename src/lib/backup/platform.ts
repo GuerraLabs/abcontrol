@@ -6,7 +6,7 @@ import { isCloudMode } from '@/lib/features'
 import { createLogger } from '@/lib/logger'
 
 /**
- * The backups Torqvoice runs for a workshop on the cloud instance.
+ * The backups abcontrol runs for a workshop on the cloud instance.
  *
  * One restic repository per workshop, in a bucket of ours that holds nothing
  * else, under keys the workshop never sees. Everything here comes from the

@@ -10,7 +10,7 @@ import React from 'react'
 import { readFile } from 'fs/promises'
 import { resolveUploadPath } from '@/lib/resolve-upload-path'
 import { getFeatures } from '@/lib/features'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import {
   isMarineWorkshop,
   withMarineDocumentLabels,
@@ -158,11 +158,11 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
       logoSize: Number(settingsMap['invoice.logoSize']) || 100,
     }
 
-    // Check if Torqvoice branding should be shown
+    // Check if abcontrol branding should be shown
     const features = await getFeatures(ctx.organizationId)
-    let torqvoiceLogoDataUri: string | undefined
+    let abcontrolLogoDataUri: string | undefined
     if (!features.brandingRemoved) {
-      torqvoiceLogoDataUri = await getTorqvoiceLogoDataUri()
+      abcontrolLogoDataUri = await getAbcontrolLogoDataUri()
     }
 
     const element = React.createElement(ServiceHistoryPDF, {
@@ -177,7 +177,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
       invoiceSettings,
       logoDataUri,
       template: templateConfig,
-      torqvoiceLogoDataUri,
+      abcontrolLogoDataUri,
       labels,
       locale,
       // eslint-disable-next-line @typescript-eslint/no-explicit-any

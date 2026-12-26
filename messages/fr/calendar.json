@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Bientôt : {title}",
     "emailSubject": "Bientôt : {title}, {when}",
-    "emailFooter": "Vous avez programmé cette notification dans le calendrier de l'atelier sur Torqvoice.",
+    "emailFooter": "Vous avez programmé cette notification dans le calendrier de l'atelier sur abcontrol.",
     "customerSubject": "Votre rendez-vous chez {workshop}",
     "customerBody": "Bonjour {name}, nous vous rappelons votre rendez-vous chez {workshop} le {when}. À bientôt !"
   }

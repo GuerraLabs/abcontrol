@@ -116,7 +116,7 @@ vi.mock('@/lib/features', () => ({
   getFeatures: vi.fn(async () => state.features),
   isCloudMode: () => false,
 }))
-vi.mock('@/lib/torqvoice-branding', () => ({ getTorqvoiceLogoDataUri: async () => undefined }))
+vi.mock('@/lib/abcontrol-branding', () => ({ getAbcontrolLogoDataUri: async () => undefined }))
 vi.mock('@/lib/app-url', () => ({ getAppBaseUrl: () => 'https://app.example' }))
 vi.mock('@/i18n/locale-from-request', () => ({
   resolveDocumentLocale: async () => 'en',

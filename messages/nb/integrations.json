@@ -14,7 +14,7 @@
     "availableDescription": "Tjenester du kan legge til. Hver settes opp én gang og kjører i bakgrunnen.",
     "allConnected": "Alle tilgjengelige tjenester er tilkoblet.",
     "cloudOnly": "Kun i skyen",
-    "cloudOnlyHint": "Tilgjengelig i Torqvoice Cloud",
+    "cloudOnlyHint": "Tilgjengelig i abcontrol Cloud",
     "comingSoon": "Kommer snart",
     "comingSoonHint": "Ikke tilgjengelig ennå",
     "searchPlaceholder": "Søk i integrasjoner",
@@ -113,13 +113,13 @@
     "reconnect": "Koble til på nytt",
     "disconnect": "Koble fra",
     "disconnectTitle": "Koble fra {name}?",
-    "disconnectDescription": "Torqvoice glemmer kontoen og slutter å bruke den. Ingenting som allerede er sendt til eller lagret i {name} røres.",
-    "disconnectDescriptionCalendar": "Torqvoice glemmer kontoen og slutter å synkronisere. Arbeidsordrer som allerede ligger i {name} blir der. Opptatt tid som ble vist fra den kalenderen fjernes fra Torqvoice-kalenderen.",
-    "disconnectDescriptionConferencing": "Torqvoice glemmer kontoen og slutter å opprette møter. Møter som allerede er opprettet blir i {name}, og lenkene på arbeidsordrene beholdes.",
-    "disconnectDescriptionAccounting": "Torqvoice glemmer kontoen og slutter å sende og lese. Fakturaer, kunder og betalinger som allerede er i {name} blir der.",
+    "disconnectDescription": "abcontrol glemmer kontoen og slutter å bruke den. Ingenting som allerede er sendt til eller lagret i {name} røres.",
+    "disconnectDescriptionCalendar": "abcontrol glemmer kontoen og slutter å synkronisere. Arbeidsordrer som allerede ligger i {name} blir der. Opptatt tid som ble vist fra den kalenderen fjernes fra abcontrol-kalenderen.",
+    "disconnectDescriptionConferencing": "abcontrol glemmer kontoen og slutter å opprette møter. Møter som allerede er opprettet blir i {name}, og lenkene på arbeidsordrene beholdes.",
+    "disconnectDescriptionAccounting": "abcontrol glemmer kontoen og slutter å sende og lese. Fakturaer, kunder og betalinger som allerede er i {name} blir der.",
     "removeSetup": "Fjern",
     "removeSetupTitle": "Fjerne {name}?",
-    "removeSetupDescription": "Ingenting er koblet til ennå. Torqvoice glemmer det som ble fylt inn, og {name} går tilbake til listen over tilgjengelige tjenester.",
+    "removeSetupDescription": "Ingenting er koblet til ennå. abcontrol glemmer det som ble fylt inn, og {name} går tilbake til listen over tilgjengelige tjenester.",
     "removeSetupDone": "{name} fjernet",
     "removeSetupHint": "Skal du ikke gå videre med dette? Fjern det, så går tjenesten tilbake til listen nedenfor.",
     "disconnected": "Frakoblet",
@@ -157,7 +157,7 @@
     "inboundUrl": "Webhook-URL for innkommende meldinger",
     "inboundHintSecret": "Lim inn denne URL-en i leverandørens innstillinger for innkommende meldinger. Den inneholder en hemmelighet som identifiserer verkstedet ditt, så hold den for deg selv.",
     "inboundHintMeta": "Lim inn denne URL-en som callback-URL i Meta-appen din, sammen med verifiseringstokenet du la inn ovenfor, og abonner på messages.",
-    "inboundHintStripe": "Legg inn denne URL-en i Stripe-dashbordet: åpne Workbench, deretter Webhooks, velg Create an event destination og abonner på checkout.session.completed. Stripe viser så en signeringshemmelighet for endepunktet; lim den inn i feltet for signeringshemmelighet her, slik at hvert varsel kontrolleres mot signaturen sin. Inntil da bekrefter Torqvoice hvert varsel ved å spørre Stripe om selve betalingen.",
+    "inboundHintStripe": "Legg inn denne URL-en i Stripe-dashbordet: åpne Workbench, deretter Webhooks, velg Create an event destination og abonner på checkout.session.completed. Stripe viser så en signeringshemmelighet for endepunktet; lim den inn i feltet for signeringshemmelighet her, slik at hvert varsel kontrolleres mot signaturen sin. Inntil da bekrefter abcontrol hvert varsel ved å spørre Stripe om selve betalingen.",
     "inboundHintVipps": "Legg inn denne URL-en som callback-URL i Vipps MobilePay-portalen. Vipps krever også publiserte salgsvilkår, som settes under Innstillinger, Betaling.",
     "inboundHintPaypal": "Legg inn denne URL-en i PayPal-utviklerdashbordet under Webhooks, abonnert på PAYMENT.CAPTURE.COMPLETED.",
     "inboundHintPaystack": "Lim inn denne URL-en som Webhook URL i Paystack-dashbordet under Settings, API Keys & Webhooks. Paystack har én for testmodus og én for live-modus, så legg den inn i den modusen nøkkelen din hører til.",
@@ -186,14 +186,14 @@
     },
     "supersedes": "Å koble til {next} kobler fra {current}. Bare én kan være i bruk om gangen, så {current} tas ut av bruk i det {next} settes i gang.",
     "platformHandlesBackupsTitle": "Sikkerhetskopi er allerede inkludert",
-    "platformHandlesBackups": "Torqvoice tar allerede sikkerhetskopi av dette verkstedet hver time og beholder gjenopprettingspunkter i 30 dager. Koble til en bøtte hvis du også vil ha en kopi du eier selv, som kan leses uten Torqvoice.",
+    "platformHandlesBackups": "abcontrol tar allerede sikkerhetskopi av dette verkstedet hver time og beholder gjenopprettingspunkter i 30 dager. Koble til en bøtte hvis du også vil ha en kopi du eier selv, som kan leses uten abcontrol.",
     "platformHandlesBackupsLink": "Se gjenopprettingspunktene",
     "batchRetried": "{count, plural, =0 {Ingenting å prøve på nytt} one {# jobb lagt i kø igjen} other {# jobber lagt i kø igjen}}",
     "advanced": "Avansert",
     "generate": "Generer",
     "show": "Vis",
     "hide": "Skjul",
-    "generatedPasswordWarning": "Ta vare på en kopi av dette passordet et trygt sted, utenfor denne serveren. Uten det kan ingen åpne disse sikkerhetskopiene, heller ikke Torqvoice.",
+    "generatedPasswordWarning": "Ta vare på en kopi av dette passordet et trygt sted, utenfor denne serveren. Uten det kan ingen åpne disse sikkerhetskopiene, heller ikke abcontrol.",
     "backup": {
       "title": "Sikkerhetskopier",
       "description": "Når dette målet sist fikk en vellykket sikkerhetskopi, når neste kjører, og de siste kjøringene.",
@@ -314,7 +314,7 @@
     "exchange": "Leverandøren avviste påloggingen. Sjekk app-legitimasjonen og prøv igjen.",
     "identify": "Tilkoblet, men kontoen kunne ikke leses. Prøv å koble til på nytt.",
     "backupRunning": "En sikkerhetskopi kjører allerede.",
-    "restoreOwnerOnly": "På Torqvoice Cloud kan bare verkstedets eier gjenopprette en sikkerhetskopi.",
+    "restoreOwnerOnly": "På abcontrol Cloud kan bare verkstedets eier gjenopprette en sikkerhetskopi.",
     "restoreBusy": "En sikkerhetskopi eller gjenoppretting kjører allerede på denne serveren. Prøv igjen når den er ferdig."
   },
   "meeting": {
@@ -329,7 +329,7 @@
   },
   "connectors": {
     "google-calendar": {
-      "description": "Legg planlagte arbeidsordre i en Google Calendar, legg til en Google Meet-lenke og se kalenderens opptatte tid i Torqvoice.",
+      "description": "Legg planlagte arbeidsordre i en Google Calendar, legg til en Google Meet-lenke og se kalenderens opptatte tid i abcontrol.",
       "tenantHelp": "Opprett en OAuth-klient i Google Cloud Console (APIs & Services → Credentials), aktiver Google Calendar API, legg til omdirigerings-URI-en nedenfor og lim inn klient-ID og hemmelighet her.",
       "fields": {
         "clientId": "Klient-ID",
@@ -341,13 +341,13 @@
         "includeCustomer": "Ta med kundens navn og telefonnummer i hendelsen",
         "addConference": "Legg til et Google Meet-møte på hver planlagte arbeidsordre",
         "addConferenceHelp": "På: hver arbeidsordre som legges i kalenderen får et Google Meet-møte, og lenken vises på arbeidsordren. Av: legg til et Google Meet-møte på en enkelt arbeidsordre fra siden dens. Uansett får kunden lenken bare når du sender den.",
-        "pullEnabled": "Vis denne kalenderens opptatte tid i Torqvoice-kalenderen",
+        "pullEnabled": "Vis denne kalenderens opptatte tid i abcontrol-kalenderen",
         "pullEnabledHelp": "Skrivebeskyttet. Oppdateres hvert 15. minutt, én uke bakover og to måneder fremover."
       }
     },
     "microsoft-365": {
       "name": "Microsoft 365-kalender",
-      "description": "Legg planlagte arbeidsordre i en Outlook-kalender, legg til en Microsoft Teams-lenke og se kalenderens opptatte tid i Torqvoice.",
+      "description": "Legg planlagte arbeidsordre i en Outlook-kalender, legg til en Microsoft Teams-lenke og se kalenderens opptatte tid i abcontrol.",
       "tenantHelp": "Registrer en applikasjon i Microsoft Entra (App registrations), tillat både personlige kontoer og jobbkontoer, legg til omdirigerings-URI-en nedenfor som en Web-plattform, opprett en klienthemmelighet og lim inn begge her.",
       "fields": {
         "clientId": "Applikasjons-ID (klient-ID)",
@@ -359,7 +359,7 @@
         "includeCustomer": "Ta med kundens navn og telefonnummer i hendelsen",
         "addConference": "Legg til et Microsoft Teams-møte på hver planlagte arbeidsordre",
         "addConferenceHelp": "På: hver arbeidsordre som legges i kalenderen får et Microsoft Teams-møte, og lenken vises på arbeidsordren. Av: legg til et Microsoft Teams-møte på en enkelt arbeidsordre fra siden dens. Uansett får kunden lenken bare når du sender den.",
-        "pullEnabled": "Vis denne kalenderens opptatte tid i Torqvoice-kalenderen",
+        "pullEnabled": "Vis denne kalenderens opptatte tid i abcontrol-kalenderen",
         "pullEnabledHelp": "Skrivebeskyttet. Oppdateres hvert 15. minutt, én uke bakover og to måneder fremover."
       }
     },
@@ -659,7 +659,7 @@
       "description": "Servicebeskrivelser, historikksammendrag, dokumentlesing og assistenten, besvart av en hvilken som helst server som snakker OpenAIs chat-API: Ollama, Open WebUI, LocalAI, vLLM, LM Studio, LiteLLM og lignende. Dataene dine blir på din egen maskinvare.",
       "fields": {
         "baseUrl": "Base-URL",
-        "baseUrlHelp": "Der serverens OpenAI-lignende API starter, inkludert stien: /v1 for Ollama, vLLM, LocalAI og LM Studio, /api for Open WebUI. Torqvoice legger til /models og /chat/completions.",
+        "baseUrlHelp": "Der serverens OpenAI-lignende API starter, inkludert stien: /v1 for Ollama, vLLM, LocalAI og LM Studio, /api for Open WebUI. abcontrol legger til /models og /chat/completions.",
         "apiKey": "API-nøkkel",
         "apiKeyHelp": "Bare hvis serveren krever en. Ollama og vLLM kjører vanligvis uten nøkkel; Open WebUI utsteder en under Innstillinger, Konto."
       },
@@ -669,13 +669,13 @@
       }
     },
     "stripe": {
-      "description": "Kortbetaling fra fakturalenken, rett inn på din egen Stripe-konto. Kunden betaler, Stripe sier fra til Torqvoice, og fakturaen merkes betalt av seg selv.",
+      "description": "Kortbetaling fra fakturalenken, rett inn på din egen Stripe-konto. Kunden betaler, Stripe sier fra til abcontrol, og fakturaen merkes betalt av seg selv.",
       "fields": {
         "secretKey": "Hemmelig nøkkel",
         "secretKeyHelp": "Fra Stripe-dashbordet under Developers, API keys. Testnøkler behandler ingenting ekte, så prøv en betaling med dem først og bytt til live-nøkler etterpå.",
         "publishableKey": "Publiserbar nøkkel",
         "webhookSecret": "Signeringshemmelighet for webhook",
-        "webhookSecretHelp": "Valgfri, og kan legges inn etter tilkobling. Stripe viser den under Reveal secret når varslings-URL-en fra denne siden er lagt inn som endepunkt. Med den verifiseres hvert varsel mot signaturen sin; uten den spør Torqvoice Stripe om betalingen før den registreres."
+        "webhookSecretHelp": "Valgfri, og kan legges inn etter tilkobling. Stripe viser den under Reveal secret når varslings-URL-en fra denne siden er lagt inn som endepunkt. Med den verifiseres hvert varsel mot signaturen sin; uten den spør abcontrol Stripe om betalingen før den registreres."
       },
       "settings": {
         "enabled": "Tilby på fakturalenker",
@@ -750,24 +750,24 @@
         "partsItemIdHelp": "La stå tomt, så opprettes en vare kalt Parts under inntektskontoen din første gang.",
         "taxAmounts": "Avgiftsbeløp",
         "taxAmountsHelp": "Som fakturert sender avgiften nøyaktig slik den står på fakturaen kunden fikk, så begge systemer stemmer på øret. Beregnet av QuickBooks lar QuickBooks bruke satsen på avgiftskoden, eller kundens adresse i USA, og loggen sier fra når totalene er ulike.",
-        "taxAmountsBilled": "Som fakturert i Torqvoice",
+        "taxAmountsBilled": "Som fakturert i abcontrol",
         "taxAmountsQuickbooks": "Beregnet av QuickBooks",
         "taxCodeId": "Avgiftskode for avgiftspliktige fakturaer",
-        "taxCodeIdHelp": "QuickBooks fører avgiften under en avgiftskode. Torqvoice velger koden med samme sats som hver faktura; denne brukes når ingen passer. Et amerikansk selskap bruker TAX med mindre du velger noe annet.",
+        "taxCodeIdHelp": "QuickBooks fører avgiften under en avgiftskode. abcontrol velger koden med samme sats som hver faktura; denne brukes når ingen passer. Et amerikansk selskap bruker TAX med mindre du velger noe annet.",
         "zeroTaxCodeId": "Avgiftskode for avgiftsfrie fakturaer",
         "zeroTaxCodeIdHelp": "Brukes når fakturaen er uten avgift eller kunden er fritatt. Et amerikansk selskap bruker NON med mindre du velger noe annet.",
         "pushPayments": "Registrer betalinger i QuickBooks",
         "depositAccountId": "Sett betalinger inn på",
         "depositAccountIdHelp": "La stå tomt for å bruke Undeposited Funds.",
         "manualPaidAsPayment": "Registrer en betaling når en faktura markeres som betalt for hånd",
-        "manualPaidAsPaymentHelp": "En faktura markert som betalt i Torqvoice uten betalingsføring får én betaling i QuickBooks for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
+        "manualPaidAsPaymentHelp": "En faktura markert som betalt i abcontrol uten betalingsføring får én betaling i QuickBooks for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
         "pullPayments": "Hent tilbake betalinger registrert i QuickBooks",
-        "pullPaymentsHelp": "Hvert 30. minutt. En betaling mottatt i QuickBooks mot en faktura fra Torqvoice registreres her på fakturaen."
+        "pullPaymentsHelp": "Hvert 30. minutt. En betaling mottatt i QuickBooks mot en faktura fra abcontrol registreres her på fakturaen."
       }
     },
     "xero": {
       "description": "Send utstedte fakturaer, kundene deres og betalingene deres til Xero, og hent tilbake betalinger registrert der.",
-      "tenantHelp": "Opprett en Web app på developer.xero.com under My Apps. På Configuration-siden kopierer du klient-ID-en, genererer en klienthemmelighet og legger inn omdirigerings-URI-en nedenfor. Skal betalinger registrert i Xero komme hit med en gang, åpner du Webhooks-siden til appen, legger inn Torqvoice-adressen din etterfulgt av /api/webhooks/xero som URL, krysser av for Invoices og Payments og legger inn webhook-nøkkelen nedenfor.",
+      "tenantHelp": "Opprett en Web app på developer.xero.com under My Apps. På Configuration-siden kopierer du klient-ID-en, genererer en klienthemmelighet og legger inn omdirigerings-URI-en nedenfor. Skal betalinger registrert i Xero komme hit med en gang, åpner du Webhooks-siden til appen, legger inn abcontrol-adressen din etterfulgt av /api/webhooks/xero som URL, krysser av for Invoices og Payments og legger inn webhook-nøkkelen nedenfor.",
       "fields": {
         "clientId": "Klient-ID",
         "clientSecret": "Klienthemmelighet",
@@ -788,14 +788,14 @@
         "invoiceStatusSubmitted": "Venter på godkjenning",
         "invoiceStatusDraft": "Utkast",
         "invoiceNumbers": "Fakturanumre",
-        "invoiceNumbersHelp": "Behold nummeret fra Torqvoice så begge systemer stemmer, eller la Xero nummerere fakturaen i sin egen nummerserie. Med nummerering i Xero velger du fakturanummeret fra Torqvoice som referanse, så du finner igjen hver faktura.",
-        "invoiceNumbersTorqvoice": "Bruk nummeret fra Torqvoice",
+        "invoiceNumbersHelp": "Behold nummeret fra abcontrol så begge systemer stemmer, eller la Xero nummerere fakturaen i sin egen nummerserie. Med nummerering i Xero velger du fakturanummeret fra abcontrol som referanse, så du finner igjen hver faktura.",
+        "invoiceNumbersAbcontrol": "Bruk nummeret fra abcontrol",
         "invoiceNumbersXero": "La Xero nummerere dem",
         "reference": "Referanse",
         "referenceHelp": "Det som legges i referansefeltet (Reference) på fakturaen i Xero. Det vises på fakturaen og i lister og søk der.",
         "referenceVehicle": "Kjøretøy og registreringsnummer",
         "referenceTitle": "Jobbtittel",
-        "referenceInvoiceNumber": "Fakturanummer fra Torqvoice",
+        "referenceInvoiceNumber": "Fakturanummer fra abcontrol",
         "referenceCustomerReference": "Referanse / bestillingsnr. fra arbeidsordren (kjøretøy og registreringsnummer når den mangler)",
         "referenceNone": "Ingenting",
         "includeVehicle": "Oppgi kjøretøyet på fakturaen",
@@ -824,10 +824,10 @@
         "matchItemsByPartNumberHelp": "En del med samme nummer som varekoden til en vare i Xero selges som den varen, så lagerbeholdningen i Xero går ned. Xero avviser fakturaen når en lagerført vare ikke har nok på lager.",
         "taxAmounts": "Avgiftsbeløp",
         "taxAmountsHelp": "Som fakturert sender avgiften på hver linje nøyaktig slik den står på fakturaen kunden fikk, så begge systemer stemmer på øret. Beregnet av Xero lar Xero bruke prosenten i avgiftssatsen på hver linje, og loggen sier fra når totalene er ulike.",
-        "taxAmountsBilled": "Som fakturert i Torqvoice",
+        "taxAmountsBilled": "Som fakturert i abcontrol",
         "taxAmountsXero": "Beregnet av Xero",
         "taxType": "Avgiftssats for avgiftspliktige linjer",
-        "taxTypeHelp": "Torqvoice velger avgiftssatsen i Xero med samme prosent som hver faktura, for eksempel GST on Income. Velg en her for å alltid bruke den i stedet.",
+        "taxTypeHelp": "abcontrol velger avgiftssatsen i Xero med samme prosent som hver faktura, for eksempel GST on Income. Velg en her for å alltid bruke den i stedet.",
         "zeroTaxType": "Avgiftssats for avgiftsfrie linjer",
         "zeroTaxTypeHelp": "Brukes for linjer uten avgift og for kunder som er fritatt. La stå tomt for å bruke GST Free Income, Zero Rated eller No GST, avhengig av hva organisasjonen har.",
         "tracking1": "Sporingsvalg",
@@ -835,11 +835,11 @@
         "tracking2": "Sporingsvalg 2",
         "tracking2Help": "Et valg fra den andre sporingskategorien, hvis organisasjonen har to.",
         "sendFromXero": "Send fakturaen til kunden på e-post fra Xero",
-        "sendFromXeroHelp": "Xero sender sin egen kopi av fakturaen til kundens e-post, med eventuelle nettbetalingsvalg som er satt opp i Xero. Slå dette av hvis Torqvoice allerede sender fakturaen, så kunden ikke får den to ganger.",
+        "sendFromXeroHelp": "Xero sender sin egen kopi av fakturaen til kundens e-post, med eventuelle nettbetalingsvalg som er satt opp i Xero. Slå dette av hvis abcontrol allerede sender fakturaen, så kunden ikke får den to ganger.",
         "markAsSent": "Merk fakturaer som sendt i Xero",
-        "markAsSentHelp": "Torqvoice leverer fakturaen, så Xero viser den som sendt i stedet for å vente på at noen sender den derfra. Gjelder godkjente fakturaer.",
+        "markAsSentHelp": "abcontrol leverer fakturaen, så Xero viser den som sendt i stedet for å vente på at noen sender den derfra. Gjelder godkjente fakturaer.",
         "attachPdf": "Legg ved faktura-PDF-en",
-        "attachPdfHelp": "Fakturaen kunden fikk fra Torqvoice, legges ved fakturaen i Xero.",
+        "attachPdfHelp": "Fakturaen kunden fikk fra abcontrol, legges ved fakturaen i Xero.",
         "updateContacts": "Hold kundeopplysningene oppdatert i Xero",
         "updateContactsHelp": "Endrer du navn, e-post, telefon, adresse eller organisasjonsnummer på en kunde her, kopieres det til kontakten i Xero. Avslått blir kontakter bare opprettet, og deretter står de slik regnskapsføreren har dem.",
         "sameEmail": "Kunder med samme e-post",
@@ -850,7 +850,7 @@
         "voidOnDeleteHelp": "En faktura med betalinger i Xero annulleres aldri; loggen viser at den ble stående urørt.",
         "pushPayments": "Registrer betalinger i Xero",
         "paymentAccount": "Sett betalinger inn på",
-        "paymentAccountHelp": "Bankkontoen i Xero som betalinger registrert i Torqvoice settes inn på. La stå tom for å bruke den første bankkontoen.",
+        "paymentAccountHelp": "Bankkontoen i Xero som betalinger registrert i abcontrol settes inn på. La stå tom for å bruke den første bankkontoen.",
         "cashAccount": "Kontantbetalinger inn på",
         "cardAccount": "Kortbetalinger inn på",
         "transferAccount": "Bankoverføringer inn på",
@@ -858,9 +858,9 @@
         "methodAccountHelp": "La stå tom for å bruke kontoen ovenfor.",
         "onlineAccountHelp": "Betalinger tatt imot gjennom Stripe, PayPal, Vipps og de andre betalingsintegrasjonene, ofte en mellomregningskonto. La stå tom for å bruke kontoen ovenfor.",
         "manualPaidAsPayment": "Registrer en betaling når en faktura markeres som betalt for hånd",
-        "manualPaidAsPaymentHelp": "En faktura markert som betalt i Torqvoice uten betalingsføring får én betaling i Xero for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
+        "manualPaidAsPaymentHelp": "En faktura markert som betalt i abcontrol uten betalingsføring får én betaling i Xero for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
         "pullPayments": "Hent tilbake betalinger registrert i Xero",
-        "pullPaymentsHelp": "En betaling registrert i Xero mot en faktura fra Torqvoice registreres her på fakturaen: med en gang hvis webhooken er satt opp, ellers innen 30 minutter."
+        "pullPaymentsHelp": "En betaling registrert i Xero mot en faktura fra abcontrol registreres her på fakturaen: med en gang hvis webhooken er satt opp, ellers innen 30 minutter."
       }
     },
     "zoho-books": {
@@ -883,14 +883,14 @@
         "invoiceStatusSent": "Sendt",
         "invoiceStatusDraft": "Utkast",
         "invoiceNumbers": "Fakturanumre",
-        "invoiceNumbersHelp": "Behold nummeret fra Torqvoice så begge systemer stemmer, eller la Zoho Books nummerere fakturaen i sin egen nummerserie. Med nummerering i Zoho velger du fakturanummeret fra Torqvoice som referanse, så du finner igjen hver faktura.",
-        "invoiceNumbersTorqvoice": "Bruk nummeret fra Torqvoice",
+        "invoiceNumbersHelp": "Behold nummeret fra abcontrol så begge systemer stemmer, eller la Zoho Books nummerere fakturaen i sin egen nummerserie. Med nummerering i Zoho velger du fakturanummeret fra abcontrol som referanse, så du finner igjen hver faktura.",
+        "invoiceNumbersAbcontrol": "Bruk nummeret fra abcontrol",
         "invoiceNumbersZoho": "La Zoho Books nummerere dem",
         "reference": "Referanse",
         "referenceHelp": "Det som legges i feltet Reference# på fakturaen i Zoho Books. Det vises på fakturaen og i lister og søk der.",
         "referenceVehicle": "Kjøretøy og registreringsnummer",
         "referenceTitle": "Jobbtittel",
-        "referenceInvoiceNumber": "Fakturanummer fra Torqvoice",
+        "referenceInvoiceNumber": "Fakturanummer fra abcontrol",
         "referenceCustomerReference": "Referanse / bestillingsnr. fra arbeidsordren (kjøretøy og registreringsnummer når den mangler)",
         "referenceNone": "Ingenting",
         "includeVehicle": "Oppgi kjøretøyet på fakturaen",
@@ -921,15 +921,15 @@
         "matchItemsByPartNumber": "Koble deler til Zoho-varer via delenummer",
         "matchItemsByPartNumberHelp": "En del med samme nummer som SKU-en til en vare i Zoho Books selges som den varen, så lagerbeholdningen i Zoho går ned. Slå på SKU under Settings, Items i Zoho Books, ellers finner den ingenting.",
         "taxId": "Avgift for avgiftspliktige linjer",
-        "taxIdHelp": "Torqvoice velger avgiften i Zoho Books med samme prosent som hver faktura. Velg en her for når flere har samme prosent, eller ingen passer.",
+        "taxIdHelp": "abcontrol velger avgiften i Zoho Books med samme prosent som hver faktura. Velg en her for når flere har samme prosent, eller ingen passer.",
         "zeroTaxId": "Avgift for avgiftsfrie linjer",
         "zeroTaxIdHelp": "Brukes for linjer uten avgift og for kunder som er fritatt, når organisasjonen har en avgift på 0 % for dem. La stå tomt for å sende de linjene uten avgift.",
         "roundingAdjustment": "La totalen stemme på øret",
         "roundingAdjustmentHelp": "Zoho Books regner ut avgiften selv. Når totalen der havner et øre eller to unna fakturaen kunden fikk, føres differansen som avrundingsjustering i Zoho, så begge systemer stemmer. Avslått sier loggen fra når de er ulike.",
         "sendFromZoho": "Send fakturaen til kunden på e-post fra Zoho Books",
-        "sendFromZohoHelp": "Zoho Books sender sin egen kopi av fakturaen til kundens e-post, med eventuelle nettbetalingsvalg som er satt opp i Zoho. Slå dette av hvis Torqvoice allerede sender fakturaen, så kunden ikke får den to ganger.",
+        "sendFromZohoHelp": "Zoho Books sender sin egen kopi av fakturaen til kundens e-post, med eventuelle nettbetalingsvalg som er satt opp i Zoho. Slå dette av hvis abcontrol allerede sender fakturaen, så kunden ikke får den to ganger.",
         "attachPdf": "Legg ved faktura-PDF-en",
-        "attachPdfHelp": "Fakturaen kunden fikk fra Torqvoice, legges ved fakturaen i Zoho Books og byttes ut når den endres.",
+        "attachPdfHelp": "Fakturaen kunden fikk fra abcontrol, legges ved fakturaen i Zoho Books og byttes ut når den endres.",
         "updateContacts": "Hold kundeopplysningene oppdatert i Zoho Books",
         "updateContactsHelp": "Endrer du navn, e-post, telefon eller adresse på en kunde her, kopieres det til kontakten i Zoho Books. Avslått blir kontakter bare opprettet, og deretter står de slik regnskapsføreren har dem.",
         "sameEmail": "Kunder med samme e-post",
@@ -940,7 +940,7 @@
         "voidOnDeleteHelp": "Et utkast slettes og en sendt faktura annulleres. En faktura med betalinger i Zoho Books røres aldri; loggen viser at den ble stående urørt.",
         "pushPayments": "Registrer betalinger i Zoho Books",
         "paymentAccount": "Sett inn på",
-        "paymentAccountHelp": "Kontoen i Zoho Books som betalinger registrert i Torqvoice settes inn på. La stå tom for å bruke Undeposited Funds.",
+        "paymentAccountHelp": "Kontoen i Zoho Books som betalinger registrert i abcontrol settes inn på. La stå tom for å bruke Undeposited Funds.",
         "cashAccount": "Kontantbetalinger inn på",
         "cardAccount": "Kortbetalinger inn på",
         "transferAccount": "Bankoverføringer inn på",
@@ -948,9 +948,9 @@
         "methodAccountHelp": "La stå tom for å bruke kontoen ovenfor.",
         "onlineAccountHelp": "Betalinger tatt imot gjennom Stripe, PayPal, Vipps, Paystack og de andre betalingsintegrasjonene, ofte en mellomregningskonto. La stå tom for å bruke kontoen ovenfor.",
         "manualPaidAsPayment": "Registrer en betaling når en faktura markeres som betalt for hånd",
-        "manualPaidAsPaymentHelp": "En faktura markert som betalt i Torqvoice uten betalingsføring får én betaling i Zoho Books for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
+        "manualPaidAsPaymentHelp": "En faktura markert som betalt i abcontrol uten betalingsføring får én betaling i Zoho Books for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
         "pullPayments": "Hent tilbake betalinger registrert i Zoho Books",
-        "pullPaymentsHelp": "En betaling registrert i Zoho Books mot en faktura fra Torqvoice registreres her på fakturaen innen 30 minutter, og en betaling som slettes der, fjernes her."
+        "pullPaymentsHelp": "En betaling registrert i Zoho Books mot en faktura fra abcontrol registreres her på fakturaen innen 30 minutter, og en betaling som slettes der, fjernes her."
       }
     },
     "fiken": {
@@ -969,7 +969,7 @@
         "startDate": "Bare fakturaer datert fra og med",
         "startDateHelp": "La stå tomt for å sende alle utstedte fakturaer. Bruk datoen regnskapet flyttet til Fiken, så eldre fakturaer ikke føres to ganger.",
         "attachPdf": "Legg ved faktura-PDF-en",
-        "attachPdfHelp": "En faktura går inn i Fiken som et salg (Annet salg) med fakturanummeret fra Torqvoice. Med dette på legges PDF-en kunden fikk ved salget som bilag.",
+        "attachPdfHelp": "En faktura går inn i Fiken som et salg (Annet salg) med fakturanummeret fra abcontrol. Med dette på legges PDF-en kunden fikk ved salget som bilag.",
         "customerReferenceInText": "Legg kundens referanse / bestillingsnr. i teksten på salget",
         "customerReferenceInTextHelp": "Et salg i Fiken har ikke noe felt for referanse, så Referanse / bestillingsnr. fra arbeidsordren settes foran første linje som Deres ref. Fiken kan ikke endre et salg når det er ført: en referanse som legges til etter at fakturaen er overført, sendes ikke.",
         "laborAccount": "Inntektskonto for arbeid",
@@ -989,16 +989,16 @@
         "paymentAccount": "Sett betalinger inn på",
         "paymentAccountHelp": "La stå tom for å bruke foretakets første bankkonto.",
         "manualPaidAsPayment": "Registrer en betaling når en faktura markeres som betalt for hånd",
-        "manualPaidAsPaymentHelp": "En faktura markert som betalt i Torqvoice uten betalingsføring får én betaling i Fiken for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
+        "manualPaidAsPaymentHelp": "En faktura markert som betalt i abcontrol uten betalingsføring får én betaling i Fiken for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
         "pullPayments": "Hent tilbake betalinger registrert i Fiken",
-        "pullPaymentsHelp": "Hvert 30. minutt. En betaling mottatt i Fiken mot en faktura fra Torqvoice registreres her på fakturaen."
+        "pullPaymentsHelp": "Hvert 30. minutt. En betaling mottatt i Fiken mot en faktura fra abcontrol registreres her på fakturaen."
       }
     },
     "tripletex": {
       "description": "Send utstedte fakturaer, kundene deres og betalingene deres til Tripletex, og hent tilbake betalinger registrert der.",
       "fields": {
         "apiToken": "Tripletex-nøkkel",
-        "apiTokenHelpEmployee": "Lag en brukernøkkel i Tripletex: åpne personen under «Lønn > Ansatte» (eller «Kunde > Kontakter»), gå til fanen «API-tilgang» og velg «Ny nøkkel». Velg Torqvoice under «Applikasjon» (eller velg «Tilpasset oppsett» og skriv Torqvoice som «Applikasjonsnavn»), fyll inn «Gi nøkkelen et navn» og velg «Opprett nøkkel». Lim inn nøkkelen her; Tripletex viser den bare én gang.",
+        "apiTokenHelpEmployee": "Lag en brukernøkkel i Tripletex: åpne personen under «Lønn > Ansatte» (eller «Kunde > Kontakter»), gå til fanen «API-tilgang» og velg «Ny nøkkel». Velg abcontrol under «Applikasjon» (eller velg «Tilpasset oppsett» og skriv abcontrol som «Applikasjonsnavn»), fyll inn «Gi nøkkelen et navn» og velg «Opprett nøkkel». Lim inn nøkkelen her; Tripletex viser den bare én gang.",
         "apiTokenHelpCompany": "Lag en API-nøkkel i Tripletex under «Selskap > API-nøkler» med «Opprett nøkkel» (en brukeradministrator kan gjøre dette; tilleggstjenesten «Integrasjoner» må være aktiv). La utløpsdatoen stå tom, ellers stopper koblingen den dagen. Lim inn nøkkelen her; Tripletex viser den bare én gang."
       },
       "settings": {
@@ -1010,14 +1010,14 @@
         "startDate": "Bare fakturaer datert fra og med",
         "startDateHelp": "La stå tomt for å sende alle utstedte fakturaer. Bruk datoen regnskapet flyttet til Tripletex, så eldre fakturaer ikke føres to ganger.",
         "invoiceNumbers": "Fakturanumre",
-        "invoiceNumbersHelp": "Tripletex tar bare imot nummeret fra Torqvoice når det er et heltall, for eksempel 20261043. Et nummer med bokstaver eller bindestrek, som 2026-1043, sendes ikke: endre Fakturanummerformat under Innstillinger, Faktura og tilbud, Generelt, eller la Tripletex nummerere fakturaene og behold nummeret fra Torqvoice i fakturakommentaren. Tripletex nummererer sine egne kreditnotaer fra 1, så et langt format som '{year}' holder dem unna fakturanumrene.",
-        "invoiceNumbersTorqvoice": "Bruk nummeret fra Torqvoice",
+        "invoiceNumbersHelp": "Tripletex tar bare imot nummeret fra abcontrol når det er et heltall, for eksempel 20261043. Et nummer med bokstaver eller bindestrek, som 2026-1043, sendes ikke: endre Fakturanummerformat under Innstillinger, Faktura og tilbud, Generelt, eller la Tripletex nummerere fakturaene og behold nummeret fra abcontrol i fakturakommentaren. Tripletex nummererer sine egne kreditnotaer fra 1, så et langt format som '{year}' holder dem unna fakturanumrene.",
+        "invoiceNumbersAbcontrol": "Bruk nummeret fra abcontrol",
         "invoiceNumbersTripletex": "La Tripletex nummerere dem",
         "reference": "Referanse",
         "referenceHelp": "Det som legges i feltet Referanse på ordren i Tripletex, og som vises på fakturaen der.",
         "referenceVehicle": "Kjøretøy og registreringsnummer",
         "referenceTitle": "Jobbtittel",
-        "referenceInvoiceNumber": "Fakturanummer fra Torqvoice",
+        "referenceInvoiceNumber": "Fakturanummer fra abcontrol",
         "referenceCustomerReference": "Referanse / bestillingsnr. fra arbeidsordren (kjøretøy og registreringsnummer når den mangler)",
         "referenceNone": "Ingenting",
         "includeVehicle": "Oppgi kjøretøyet på fakturaen",
@@ -1037,14 +1037,14 @@
         "department": "Avdeling",
         "departmentHelp": "Valgfri. Hver faktura bokføres på denne avdelingen i Tripletex, for rapporter per sted eller team.",
         "attachPdf": "Legg ved faktura-PDF-en",
-        "attachPdfHelp": "PDF-en kunden fikk fra Torqvoice, arkiveres på bilaget til fakturaen i Tripletex.",
+        "attachPdfHelp": "PDF-en kunden fikk fra abcontrol, arkiveres på bilaget til fakturaen i Tripletex.",
         "updateContacts": "Hold kundeopplysningene oppdatert i Tripletex",
         "updateContactsHelp": "Endrer du navn, e-post, telefon eller organisasjonsnummer på en kunde her, kopieres det til Tripletex. Avslått blir kunder bare opprettet, og deretter står de slik regnskapsføreren har dem.",
         "creditOnDelete": "Krediter Tripletex-fakturaen når jobben slettes her",
         "creditOnDeleteHelp": "En faktura med betalinger i Tripletex krediteres aldri; loggen viser at den ble stående urørt.",
         "pushPayments": "Registrer betalinger i Tripletex",
         "paymentType": "Betalingstype",
-        "paymentTypeHelp": "Betalinger registrert i Torqvoice registreres i Tripletex med denne betalingstypen, som bestemmer hvilken konto pengene går til. La stå tomt for å bruke den første betalingstypen der.",
+        "paymentTypeHelp": "Betalinger registrert i abcontrol registreres i Tripletex med denne betalingstypen, som bestemmer hvilken konto pengene går til. La stå tomt for å bruke den første betalingstypen der.",
         "cashPaymentType": "Betalingstype for kontant",
         "cardPaymentType": "Betalingstype for kort",
         "transferPaymentType": "Betalingstype for bankoverføringer",
@@ -1052,13 +1052,13 @@
         "methodPaymentTypeHelp": "La stå tomt for å bruke betalingstypen ovenfor.",
         "onlinePaymentTypeHelp": "Betalinger tatt imot gjennom Stripe, PayPal, Vipps og de andre betalingsintegrasjonene, ofte en mellomregningskonto. La stå tomt for å bruke betalingstypen ovenfor.",
         "manualPaidAsPayment": "Registrer en betaling når en faktura markeres som betalt for hånd",
-        "manualPaidAsPaymentHelp": "En faktura markert som betalt i Torqvoice uten betalingsføring får én betaling i Tripletex for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
+        "manualPaidAsPaymentHelp": "En faktura markert som betalt i abcontrol uten betalingsføring får én betaling i Tripletex for det den fortsatt viser som skyldig der. Avslått blir den stående åpen der til en betaling registreres.",
         "pullPayments": "Hent tilbake betalinger registrert i Tripletex",
-        "pullPaymentsHelp": "Hvert 30. minutt. En betaling registrert i Tripletex mot en faktura fra Torqvoice registreres her på fakturaen, og en som reverseres der, fjernes igjen."
+        "pullPaymentsHelp": "Hvert 30. minutt. En betaling registrert i Tripletex mot en faktura fra abcontrol registreres her på fakturaen, og en som reverseres der, fjernes igjen."
       }
     },
     "billit": {
-      "description": "Send fakturaer og kreditnotaer som e-faktura over Peppol (EHF i Norge) gjennom din egen Billit-konto. Torqvoice lager hver e-faktura, sjekker at kjøperen kan ta imot den, og Billit leverer den til kjøperens regnskapssystem. Billit kontrollerer hvert dokument mot Peppol-reglene før det sendes, og fakturerer kontoen din for det du sender.",
+      "description": "Send fakturaer og kreditnotaer som e-faktura over Peppol (EHF i Norge) gjennom din egen Billit-konto. abcontrol lager hver e-faktura, sjekker at kjøperen kan ta imot den, og Billit leverer den til kjøperens regnskapssystem. Billit kontrollerer hvert dokument mot Peppol-reglene før det sendes, og fakturerer kontoen din for det du sender.",
       "fields": {
         "apiKey": "API-nøkkel",
         "apiKeyHelp": "Kopier API-nøkkelen fra Billit-kontoen din (my.billit.be). En sandkassekonto (my.sandbox.billit.be) har sin egen nøkkel.",
@@ -1124,7 +1124,7 @@
         "apiKey": "API-nøkkel",
         "apiKeyHelp": "En OpenAI-nøkkel fra platform.openai.com under API keys; OpenAI fakturerer bruken per minutt. For en egen server bare hvis den krever en.",
         "baseUrl": "Serveradresse",
-        "baseUrlHelp": "La stå tomt for å bruke OpenAI. For en egen server (en lokal Whisper, LocalAI, Groq): der serverens OpenAI-lignende API starter, inkludert stien, for eksempel /v1. Torqvoice legger til /audio/transcriptions."
+        "baseUrlHelp": "La stå tomt for å bruke OpenAI. For en egen server (en lokal Whisper, LocalAI, Groq): der serverens OpenAI-lignende API starter, inkludert stien, for eksempel /v1. abcontrol legger til /audio/transcriptions."
       },
       "settings": {
         "model": "Modell",
@@ -1140,10 +1140,10 @@
       "description": "Krypterte sikkerhetskopier av dette verkstedet til en bøtte du eier hos Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner Object Storage eller annen S3-kompatibel lagring, etter en tidsplan du velger. Etter første kjøring lastes bare det som er endret opp, så sikkerhetskopier hver time forblir billige.",
       "fields": {
         "accessKeyId": "Tilgangsnøkkel-ID",
-        "accessKeyIdHelp": "En nøkkel fra lagringsleverandøren din med tillatelse til å liste, lese, skrive og slette objekter i bøtta. Lag en egen nøkkel bare for Torqvoice, så den kan trekkes tilbake for seg selv.",
+        "accessKeyIdHelp": "En nøkkel fra lagringsleverandøren din med tillatelse til å liste, lese, skrive og slette objekter i bøtta. Lag en egen nøkkel bare for abcontrol, så den kan trekkes tilbake for seg selv.",
         "secretAccessKey": "Hemmelig tilgangsnøkkel",
         "password": "Passord for sikkerhetskopier",
-        "passwordHelp": "Hver sikkerhetskopi krypteres med dette passordet. Finn på et eller trykk Generer, og ta vare på en kopi utenfor denne serveren: uten det kan ingen åpne disse sikkerhetskopiene, heller ikke Torqvoice. For å koble til igjen lagring som allerede har sikkerhetskopier fra Torqvoice, skriv inn passordet de ble laget med.",
+        "passwordHelp": "Hver sikkerhetskopi krypteres med dette passordet. Finn på et eller trykk Generer, og ta vare på en kopi utenfor denne serveren: uten det kan ingen åpne disse sikkerhetskopiene, heller ikke abcontrol. For å koble til igjen lagring som allerede har sikkerhetskopier fra abcontrol, skriv inn passordet de ble laget med.",
         "endpoint": "Egendefinert endepunkt",
         "endpointHelp": "Bare for valget Annen S3-kompatibel lagring: S3-adressen til din egen lagring, for eksempel en MinIO-server, som vertsnavn med port om nødvendig."
       },
@@ -1182,7 +1182,7 @@
         "monthDay": "Dag i måneden",
         "monthDayLast": "Siste dag",
         "contents": "Innhold",
-        "contentsHelp": "Hemmelige nøkler er de dette verkstedet har skrevet inn i Torqvoice: nøkler for betaling, AI og webhooks. Hver sikkerhetskopi krypteres uansett med passordet for sikkerhetskopier. En sikkerhetskopi inneholder verkstedets data og, hvis du velger det, filene. Brukerkontoer og passord er ikke med: på en ny server logger du inn, inviterer teamet og gjenoppretter dataene i det verkstedet.",
+        "contentsHelp": "Hemmelige nøkler er de dette verkstedet har skrevet inn i abcontrol: nøkler for betaling, AI og webhooks. Hver sikkerhetskopi krypteres uansett med passordet for sikkerhetskopier. En sikkerhetskopi inneholder verkstedets data og, hvis du velger det, filene. Brukerkontoer og passord er ikke med: på en ny server logger du inn, inviterer teamet og gjenoppretter dataene i det verkstedet.",
         "contentsData": "Bare data",
         "contentsDataAndSecrets": "Data og hemmelige nøkler",
         "includeFiles": "Ta med bilder og filer",
@@ -1200,7 +1200,7 @@
       "description": "Krypterte sikkerhetskopier av dette verkstedet til en mappe på denne serveren: volumet for sikkerhetskopier i compose-filen, eller en nettverksdisk montert der. En kopi på samme disk som databasen er ikke trygg alene; kombiner den med lagring et annet sted.",
       "fields": {
         "password": "Passord for sikkerhetskopier",
-        "passwordHelp": "Hver sikkerhetskopi krypteres med dette passordet. Finn på et eller trykk Generer, og ta vare på en kopi utenfor denne serveren: uten det kan ingen åpne disse sikkerhetskopiene, heller ikke Torqvoice. For å koble til igjen lagring som allerede har sikkerhetskopier fra Torqvoice, skriv inn passordet de ble laget med."
+        "passwordHelp": "Hver sikkerhetskopi krypteres med dette passordet. Finn på et eller trykk Generer, og ta vare på en kopi utenfor denne serveren: uten det kan ingen åpne disse sikkerhetskopiene, heller ikke abcontrol. For å koble til igjen lagring som allerede har sikkerhetskopier fra abcontrol, skriv inn passordet de ble laget med."
       },
       "settings": {
         "folder": "Mappe",
@@ -1224,7 +1224,7 @@
         "monthDay": "Dag i måneden",
         "monthDayLast": "Siste dag",
         "contents": "Innhold",
-        "contentsHelp": "Hemmelige nøkler er de dette verkstedet har skrevet inn i Torqvoice: nøkler for betaling, AI og webhooks. Hver sikkerhetskopi krypteres uansett med passordet for sikkerhetskopier. En sikkerhetskopi inneholder verkstedets data og, hvis du velger det, filene. Brukerkontoer og passord er ikke med: på en ny server logger du inn, inviterer teamet og gjenoppretter dataene i det verkstedet.",
+        "contentsHelp": "Hemmelige nøkler er de dette verkstedet har skrevet inn i abcontrol: nøkler for betaling, AI og webhooks. Hver sikkerhetskopi krypteres uansett med passordet for sikkerhetskopier. En sikkerhetskopi inneholder verkstedets data og, hvis du velger det, filene. Brukerkontoer og passord er ikke med: på en ny server logger du inn, inviterer teamet og gjenoppretter dataene i det verkstedet.",
         "contentsData": "Bare data",
         "contentsDataAndSecrets": "Data og hemmelige nøkler",
         "includeFiles": "Ta med bilder og filer",
@@ -1238,10 +1238,10 @@
       }
     },
     "torqvoice-codes": {
-      "description": "Se hva en feilkode betyr på kjøretøyet foran deg, på ditt eget språk: betydningen, sannsynlige årsaker og relaterte koder. Skriv eller lim inn koder på en arbeidsordre, så blir de observasjoner med betydningen lagret, slik at utskrifter og historikk aldri venter på en tilkobling. Driftes av Torqvoice og inkludert i alle skyabonnementer. Et oppslag sender bare merke, modell, år og motor, aldri VIN, registreringsnummer eller kunde.",
+      "description": "Se hva en feilkode betyr på kjøretøyet foran deg, på ditt eget språk: betydningen, sannsynlige årsaker og relaterte koder. Skriv eller lim inn koder på en arbeidsordre, så blir de observasjoner med betydningen lagret, slik at utskrifter og historikk aldri venter på en tilkobling. Driftes av abcontrol og inkludert i alle skyabonnementer. Et oppslag sender bare merke, modell, år og motor, aldri VIN, registreringsnummer eller kunde.",
       "fields": {
         "apiToken": "Tilgangsnøkkel",
-        "apiTokenHelp": "Nøkkelen Torqvoice ga deg for kodetjenesten."
+        "apiTokenHelp": "Nøkkelen abcontrol ga deg for kodetjenesten."
       },
       "settings": {}
     }
@@ -1286,12 +1286,12 @@
     "overdueNever": "Ingen sikkerhetskopi til {name} er fullført ennå.",
     "overdueSubject": "Sikkerhetskopi til {name} er forsinket",
     "openToSee": "Åpne Innstillinger, Integrasjoner, {name} for å se hva som gikk galt.",
-    "platformName": "Sikkerhetskopier fra Torqvoice",
+    "platformName": "Sikkerhetskopier fra abcontrol",
     "restoredTitle": "Verkstedet er gjenopprettet",
     "restoredSubject": "Verkstedet ditt ble gjenopprettet fra en sikkerhetskopi",
     "restoredIntro": "{name}: verkstedet ble satt tilbake til gjenopprettingspunkt {snapshot} {time}. Alt som ble lagt inn etter det punktet, finnes ikke lenger i verkstedet.",
     "restoredByMember": "Et medlem av verkstedet ditt ba om denne gjenopprettingen.",
-    "restoredBySupport": "Torqvoice-supporten gjorde dette etter forespørsel fra deg. Oppgitt grunn: {reason}",
+    "restoredBySupport": "abcontrol-supporten gjorde dette etter forespørsel fra deg. Oppgitt grunn: {reason}",
     "noReason": "ingen oppgitt",
     "restoredUndo": "Først ble det tatt en kopi av verkstedet slik det var rett før gjenopprettingen, og den beholdes i 90 dager. Kontakt supporten for å gå tilbake til den."
   },

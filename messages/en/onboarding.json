@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "This installation already has its workshop",
-    "description": "Torqvoice here runs one workshop, and it has been set up. To work in it, ask its owner to invite {email} from Settings, then Team.",
+    "description": "abcontrol here runs one workshop, and it has been set up. To work in it, ask its owner to invite {email} from Settings, then Team.",
     "signOut": "Sign out"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Language",
       "languageBoth": "Your screens and your customers' invoices, quotes and emails use it.",
       "languageFromCountry": "Suggested for {country}. Your screens and your customers' invoices, quotes and emails use it.",
-      "languageMissing": "Torqvoice is not available in {language} yet, so English is suggested for {country}. Pick another language if you prefer.",
+      "languageMissing": "abcontrol is not available in {language} yet, so English is suggested for {country}. Pick another language if you prefer.",
       "languageScreensOnly": "Used on your screens.",
       "customerLanguageDifferent": "Use a different language for customers",
       "customerLanguageSame": "Same as mine ({language})",
@@ -191,7 +191,7 @@
       "yes": "Yes",
       "no": "No",
       "rate": "Standard rate",
-      "rateHint": "Typed by you. Torqvoice never guesses a tax rate; check it with your accountant.",
+      "rateHint": "Typed by you. abcontrol never guesses a tax rate; check it with your accountant.",
       "rateInvalid": "Enter a rate between 0 and 100.",
       "name": "Name on invoices",
       "namePlaceholder": "Tax",
@@ -246,7 +246,7 @@
       "customerAddress": "12 Station Road, Riverside",
       "laborLine": "Oil change and inspection",
       "partLine": "Oil filter",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Engine oil 5W-30",
       "part3": "Air filter",
       "part4": "Wiper blades",

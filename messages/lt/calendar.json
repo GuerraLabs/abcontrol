@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Artėja: {title}",
     "emailSubject": "Artėja: {title}, {when}",
-    "emailFooter": "Šį pranešimą nustatėte dirbtuvių kalendoriuje Torqvoice sistemoje.",
+    "emailFooter": "Šį pranešimą nustatėte dirbtuvių kalendoriuje abcontrol sistemoje.",
     "customerSubject": "Jūsų vizitas: {workshop}",
     "customerBody": "Sveiki, {name}! Primename apie jūsų vizitą: {workshop}, {when}. Lauksime jūsų!"
   }

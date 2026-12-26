@@ -1,6 +1,6 @@
 import { CronJob } from 'cron'
 import { isCloudMode } from '@/lib/features'
-import { billingRequest, isTorqvoiceComBillingConfigured } from '@/lib/torqvoice-com'
+import { billingRequest, isAbcontrolComBillingConfigured } from '@/lib/abcontrol-com'
 import { createLogger } from '@/lib/logger'
 
 /**
@@ -12,7 +12,7 @@ export function syncSubscriptions() {
   if (!isCloudMode()) return
 
   const job = new CronJob('0 1 * * *', async () => {
-    if (!isTorqvoiceComBillingConfigured()) return
+    if (!isAbcontrolComBillingConfigured()) return
     try {
       const result = await billingRequest<{ checked: number; synced: number; errors: number }>(
         'sync',

@@ -25,7 +25,7 @@ import { manifest } from './manifest'
  * - GET /v1/orders/{id}: `CurrentDocumentDeliveryDetails.DocumentDeliveryStatus`
  *   is Pending, Delivered or Error.
  *
- * Seen in the sandbox on 2 Dec 2026 (Torqvoice to Torqvoice over the Peppol
+ * Seen in the sandbox on 2 Dec 2026 (abcontrol to abcontrol over the Peppol
  * test network): a 200 answers with the bare InboxItemID ("1170916"); the
  * receiver's GET /v1/peppol/inbox lists the document about 30 s later. That
  * id is not an order (GET /v1/orders/{id} is 404: sendxml makes none), and
@@ -57,8 +57,8 @@ function headers(
 }
 
 /**
- * Codes Billit sends without a description that Torqvoice can say better
- * itself: stored as Torqvoice's own reason code and worded on screen.
+ * Codes Billit sends without a description that abcontrol can say better
+ * itself: stored as abcontrol's own reason code and worded on screen.
  */
 const CODE_REASONS: Record<string, ReasonCode> = {
   ApiKeyNotValid: 'accessPointKey',

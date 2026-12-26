@@ -19,9 +19,9 @@ import {
   createHandoffToken,
   HANDOFF_PREFIX,
   HANDOFF_TTL_SECONDS,
-  isTorqvoiceComBillingConfigured,
-  TorqvoiceComError,
-} from '@/lib/torqvoice-com'
+  isAbcontrolComBillingConfigured,
+  AbcontrolComError,
+} from '@/lib/abcontrol-com'
 
 const SECRET = 'a-service-secret-that-is-long-enough'
 
@@ -46,14 +46,14 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-describe('isTorqvoiceComBillingConfigured', () => {
+describe('isAbcontrolComBillingConfigured', () => {
   it('needs cloud mode and the shared secret', () => {
-    expect(isTorqvoiceComBillingConfigured()).toBe(true)
+    expect(isAbcontrolComBillingConfigured()).toBe(true)
     vi.stubEnv('TORQVOICE_MODE', '')
-    expect(isTorqvoiceComBillingConfigured()).toBe(false)
+    expect(isAbcontrolComBillingConfigured()).toBe(false)
     vi.stubEnv('TORQVOICE_MODE', 'cloud')
     vi.stubEnv('TORQVOICE_SERVICE_SECRET', 'short')
-    expect(isTorqvoiceComBillingConfigured()).toBe(false)
+    expect(isAbcontrolComBillingConfigured()).toBe(false)
   })
 })
 
@@ -188,7 +188,7 @@ describe('billingRequest', () => {
     )
 
     await expect(billingRequest('portal', {})).rejects.toMatchObject({
-      name: 'TorqvoiceComError',
+      name: 'AbcontrolComError',
       message: 'No billing account found',
       status: 400,
     })
@@ -217,8 +217,8 @@ describe('billingRequest', () => {
   it('turns an unreachable torqvoice.com into a 502', async () => {
     vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('ECONNREFUSED')))
     const error: unknown = await billingRequest('cancel', {}).catch((e: unknown) => e)
-    expect(error).toBeInstanceOf(TorqvoiceComError)
-    expect((error as TorqvoiceComError).status).toBe(502)
+    expect(error).toBeInstanceOf(AbcontrolComError)
+    expect((error as AbcontrolComError).status).toBe(502)
   })
 
   it('refuses without the secret before touching the network', async () => {

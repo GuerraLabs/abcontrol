@@ -40,7 +40,7 @@ let tmp = ''
 beforeEach(async () => {
   vi.resetModules()
   // What instrumentation leaves behind lives on globalThis; a test starts with none.
-  delete (globalThis as { __torqvoiceBackgroundJobs?: unknown }).__torqvoiceBackgroundJobs
+  delete (globalThis as { __abcontrolBackgroundJobs?: unknown }).__abcontrolBackgroundJobs
   state.queryRaw.mockReset().mockResolvedValue([{ ok: 1 }])
   tmp = await mkdtemp(path.join(tmpdir(), 'tv-health-'))
   state.uploads = path.join(tmp, 'uploads')
@@ -131,7 +131,7 @@ describe('GET /api/v1/health', () => {
   )
 
   it('answers 503 when the background jobs never started', async () => {
-    delete (globalThis as { __torqvoiceBackgroundJobs?: unknown }).__torqvoiceBackgroundJobs
+    delete (globalThis as { __abcontrolBackgroundJobs?: unknown }).__abcontrolBackgroundJobs
     const { status, body } = await probe()
     expect(status).toBe(503)
     expect(body.checks.jobs).toBe('not_started')

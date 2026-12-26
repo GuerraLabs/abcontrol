@@ -73,7 +73,7 @@ function makeCtx(input: { settings?: Record<string, unknown>; answer: Answer }) 
     org: {
       organizationId: '201',
       fetchedAt: now,
-      name: 'Torqvoice',
+      name: 'abcontrol',
       currencyCode: 'NOK',
       locationsEnabled: false,
     },
@@ -293,7 +293,7 @@ async function run(ctx: ConnectorContext, job: string, entityId?: string): Promi
 }
 
 describe('sending an invoice', () => {
-  it('creates the contact and the invoice under the Torqvoice number, marks it sent and attaches the PDF', async () => {
+  it('creates the contact and the invoice under the abcontrol number, marks it sent and attaches the PDF', async () => {
     loadInvoice.mockResolvedValue(invoice)
     const remote: Remote = { status: 'draft', total: 1250, balance: 1250 }
     const { ctx, calls, uploads } = makeCtx({ answer: zoho(remote) })
@@ -374,7 +374,7 @@ describe('sending an invoice', () => {
     loadInvoice.mockResolvedValue({ ...invoice, title: 'Oil and filters', notes: 'Changed <here>' })
     await run(ctx, 'accounting.invoice', 'svc1')
     const update = calls.find((c) => c.method === 'PUT')
-    expect(update?.body).toMatchObject({ reason: 'Changed in Torqvoice', notes: 'Changed ‹here›' })
+    expect(update?.body).toMatchObject({ reason: 'Changed in abcontrol', notes: 'Changed ‹here›' })
   })
 
   it('keeps a voided invoice out, since Zoho keeps its number, and sends it again once renumbered', async () => {

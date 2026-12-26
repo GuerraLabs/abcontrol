@@ -35,13 +35,13 @@ export const PLATFORM_SMS_KEYS = {
  * Where the send path finds a Twilio Messaging Service to send through instead
  * of a single number. Only the platform account sets it: no country has one
  * number that reaches the whole world, so the platform sends through a service
- * that picks the sender per country, the name "Torqvoice" where that is
+ * that picks the sender per country, the name "abcontrol" where that is
  * allowed and a local number where it is not.
  */
 export const TWILIO_MESSAGING_SERVICE_KEY = 'sms.twilio.messagingServiceSid'
 
 /** What a text sent through the service is recorded as coming from. */
-export const PLATFORM_SENDER_LABEL = 'Torqvoice'
+export const PLATFORM_SENDER_LABEL = 'abcontrol'
 
 /**
  * The platform account under the keys the send path already reads, or null

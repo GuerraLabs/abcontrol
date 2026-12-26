@@ -571,7 +571,7 @@ function vehicleBlock(
 }
 
 /**
- * How the Torqvoice mark is set.
+ * How the abcontrol mark is set.
  *
  * Only free plans carry it, and it is the one thing on the sheet meant to be
  * noticed rather than blend in, so the wordmark runs a step above the body
@@ -591,7 +591,7 @@ const FRAMED_BAND_GAP = FRAMED.padTop - FRAMED.bandHeight
  *
  * The band is painted by the page chrome at a fixed height while the
  * letterhead anchored onto it grows with the logo, the strapline and the
- * Torqvoice mark. When the content outgrew the band, the overflow kept the
+ * abcontrol mark. When the content outgrew the band, the overflow kept the
  * band's white ink and printed white on the white sheet: invisible, and only
  * on the plan that shows the mark at all. Sized here rather than in the four
  * renderers, so every one of them inherits the same answer.
@@ -756,7 +756,7 @@ function classicLetterhead(
               {
                 node: {
                   kind: 'text',
-                  text: 'Torqvoice',
+                  text: 'abcontrol',
                   style: { color: soft ?? look.muted, fontSize, bold: true },
                 },
               },
@@ -1011,7 +1011,7 @@ function letterhead(section: InvoiceSection, theme: DocumentTheme, data: Documen
         {
           node: {
             kind: 'text',
-            text: 'Torqvoice',
+            text: 'abcontrol',
             style: { color: mutedOnBand, fontSize: scale(size, MARK.word), bold: true },
           },
         },
@@ -1683,7 +1683,7 @@ function totals(section: InvoiceSection, theme: DocumentTheme, data: DocumentDat
         {
           node: {
             kind: 'text',
-            text: 'Torqvoice',
+            text: 'abcontrol',
             style: { color: theme.primary, fontSize: scale(size, MARK.word), bold: true },
           },
         },
@@ -2546,7 +2546,7 @@ function blockFor(
   }
 }
 
-/** The "Powered by Torqvoice" line as the foot of a sheet prints it. */
+/** The "Powered by abcontrol" line as the foot of a sheet prints it. */
 function brandingMarkRow(
   logoDataUri: string,
   data: DocumentData,
@@ -2571,7 +2571,7 @@ function brandingMarkRow(
       {
         node: {
           kind: 'text',
-          text: 'Torqvoice',
+          text: 'abcontrol',
           style: { color: primary, fontSize: scale(size, 1.35), bold: true },
         },
       },
@@ -2585,7 +2585,7 @@ export const BRANDING_BLOCK_ID = 'branding'
 type BrandingHome = 'footer' | typeof BRANDING_BLOCK_ID | null
 
 /**
- * Where the "Powered by Torqvoice" mark prints: once on every sheet.
+ * Where the "Powered by abcontrol" mark prints: once on every sheet.
  *
  * The header, the totals and the footer each used to print it, so page one
  * of an invoice carried it three times. The footer is the place when it

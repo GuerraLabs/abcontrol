@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import type { ConnectorManifest } from '@/features/integrations/Lib/types'
 
 /**
- * A service Torqvoice runs, such as the fault code service on the cloud, is
+ * A service abcontrol runs, such as the fault code service on the cloud, is
  * on for every workshop without anyone visiting the connect page, and off for
  * good once a workshop turns it off. Where the server holds no key, nothing
  * is connected for anyone: the workshop would have to bring a key.

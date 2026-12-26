@@ -224,13 +224,13 @@ describe('a paid workshop with no SMS provider of its own', () => {
     expect(sent).toHaveLength(30)
   })
 
-  it('says the country is not available from the Torqvoice number when Twilio refuses it', async () => {
+  it('says the country is not available from the abcontrol number when Twilio refuses it', async () => {
     countryRefused = true
 
     await expect(text()).rejects.toMatchObject({
       name: 'SmsCountryRefusedError',
       platform: true,
-      message: expect.stringContaining('not available from the Torqvoice number'),
+      message: expect.stringContaining('not available from the abcontrol number'),
     })
   })
 
@@ -279,9 +279,9 @@ describe('a platform account with a Messaging Service', () => {
     ])
   })
 
-  it('needs no phone number, and records the text as from Torqvoice', async () => {
+  it('needs no phone number, and records the text as from abcontrol', async () => {
     expect(await getOrgSmsProvider('org')).toBe('twilio')
-    expect(await getOrgSmsPhoneNumber('org')).toBe('Torqvoice')
+    expect(await getOrgSmsPhoneNumber('org')).toBe('abcontrol')
   })
 
   it('uses the service when a number is saved as well', async () => {

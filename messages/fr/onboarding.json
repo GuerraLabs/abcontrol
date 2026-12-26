@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Cette installation a déjà son atelier",
-    "description": "Torqvoice gère ici un seul atelier, et il est déjà configuré. Pour y travailler, demandez à son propriétaire d'inviter {email} depuis Paramètres, puis Équipe.",
+    "description": "abcontrol gère ici un seul atelier, et il est déjà configuré. Pour y travailler, demandez à son propriétaire d'inviter {email} depuis Paramètres, puis Équipe.",
     "signOut": "Se déconnecter"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Langue",
       "languageBoth": "Vos écrans et les factures, devis et e-mails de vos clients l'utilisent.",
       "languageFromCountry": "Suggérée pour {country}. Vos écrans et les factures, devis et e-mails de vos clients l'utilisent.",
-      "languageMissing": "Torqvoice n'est pas encore disponible en {language}, l'anglais est donc suggéré pour {country}. Choisissez une autre langue si vous préférez.",
+      "languageMissing": "abcontrol n'est pas encore disponible en {language}, l'anglais est donc suggéré pour {country}. Choisissez une autre langue si vous préférez.",
       "languageScreensOnly": "Utilisée sur vos écrans.",
       "customerLanguageDifferent": "Utiliser une autre langue pour les clients",
       "customerLanguageSame": "Comme la mienne ({language})",
@@ -191,7 +191,7 @@
       "yes": "Oui",
       "no": "Non",
       "rate": "Taux normal",
-      "rateHint": "Saisi par vous. Torqvoice ne devine jamais un taux de taxe ; vérifiez-le avec votre comptable.",
+      "rateHint": "Saisi par vous. abcontrol ne devine jamais un taux de taxe ; vérifiez-le avec votre comptable.",
       "rateInvalid": "Saisissez un taux entre 0 et 100.",
       "name": "Nom sur les factures",
       "namePlaceholder": "Taxe",
@@ -246,7 +246,7 @@
       "customerAddress": "12 rue des Lilas, 69003 Lyon",
       "laborLine": "Vidange et contrôle",
       "partLine": "Filtre à huile",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Huile moteur 5W-30",
       "part3": "Filtre à air",
       "part4": "Balais d'essuie-glace",

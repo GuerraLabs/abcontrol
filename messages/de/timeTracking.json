@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Keine Zeit in diesem Zeitraum erfasst",
-      "body": "Techniker stempeln in der Torqvoice Technicians App oder unter „Meine aktiven Aufträge“ auf dem Dashboard ein. Einträge erscheinen hier, sobald eine Uhr startet.",
+      "body": "Techniker stempeln in der abcontrol Technicians App oder unter „Meine aktiven Aufträge“ auf dem Dashboard ein. Einträge erscheinen hier, sobald eine Uhr startet.",
       "noTechnicians": "Noch niemand im Team ist als Techniker eingerichtet. Verknüpfen Sie Teammitglieder unter Einstellungen, Team mit Technikern.",
       "teamLink": "Team-Einstellungen öffnen"
     },

@@ -91,7 +91,7 @@ export function ConnectionSettings({
   view: ConnectionView
   /** The newest page of the activity list; older pages load as it is scrolled. */
   activity: ActivityPage
-  /** The bucket connector on the cloud instance, where Torqvoice backs the workshop up already. */
+  /** The bucket connector on the cloud instance, where abcontrol backs the workshop up already. */
   platformHandlesBackups?: boolean
   /** What a restore from this destination asks the person for, lib/reauth.server.ts. */
   reauth?: ReauthRequirement

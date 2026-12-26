@@ -47,5 +47,5 @@ export function normalizeLoginCode(input: string): string {
  * the phone offer to fill the field.
  */
 export function loginMessage(code: string, workshop: string): string {
-  return `${code} is your Torqvoice Tech sign-in code for ${workshop}. It expires in five minutes.`
+  return `${code} is your abcontrol Tech sign-in code for ${workshop}. It expires in five minutes.`
 }

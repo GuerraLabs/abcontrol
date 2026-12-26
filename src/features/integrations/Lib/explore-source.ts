@@ -25,7 +25,7 @@ export async function resolveExploreTarget(
 ): Promise<RunTarget> {
   const features = await getFeatures(organizationId)
   if (source.kind === 'platform') {
-    if (!platformBackupConfig()) throw new Error('Backups by Torqvoice are not available here')
+    if (!platformBackupConfig()) throw new Error('Backups by abcontrol are not available here')
     if (!platformBackupAllowed(features)) {
       // During the grace period after a downgrade the repository is still
       // there, and looking inside it is part of what the grace period is for.
@@ -34,7 +34,7 @@ export async function resolveExploreTarget(
         select: { pausedAt: true, purgedAt: true },
       })
       if (!row?.pausedAt || row.purgedAt) {
-        throw new FeatureGatedError('platformBackups', 'Backups by Torqvoice are not in your plan.')
+        throw new FeatureGatedError('platformBackups', 'Backups by abcontrol are not in your plan.')
       }
     }
     return { kind: 'platform', organizationId }

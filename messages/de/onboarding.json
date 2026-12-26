@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Diese Installation hat bereits ihre Werkstatt",
-    "description": "Torqvoice betreibt hier eine Werkstatt, und sie ist bereits eingerichtet. Um darin zu arbeiten, bitten Sie den Inhaber, {email} unter Einstellungen, dann Team einzuladen.",
+    "description": "abcontrol betreibt hier eine Werkstatt, und sie ist bereits eingerichtet. Um darin zu arbeiten, bitten Sie den Inhaber, {email} unter Einstellungen, dann Team einzuladen.",
     "signOut": "Abmelden"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Sprache",
       "languageBoth": "Ihre Bildschirme und die Rechnungen, Angebote und E-Mails an Ihre Kunden verwenden sie.",
       "languageFromCountry": "Vorschlag für {country}. Ihre Bildschirme und die Rechnungen, Angebote und E-Mails an Ihre Kunden verwenden sie.",
-      "languageMissing": "Torqvoice gibt es noch nicht auf {language}, daher wird für {country} Englisch vorgeschlagen. Wählen Sie eine andere Sprache, wenn Sie möchten.",
+      "languageMissing": "abcontrol gibt es noch nicht auf {language}, daher wird für {country} Englisch vorgeschlagen. Wählen Sie eine andere Sprache, wenn Sie möchten.",
       "languageScreensOnly": "Wird auf Ihren Bildschirmen verwendet.",
       "customerLanguageDifferent": "Für Kunden eine andere Sprache verwenden",
       "customerLanguageSame": "Wie meine ({language})",
@@ -191,7 +191,7 @@
       "yes": "Ja",
       "no": "Nein",
       "rate": "Regelsatz",
-      "rateHint": "Von Ihnen eingegeben. Torqvoice rät nie einen Steuersatz; prüfen Sie ihn mit Ihrer Steuerberatung.",
+      "rateHint": "Von Ihnen eingegeben. abcontrol rät nie einen Steuersatz; prüfen Sie ihn mit Ihrer Steuerberatung.",
       "rateInvalid": "Geben Sie einen Satz zwischen 0 und 100 ein.",
       "name": "Bezeichnung auf Rechnungen",
       "namePlaceholder": "Steuer",
@@ -246,7 +246,7 @@
       "customerAddress": "Bahnhofstraße 12, 80335 München",
       "laborLine": "Ölwechsel und Inspektion",
       "partLine": "Ölfilter",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Motoröl 5W-30",
       "part3": "Luftfilter",
       "part4": "Scheibenwischerblätter",

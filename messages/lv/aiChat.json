@@ -57,5 +57,27 @@
     "questionTooBig": "Šim jautājumam vajag vairāk, nekā šodien atlicis MI. Uzdodiet īsāku jautājumu vai pieslēdziet savu MI pakalpojumu sniedzēju.",
     "chatTooBigPaused": "Šai sarunai vajag vairāk, nekā pagaidām atlicis iekļautajam MI. Sāciet jaunu sarunu vai pieslēdziet savu MI pakalpojumu sniedzēju.",
     "questionTooBigPaused": "Šim jautājumam vajag vairāk, nekā pagaidām atlicis iekļautajam MI. Uzdodiet īsāku jautājumu vai pieslēdziet savu MI pakalpojumu sniedzēju."
+  },
+  "inventoryBot": {
+    "title": "Noliktavas bots",
+    "subtitle": "Testa tērzēšana, tikai lasīšana",
+    "typing": "Raksta...",
+    "reset": "Notīrīt tērzēšanu",
+    "intro": "Jautājiet par detaļām tāpat kā WhatsApp. Bots lasa šī servisa noliktavu un neko nemaina.",
+    "suggestion1": "Vai mums ir bremžu kluči?",
+    "suggestion2": "Kuras detaļas beidzas?",
+    "suggestion3": "Kur ir eļļas filtri?",
+    "placeholder": "Rakstiet ziņu",
+    "send": "Sūtīt",
+    "error": "Radās kļūda. Mēģiniet vēlreiz.",
+    "noAnswer": "Bots neatbildēja. Pamēģiniet pajautāt citādi.",
+    "cutShort": "Iepriekšējā atbilde tika aprauta.",
+    "noSearch": "Atbildēts, nemeklējot noliktavā",
+    "allParts": "Visas detaļas",
+    "lowStock": "mazs atlikums",
+    "found": "atrasts: {count}",
+    "usage": "{model} · {seconds} s · marķieri: {input} ievadē, {output} izvadē",
+    "notConnected": "Savienojiet MI pakalpojumu, piemēram, savu Ollama serveri vai Anthropic, un izvēlieties modeli, lai izmantotu botu.",
+    "connect": "Atvērt integrācijas"
   }
 }

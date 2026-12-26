@@ -72,7 +72,7 @@ export const SYSTEM_SETTING_KEYS = {
   // name and icon of the installed app. Install-wide, because a white-label
   // licence can run several workshops and the tab can only say one thing.
   // Honoured only on a licensed self-hosted install; everywhere else the
-  // app stays TorqVoice. The icon value is the stored file name, served
+  // app stays abcontrol. The icon value is the stored file name, served
   // from /api/public/app-icon.
   BRANDING_APP_NAME: 'branding.appName',
   BRANDING_APP_ICON: 'branding.appIcon',

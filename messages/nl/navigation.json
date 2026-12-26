@@ -60,6 +60,7 @@
     "allReminders": "Alle herinneringen",
     "auditLog": "Activiteitenlog",
     "aiAssistant": "AI-assistent",
+    "inventoryBot": "Voorraadbot",
     "observations": "Waarnemingen",
     "tireHotel": "Bandenhotel",
     "allTireSets": "Alle bandensets",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Uw licentie verloopt morgen.",
   "licenseExpiresDays": "Uw licentie verloopt over {days} dagen.",
   "licenseRenew": "Verlengen",
-  "licenseUnverifiedDays": "Uw licentie kon niet worden geverifieerd. De Torqvoice-branding keert over {days} dagen terug tenzij deze server torqvoice.com kan bereiken.",
-  "licenseUnverifiedNow": "Uw licentie kon niet worden geverifieerd en de Torqvoice-branding is teruggekeerd.",
+  "licenseUnverifiedDays": "Uw licentie kon niet worden geverifieerd. De abcontrol-branding keert over {days} dagen terug tenzij deze server torqvoice.com kan bereiken.",
+  "licenseUnverifiedNow": "Uw licentie kon niet worden geverifieerd en de abcontrol-branding is teruggekeerd.",
   "licenseVerify": "Verifiëren",
   "sidebar": {
     "expandMenu": "Menu uitklappen",

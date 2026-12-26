@@ -288,9 +288,9 @@ describe('Fiken mapping: a sale', () => {
 /**
  * The invoices of the acceptance run, with their totals worked out by the
  * app's own calculation and not typed in, so the sale is checked against
- * what Torqvoice really stores for each of them.
+ * what abcontrol really stores for each of them.
  */
-describe('Fiken mapping: invoices as Torqvoice totals them', () => {
+describe('Fiken mapping: invoices as abcontrol totals them', () => {
   /** The amount in øre as the PDF's own formatter shows it: "kr 187,38" is 18738. */
   const onPaper = (amount: number) => Number(formatCurrency(amount, 'NOK').replace(/\D/g, ''))
 

@@ -10,7 +10,7 @@
     "orgNumberValid": "Galioja. Jūsų Peppol ID yra {peppolId}.",
     "orgNumberInvalid": "Tai negaliojantis įmonės kodas šalyje {country}.",
     "orgNumberShared": "Tas pats kodas spausdinamas jūsų sąskaitose (Nustatymai, Įmonė).",
-    "countryUnsupported": "Iš šalies {country} e. sąskaitų faktūrų dar negalima siųsti. Torqvoice siunčia iš Norvegijos, Švedijos, Danijos, Belgijos ir Nyderlandų.",
+    "countryUnsupported": "Iš šalies {country} e. sąskaitų faktūrų dar negalima siųsti. abcontrol siunčia iš Norvegijos, Švedijos, Danijos, Belgijos ir Nyderlandų.",
     "vatNumber": "PVM mokėtojo kodas",
     "vatNumberDerived": "Jūs skaičiuojate PVM (Nustatymai, Mokestis), todėl šis kodas nurodomas kiekvienoje e. sąskaitoje faktūroje.",
     "vatNumberTyped": "Su šalies priešdėliu, pavyzdžiui, {example}.",

@@ -1,7 +1,7 @@
 import { db } from '@/lib/db'
 import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
 import { verifyLicenseToken, type LicenseTokenVerification } from './token'
-import { torqvoiceComUrl } from '@/lib/torqvoice-com'
+import { abcontrolComUrl } from '@/lib/abcontrol-com'
 
 /**
  * Talks to torqvoice.com and stores what comes back.
@@ -27,7 +27,7 @@ export async function fetchRemoteLicense(
   organizationId: string
 ): Promise<RemoteLicenseResult> {
   try {
-    const response = await fetch(`${torqvoiceComUrl()}/api/license/validate`, {
+    const response = await fetch(`${abcontrolComUrl()}/api/license/validate`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ key: licenseKey, organizationId }),

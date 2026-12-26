@@ -19,14 +19,14 @@ export const SERVICE_URL_ENV = 'TORQVOICE_CODES_URL'
 export const FAULT_CODES_CAPABILITY = 'diagnostics.codes'
 
 /**
- * Torqvoice Codes: what a fault code means on this make, in the workshop's
- * language, with likely causes and related codes. A service Torqvoice runs,
+ * abcontrol Codes: what a fault code means on this make, in the workshop's
+ * language, with likely causes and related codes. A service abcontrol runs,
  * so it exists on the cloud only, and on every cloud plan through its own
  * plan flag rather than the integrations one.
  */
 export const manifest: ConnectorManifest = {
   id: 'torqvoice-codes',
-  name: 'Torqvoice Codes',
+  name: 'abcontrol Codes',
   category: 'repair',
   countries: 'global',
   logo: '/images/integrations/torqvoice-codes.svg',

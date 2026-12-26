@@ -251,7 +251,7 @@ export const withdrawWaveformSchema = z.object({ code: fixCodeField, id: z.strin
 export const IMPROVE_TOPICS = ['makes', 'wrong', 'source', 'idea'] as const
 export const MAX_IMPROVE_TEXT = 5000
 
-/** A message to the Torqvoice team about fault codes, with the code on screen if any. */
+/** A message to the abcontrol team about fault codes, with the code on screen if any. */
 export const improveFaultCodesSchema = z.object({
   topic: z.enum(IMPROVE_TOPICS).optional(),
   message: z.string().trim().min(1).max(MAX_IMPROVE_TEXT),

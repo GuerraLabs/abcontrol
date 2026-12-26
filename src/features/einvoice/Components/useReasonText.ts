@@ -4,7 +4,7 @@ import { useTranslations } from 'next-intl'
 import { readReasonCode } from '../Lib/status'
 
 /**
- * An e-invoice's failure reason in the viewer's language: Torqvoice's own
+ * An e-invoice's failure reason in the viewer's language: abcontrol's own
  * reasons are stored as codes and worded here; the access point's own
  * refusal is shown as it came.
  */

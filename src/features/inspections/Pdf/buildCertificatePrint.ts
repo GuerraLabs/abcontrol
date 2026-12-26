@@ -107,7 +107,7 @@ export interface CertificatePrintInput {
   logoDataUri?: string
   /** The inspector's saved signature, drawn on the signature line. */
   signatureDataUri?: string
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   dateFormat?: string
   timezone?: string
   template?: TemplateConfig
@@ -315,7 +315,7 @@ export function certificateDocumentData(
   const tz = input.timezone || undefined
   const testDate = formatDateForPdf(data.completedAt ?? data.createdAt, df, tz, input.locale)
   const nextDue = data.nextTestDue ? formatDateForPdf(data.nextTestDue, df, tz, input.locale) : null
-  const shopName = workshop?.name || 'Torqvoice'
+  const shopName = workshop?.name || 'abcontrol'
   const scale: SeverityScale =
     (data.severityScale ?? data.template.severityScale) === 'basic' ? 'basic' : 'eu'
   const country = data.country ?? data.template.country
@@ -425,7 +425,7 @@ export function certificateDocumentData(
     ),
     warranty: {},
     payment: [],
-    branding: input.torqvoiceLogoDataUri ? { logoDataUri: input.torqvoiceLogoDataUri } : undefined,
+    branding: input.abcontrolLogoDataUri ? { logoDataUri: input.abcontrolLogoDataUri } : undefined,
     portalUrl: input.portalUrl,
     sectionLabels: {
       customer: L('customer', 'Customer'),

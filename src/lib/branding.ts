@@ -12,11 +12,11 @@ import {
 /**
  * What the browser calls this install: tab title, favicon, home-screen and
  * installed-app name and icon. Only a licensed self-hosted install may change
- * it; everywhere else it is TorqVoice. Documents, link previews and the rest
+ * it; everywhere else it is abcontrol. Documents, link previews and the rest
  * of the app are not touched by this.
  */
 
-export const DEFAULT_APP_NAME = 'TorqVoice'
+export const DEFAULT_APP_NAME = 'abcontrol'
 
 export type AppBranding = {
   name: string

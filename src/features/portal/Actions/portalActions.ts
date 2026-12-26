@@ -28,7 +28,7 @@ import { assembleInvoicePrint } from '@/features/invoices/Lib/assembleInvoicePri
 import { documentCustomerId, telegramQrForPrint } from '@/features/invoices/Lib/telegramQr'
 import { resolveCustomerLocale } from '@/i18n/locale-from-request'
 import { getFeatures } from '@/lib/features'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { gateTypeKey, isTypeKeyEnabled } from '@/features/vehicles/Lib/typeKeySetting'
 import { gateFleetNumber, isFleetNumberEnabled } from '@/features/vehicles/Lib/fleetNumberSetting'
 import { loadPortalLook } from '@/features/portal/Lib/portalLook.server'
@@ -251,9 +251,9 @@ export async function getPortalInvoiceSheet(invoiceId: string) {
       visitConditionMapIn(organizationId, assembly.conditionMap, locale),
       linkedCertificateInspectionId(organizationId, assembly.record.inspectionId),
     ])
-    const torqvoiceLogoDataUri = features.brandingRemoved
+    const abcontrolLogoDataUri = features.brandingRemoved
       ? undefined
-      : await getTorqvoiceLogoDataUri()
+      : await getAbcontrolLogoDataUri()
 
     const spec = buildInvoicePrintSpec({
       data: assembly.data,
@@ -263,7 +263,7 @@ export async function getPortalInvoiceSheet(invoiceId: string) {
       logoDataUri: assembly.logoDataUri,
       signer: assembly.signer,
       template: assembly.template,
-      torqvoiceLogoDataUri,
+      abcontrolLogoDataUri,
       telegramQrDataUri: telegramQr?.dataUri,
       telegramLabel: labels?.telegramConnect,
       labels,

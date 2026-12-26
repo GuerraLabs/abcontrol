@@ -17,13 +17,13 @@ export interface StandinState {
   calls: StandinCall[]
 }
 
-export async function torqvoiceComState(): Promise<StandinState> {
+export async function abcontrolComState(): Promise<StandinState> {
   const res = await fetch(`${STANDIN_URL}/state`)
   return (await res.json()) as StandinState
 }
 
 /** Accept or refuse the app, as the site does with a right or wrong secret. */
-export async function setTorqvoiceComLinked(linked: boolean): Promise<void> {
+export async function setAbcontrolComLinked(linked: boolean): Promise<void> {
   await fetch(`${STANDIN_URL}/state`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
@@ -31,7 +31,7 @@ export async function setTorqvoiceComLinked(linked: boolean): Promise<void> {
   })
 }
 
-export async function clearTorqvoiceComCalls(): Promise<void> {
+export async function clearAbcontrolComCalls(): Promise<void> {
   await fetch(`${STANDIN_URL}/state`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
@@ -39,6 +39,6 @@ export async function clearTorqvoiceComCalls(): Promise<void> {
   })
 }
 
-export function torqvoiceComUrl(): string {
+export function abcontrolComUrl(): string {
   return STANDIN_URL
 }

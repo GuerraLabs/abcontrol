@@ -150,7 +150,7 @@ export async function testBackupTarget(
 export function connectMessage(err: unknown): string {
   if (err instanceof ResticError) {
     if (err.reason === 'wrong_password') {
-      return 'This storage already holds a Torqvoice backup with a different password. Enter the password it was created with, or choose another folder.'
+      return 'This storage already holds a abcontrol backup with a different password. Enter the password it was created with, or choose another folder.'
     }
     if (err.reason === 'no_repository') {
       return 'No repository found at this address.'

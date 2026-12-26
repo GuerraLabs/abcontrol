@@ -128,7 +128,7 @@ export function useInstallPrompt() {
   }
 }
 
-const DEFAULT_APP_NAME = 'TorqVoice'
+const DEFAULT_APP_NAME = 'abcontrol'
 
 interface InstallBannerProps {
   /** The install's own name on a licensed self-hosted install. */
@@ -139,12 +139,12 @@ interface InstallBannerProps {
 export function InstallBanner({ appName = DEFAULT_APP_NAME, iconUrl = null }: InstallBannerProps) {
   const t = useTranslations('common.shared')
   const { canInstall, dismissed, isIOS, install, dismiss } = useInstallPrompt()
-  // The brand word is spelled the same in every locale's installTorqvoice, so
+  // The brand word is spelled the same in every locale's installAbcontrol, so
   // swapping it keeps the translated verb around the workshop's own name.
   const title =
     appName === DEFAULT_APP_NAME
-      ? t('installTorqvoice')
-      : t('installTorqvoice').replace(/Torq[Vv]oice/g, () => appName)
+      ? t('installAbcontrol')
+      : t('installAbcontrol').replace(/Torq[Vv]oice/g, () => appName)
 
   // The banner is noise while developing; the settings page still works there.
   if (process.env.NODE_ENV === 'development') return null

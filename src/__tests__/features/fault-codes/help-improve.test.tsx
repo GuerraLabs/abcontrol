@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 /**
  * "Help us improve" on the fault code pages: a workshop writes or pastes where a make's codes
- * are, what is wrong or an idea, and it is mailed to the Torqvoice team with the person to
+ * are, what is wrong or an idea, and it is mailed to the abcontrol team with the person to
  * reply to and the code on screen.
  */
 
@@ -58,7 +58,7 @@ describe('the Help us improve dialog', () => {
     fireEvent.click(send)
     await waitFor(() =>
       expect(toast.success).toHaveBeenCalledWith(
-        'Thanks. Your message is on its way to the Torqvoice team.'
+        'Thanks. Your message is on its way to the abcontrol team.'
       )
     )
     expect(h.send).toHaveBeenCalledWith({
@@ -86,7 +86,7 @@ describe('the Help us improve dialog', () => {
     expect(dialog.getByLabelText('Your message')).toHaveValue('An idea.')
   })
 
-  it('is not offered where the workshop is not connected to Torqvoice', async () => {
+  it('is not offered where the workshop is not connected to abcontrol', async () => {
     const { FaultCodesNotice } = await import('@/features/fault-codes/Components/FaultCodesNotice')
     render(<FaultCodesNotice improve={null} />)
     expect(screen.queryByRole('button', { name: 'Help us improve' })).not.toBeInTheDocument()
@@ -110,7 +110,7 @@ describe('sending it', () => {
       db: { organization: { findUnique: h.findOrg }, user: { findUnique: h.findUser } },
     }))
     vi.doMock('@/lib/email', () => ({
-      getFromAddress: async () => 'Torqvoice <noreply@torqvoice.com>',
+      getFromAddress: async () => 'abcontrol <noreply@torqvoice.com>',
       sendMail: h.sendMail,
     }))
     vi.doMock('@/lib/support', () => ({ getSupportRecipient: async () => 'post@torqvoice.com' }))
@@ -122,7 +122,7 @@ describe('sending it', () => {
     h.findUser.mockResolvedValue({ name: 'Kari Nordmann', email: 'kari@bergenauto.no' })
   })
 
-  it('mails the Torqvoice team, with the person to reply to and the code in the subject', async () => {
+  it('mails the abcontrol team, with the person to reply to and the code in the subject', async () => {
     const { sendFaultCodeFeedback } = await import(
       '@/features/fault-codes/Actions/sendFaultCodeFeedback'
     )

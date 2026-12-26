@@ -26,7 +26,7 @@ export const NOT_EINVOICED = {
 }
 
 /**
- * A reason Torqvoice states itself, stored as a code and worded on screen in
+ * A reason abcontrol states itself, stored as a code and worded on screen in
  * the viewer's language. Anything else in statusDetail is the access point's
  * own words, shown as they came.
  */

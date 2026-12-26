@@ -43,7 +43,7 @@
     "inYourWorkshop": "Atölyenizde",
     "noJobs": "Atölyenizde henüz hiçbir işte okunmadı.",
     "resolved": "Çözüldü",
-    "notConnected": "Kodların ne anlama geldiğini görmek için Torqvoice Codes bağlantısını kurun.",
+    "notConnected": "Kodların ne anlama geldiğini görmek için abcontrol Codes bağlantısını kurun.",
     "connect": "Bağla",
     "serviceDown": "Anlam şu anda kullanılamıyor. İşleriniz aşağıda.",
     "pendingCheck": "Metin kontrol edilene kadar yalnızca başlık gösterilir.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Çözümünüzü paylaşın",
-    "description": "Diğer atölyelere {code} kodunu neyin çözdüğünü anlatın. Her çözümü, başkaları görmeden önce Torqvoice'tan bir kişi kontrol eder.",
+    "description": "Diğer atölyelere {code} kodunu neyin çözdüğünü anlatın. Her çözümü, başkaları görmeden önce abcontrol'tan bir kişi kontrol eder.",
     "yourFixes": "{code} için çözümleriniz",
     "whatFixedIt": "Sorunu ne çözdü",
     "placeholder": "Şanzımanın arkasındaki arka oksijen sensörü soketinde sürtünmüş kablo. Onarıldı, test sürüşünden sonra kod silindi.",
@@ -130,10 +130,10 @@
       "demo": "Çözüm paylaşımı demoda kapalı."
     },
     "invite": "{code} sorununu çözdünüz mü? Diğer servislere neyin işe yaradığını anlatın.",
-    "inviteHint": "Kendi sözlerinizle, varsa birkaç fotoğrafla. Torqvoice’ta bir kişi, diğer servisler görmeden önce her çözümü kontrol eder.",
+    "inviteHint": "Kendi sözlerinizle, varsa birkaç fotoğrafla. abcontrol’ta bir kişi, diğer servisler görmeden önce her çözümü kontrol eder.",
     "start": "Çözümünüzü paylaşın",
     "dialogTitle": "{code} için çözümünüzü paylaşın",
-    "dialogDescription": "Diğer servisler, Torqvoice’ta bir kişi kontrol ettikten sonra görür.",
+    "dialogDescription": "Diğer servisler, abcontrol’ta bir kişi kontrol ettikten sonra görür.",
     "characters": "{count} / {max}",
     "writingHint": "Sorun neydi, nasıl buldunuz ve ne çözdü? Parça numaraları ve ölçüm değerleri başkalarına en çok yardımcı olur.",
     "dropHere": "ya da buraya bırakın",
@@ -204,7 +204,7 @@
     "lookupLabel": "Kod veya kelimeler",
     "lookupPlaceholder": "P0420 veya fakir bank 1",
     "lookup": "Ara",
-    "cloudOnly": "Arıza kodlarının anlamları, Torqvoice Cloud'un bir parçası olan Torqvoice Codes'tan gelir. Atölyenizin okuduğu kodlar her durumda burada listelenir.",
+    "cloudOnly": "Arıza kodlarının anlamları, abcontrol Cloud'un bir parçası olan abcontrol Codes'tan gelir. Atölyenizin okuduğu kodlar her durumda burada listelenir.",
     "results": "\"{query}\" ile eşleşen kodlar",
     "noResults": "\"{query}\" ile eşleşen kod yok",
     "recent": "Atölyenizde son okunanlar",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Çevrimiçi çözüm ara",
-    "invite": "{code} için üretici belgelerini, servis bültenlerini ve atölye forumlarını tarıyoruz. Yalnızca kaynaklı ve somut bir yanıt saklanır ve Torqvoice'tan bir kişi onu kontrol eder.",
+    "invite": "{code} için üretici belgelerini, servis bültenlerini ve atölye forumlarını tarıyoruz. Yalnızca kaynaklı ve somut bir yanıt saklanır ve abcontrol'tan bir kişi onu kontrol eder.",
     "button": "Çözüm ara",
     "working": "{code} araştırılıyor",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Yeniden bak",
     "title": "Araştırılmış çözüm",
     "pending": "Bir kişinin kontrolünü bekliyor",
-    "published": "Torqvoice tarafından kontrol edildi",
+    "published": "abcontrol tarafından kontrol edildi",
     "pendingHint": "Aşağıdaki kaynaklardan yapay zekâ tarafından bulundu. Parça değiştirmeden önce araç üzerinde kontrol edin.",
     "sources": "Kaynaklar",
     "helpfulQuestion": "Bu sorunu çözdü mü?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Dalga formu şu anda geri çekilemedi. Biraz sonra tekrar deneyin.",
     "shareDialog": {
       "title": "{code} için dalga formu paylaş",
-      "description": "Torqvoice'tan biri kontrol ettikten sonra diğer servisler görür.",
+      "description": "abcontrol'tan biri kontrol ettikten sonra diğer servisler görür.",
       "meaningHint": "Bu kod başka kontrol ünitelerinde başka bir anlama gelir. Dalga formunuz yalnızca bu anlam için paylaşılır.",
       "kind": "Ne gösteriyor?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Gelişmemize yardım edin",
     "title": "Arıza kodlarını geliştirmemize yardım edin",
-    "description": "Bir markanın kendi kodlarını nerede yayınladığını biliyor musunuz, bir hata mı gördünüz ya da bir fikriniz mi var? Bize yazın. Doğrudan Torqvoice ekibine gider.",
+    "description": "Bir markanın kendi kodlarını nerede yayınladığını biliyor musunuz, bir hata mı gördünüz ya da bir fikriniz mi var? Bize yazın. Doğrudan abcontrol ekibine gider.",
     "topic": "Konu nedir? (isteğe bağlı)",
     "topics": {
       "makes": "Eksik kodlar",
@@ -489,7 +489,7 @@
     "replyHint": "Hesabınızdaki e-posta adresine yanıt veririz.",
     "cancel": "İptal",
     "send": "Gönder",
-    "sent": "Teşekkürler. Mesajınız Torqvoice ekibine gidiyor.",
+    "sent": "Teşekkürler. Mesajınız abcontrol ekibine gidiyor.",
     "errors": {
       "failed": "Mesajınız şu anda gönderilemedi. Biraz sonra tekrar deneyin.",
       "limited": "Zaten birkaç mesaj gönderdiniz. Bir saat sonra tekrar deneyin."
@@ -498,7 +498,7 @@
   "import": {
     "button": "İçe aktar",
     "title": "Arıza kodlarını içe aktar",
-    "description": "Bir markanın kendi kodlarını veya elimizdeki kodlar hakkında daha fazlasını ekleyin. Hiçbir servis görmeden önce Torqvoice'tan biri her kodu kontrol eder.",
+    "description": "Bir markanın kendi kodlarını veya elimizdeki kodlar hakkında daha fazlasını ekleyin. Hiçbir servis görmeden önce abcontrol'tan biri her kodu kontrol eder.",
     "yours": "İçe aktarımlarınız",
     "codes": "{count, plural, one {# kod} other {# kod}}",
     "status": {

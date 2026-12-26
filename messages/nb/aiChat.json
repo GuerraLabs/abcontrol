@@ -57,5 +57,27 @@
     "questionTooBig": "Dette spørsmålet trenger mer enn det som er igjen av dagens AI. Still et kortere spørsmål, eller koble til din egen AI-leverandør.",
     "chatTooBigPaused": "Denne samtalen trenger mer enn det som er igjen av den inkluderte AI-en inntil videre. Start en ny samtale, eller koble til din egen AI-leverandør.",
     "questionTooBigPaused": "Dette spørsmålet trenger mer enn det som er igjen av den inkluderte AI-en inntil videre. Still et kortere spørsmål, eller koble til din egen AI-leverandør."
+  },
+  "inventoryBot": {
+    "title": "Lagerbot",
+    "subtitle": "Testchat, kun lesing",
+    "typing": "Skriver...",
+    "reset": "Tøm chatten",
+    "intro": "Spør om deler slik du ville gjort i WhatsApp. Boten leser lageret til dette verkstedet og endrer ingenting.",
+    "suggestion1": "Har vi bremseklosser?",
+    "suggestion2": "Hvilke deler er det lite igjen av?",
+    "suggestion3": "Hvor er oljefiltrene?",
+    "placeholder": "Skriv en melding",
+    "send": "Send",
+    "error": "Noe gikk galt. Prøv igjen.",
+    "noAnswer": "Boten ga ikke noe svar. Prøv å spørre på en annen måte.",
+    "cutShort": "Svaret over ble avkortet.",
+    "noSearch": "Svarte uten å søke i lageret",
+    "allParts": "Alle deler",
+    "lowStock": "lav beholdning",
+    "found": "funnet: {count}",
+    "usage": "{model} · {seconds} s · {input} tokens inn, {output} ut",
+    "notConnected": "Koble til en AI-leverandør, for eksempel din egen Ollama-server eller Anthropic, og velg en modell for å bruke boten.",
+    "connect": "Åpne integrasjoner"
   }
 }

@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Šiame laikotarpyje laikas neužregistruotas",
-      "body": "Technikai pradeda darbą programėlėje „Torqvoice Technicians“ arba skydelio skiltyje „Mano aktyvūs darbai“. Įrašai čia atsiranda vos paleidus laikmatį.",
+      "body": "Technikai pradeda darbą programėlėje „abcontrol Technicians“ arba skydelio skiltyje „Mano aktyvūs darbai“. Įrašai čia atsiranda vos paleidus laikmatį.",
       "noTechnicians": "Komandoje dar niekas nenustatytas kaip technikas. Susiekite komandos narius su technikais skiltyje Nustatymai, Komanda.",
       "teamLink": "Atidaryti komandos nustatymus"
     },

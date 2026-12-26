@@ -1,5 +1,5 @@
 /**
- * Torqvoice records as Fiken entities, and back.
+ * abcontrol records as Fiken entities, and back.
  *
  * Pure functions so the shape the API receives can be tested without a
  * company. Fiken counts money in whole øre and takes the net and the VAT of

@@ -15,7 +15,7 @@ import { IntegrationsCatalog } from '@/app/(authenticated)/settings/integrations
 import type { CatalogEntry } from '@/features/integrations/Actions/integrationActions'
 import { openSupport } from '@/features/support/Lib/supportVisibility'
 import { getManifest } from '@/integrations/registry'
-import { manifest as torqvoiceCodes } from '@/integrations/torqvoice-codes/manifest'
+import { manifest as abcontrolCodes } from '@/integrations/torqvoice-codes/manifest'
 
 vi.mock('@/features/support/Lib/supportVisibility', () => ({ openSupport: vi.fn() }))
 
@@ -166,13 +166,13 @@ describe('suggesting an integration', () => {
 })
 
 /**
- * A service Torqvoice runs on its cloud is not in a self-hosted install's
+ * A service abcontrol runs on its cloud is not in a self-hosted install's
  * registry, but the catalog still shows it, greyed, so the workshop knows it
  * exists and where. There is nothing behind the card to open.
  */
 describe('a cloud-only service on a self-hosted install', () => {
   const codes: CatalogEntry = {
-    manifest: torqvoiceCodes,
+    manifest: abcontrolCodes,
     status: null,
     externalAccountName: null,
     lastError: null,
@@ -184,9 +184,9 @@ describe('a cloud-only service on a self-hosted install', () => {
 
   it('is shown greyed out, saying where it is offered, with nothing to open', () => {
     render(<IntegrationsCatalog entries={[...ENTRIES, codes]} canSuggest={false} />)
-    expect(screen.getByText('Torqvoice Codes')).toBeInTheDocument()
+    expect(screen.getByText('abcontrol Codes')).toBeInTheDocument()
     expect(screen.getByText('Cloud only')).toBeInTheDocument()
-    expect(screen.getByText('Available on Torqvoice Cloud')).toBeInTheDocument()
+    expect(screen.getByText('Available on abcontrol Cloud')).toBeInTheDocument()
     const hrefs = screen.queryAllByRole('link').map((l) => l.getAttribute('href'))
     expect(hrefs).not.toContain('/settings/integrations/torqvoice-codes')
     // The other cards still offer Connect.
@@ -207,7 +207,7 @@ describe('a cloud-only service on a self-hosted install', () => {
   it('is found by search like any other card', () => {
     render(<IntegrationsCatalog entries={[...ENTRIES, codes]} canSuggest={false} />)
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'fault code' } })
-    expect(screen.getByText('Torqvoice Codes')).toBeInTheDocument()
+    expect(screen.getByText('abcontrol Codes')).toBeInTheDocument()
     expect(offered()).toEqual([])
   })
 })

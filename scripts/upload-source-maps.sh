@@ -1,7 +1,7 @@
 #!/bin/sh
 # Sends the browser source maps of a finished `next build` to PostHog error
 # tracking, then deletes them. The Dockerfile runs it in the build stage, so an
-# exception on Torqvoice Cloud shows the file and line it came from instead of
+# exception on abcontrol Cloud shows the file and line it came from instead of
 # a minified chunk.
 #
 # Off unless POSTHOG_SOURCEMAPS=on, which the image workflows set only when they

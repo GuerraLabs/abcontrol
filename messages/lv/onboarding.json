@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Šai instalācijai jau ir sava darbnīca",
-    "description": "Šeit Torqvoice darbojas ar vienu darbnīcu, un tā jau ir iestatīta. Lai tajā strādātu, lūdziet tās īpašniekam uzaicināt {email} no iestatījumiem: Iestatījumi, pēc tam Komanda.",
+    "description": "Šeit abcontrol darbojas ar vienu darbnīcu, un tā jau ir iestatīta. Lai tajā strādātu, lūdziet tās īpašniekam uzaicināt {email} no iestatījumiem: Iestatījumi, pēc tam Komanda.",
     "signOut": "Iziet"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Valoda",
       "languageBoth": "To izmanto jūsu ekrāni, kā arī jūsu klientu rēķini, piedāvājumi un e-pasti.",
       "languageFromCountry": "Ieteikts valstij {country}. To izmanto jūsu ekrāni, kā arī jūsu klientu rēķini, piedāvājumi un e-pasti.",
-      "languageMissing": "Torqvoice vēl nav pieejams valodā {language}, tāpēc valstij {country} ieteikta angļu valoda. Ja vēlaties, izvēlieties citu.",
+      "languageMissing": "abcontrol vēl nav pieejams valodā {language}, tāpēc valstij {country} ieteikta angļu valoda. Ja vēlaties, izvēlieties citu.",
       "languageScreensOnly": "Tiek izmantota jūsu ekrānos.",
       "customerLanguageDifferent": "Klientiem izmantot citu valodu",
       "customerLanguageSame": "Tāda pati kā man ({language})",
@@ -191,7 +191,7 @@
       "yes": "Jā",
       "no": "Nē",
       "rate": "Standarta likme",
-      "rateHint": "Jūs ievadāt to. Torqvoice nekad nemin nodokļa likmi; pārbaudiet to ar grāmatvedi.",
+      "rateHint": "Jūs ievadāt to. abcontrol nekad nemin nodokļa likmi; pārbaudiet to ar grāmatvedi.",
       "rateInvalid": "Ievadiet likmi no 0 līdz 100.",
       "name": "Nosaukums rēķinos",
       "namePlaceholder": "Nodoklis",
@@ -246,7 +246,7 @@
       "customerAddress": "Stacijas iela 12, Riverside",
       "laborLine": "Eļļas maiņa un apskate",
       "partLine": "Eļļas filtrs",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Motoreļļa 5W-30",
       "part3": "Gaisa filtrs",
       "part4": "Stiklu tīrītāju slotiņas",

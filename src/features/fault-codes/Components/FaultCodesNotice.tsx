@@ -24,7 +24,7 @@ export function FaultCodesNotice({
   className?: string
   /** The makes whose own codes the service serves ("bmw"), so the notice says so. */
   makes?: string[]
-  /** "Help us improve", where the workshop reaches Torqvoice; with the code on screen, if any. */
+  /** "Help us improve", where the workshop reaches abcontrol; with the code on screen, if any. */
   improve?: { code?: string | null } | null
 }) {
   const t = useTranslations('faultCodes.notice')

@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Sign In",
     "save": "Save",
@@ -57,7 +57,7 @@
     "backToDashboard": "Back to Dashboard"
   },
   "updateBanner": {
-    "updated": "Torqvoice has been updated to {version}",
+    "updated": "abcontrol has been updated to {version}",
     "whatsNew": "See what is new",
     "dismiss": "Dismiss"
   },
@@ -83,8 +83,8 @@
       "down": "No, not what I expected",
       "askUp": "What do you like about it? (optional)",
       "askDown": "What did not work the way you expected?",
-      "privacyIdentified": "Sent to the Torqvoice team with your email address, so we can reply.",
-      "privacyAnonymous": "Sent to the Torqvoice team without your name or email address.",
+      "privacyIdentified": "Sent to the abcontrol team with your email address, so we can reply.",
+      "privacyAnonymous": "Sent to the abcontrol team without your name or email address.",
       "skip": "Skip",
       "send": "Send",
       "thanks": "Thank you, your comment was sent.",
@@ -114,7 +114,7 @@
     "installOwn": "Install your own",
     "install": "Install",
     "installApp": "Install App",
-    "installTorqvoice": "Install Torqvoice",
+    "installAbcontrol": "Install abcontrol",
     "dismiss": "Dismiss",
     "useCamera": "Use camera",
     "enterManually": "Enter manually",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "The camera needs HTTPS",
-        "body": "Browsers only allow the camera on a secure connection, and this page is on HTTP ({host}). Open Torqvoice over HTTPS to scan, or type the code below."
+        "body": "Browsers only allow the camera on a secure connection, and this page is on HTTP ({host}). Open abcontrol over HTTPS to scan, or type the code below."
       },
       "notFound": {
         "title": "No camera found",
@@ -149,8 +149,8 @@
     "title": "Upgrade to keep going",
     "maxCustomers": "Your plan includes up to {limit} customers, and you have reached that number. Upgrade to add as many as you need.",
     "maxUsers": "Your plan includes {limit, plural, one {one team member} other {# team members}}. Upgrade to invite more people.",
-    "maxPlatformMail": "Your plan sends up to {limit} emails a day from the Torqvoice address, and today's are used. Upgrade to send as many as you need, or send the rest tomorrow.",
-    "maxPlatformSms": "Your plan sends up to {limit} text messages a day from the Torqvoice number, and today's are used. Upgrade for a higher limit, connect your own SMS provider to send without one, or send the rest tomorrow.",
+    "maxPlatformMail": "Your plan sends up to {limit} emails a day from the abcontrol address, and today's are used. Upgrade to send as many as you need, or send the rest tomorrow.",
+    "maxPlatformSms": "Your plan sends up to {limit} text messages a day from the abcontrol number, and today's are used. Upgrade for a higher limit, connect your own SMS provider to send without one, or send the rest tomorrow.",
     "generic": "This feature is not included in your current plan.",
     "featureNotIncluded": "{feature} is not included in your current plan.",
     "notNow": "Not now"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "The camera needs HTTPS",
-      "body": "Browsers only allow the camera on a secure connection, and this page is on HTTP ({host}). Open Torqvoice over HTTPS, or upload a file instead."
+      "body": "Browsers only allow the camera on a secure connection, and this page is on HTTP ({host}). Open abcontrol over HTTPS, or upload a file instead."
     },
     "notFound": {
       "title": "No camera found",
@@ -248,7 +248,7 @@
     "signIn": "Sign in"
   },
   "connectionLost": {
-    "title": "Couldn't reach Torqvoice",
+    "title": "Couldn't reach abcontrol",
     "description": "Your last change may not have been saved. Check your connection and try again."
   },
   "sendDocument": {
