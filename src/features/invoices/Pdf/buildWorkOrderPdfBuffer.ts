@@ -4,7 +4,7 @@ import { renderToBuffer } from '@react-pdf/renderer'
 import { pdfFontsReady } from '@/features/vehicles/Components/invoice-pdf/fonts'
 import React from 'react'
 import { getFeatures } from '@/lib/features'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { loadPrintLabels } from '@/features/invoice-designer/Pdf/printLabels'
 import { WorkOrderPDF } from '@/features/vehicles/Components/invoice-pdf/WorkOrderPDF'
 import { assembleWorkOrderPrint, workOrderNumberOf } from '../Lib/assembleWorkOrderPrint'
@@ -35,9 +35,9 @@ export async function buildWorkOrderPdfBuffer(
     conditionMapLabelsFor(assembly.organizationId, locale),
   ])
   const features = await getFeatures(assembly.organizationId)
-  const torqvoiceLogoDataUri = features.brandingRemoved
+  const abcontrolLogoDataUri = features.brandingRemoved
     ? undefined
-    : await getTorqvoiceLogoDataUri()
+    : await getAbcontrolLogoDataUri()
 
   const { job } = assembly
   const stageKey = STAGE_LABEL_KEYS[job.status]
@@ -52,7 +52,7 @@ export async function buildWorkOrderPdfBuffer(
     logoDataUri: assembly.logoDataUri,
     signer: assembly.signer,
     template: assembly.template,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     labels,
     locale,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any

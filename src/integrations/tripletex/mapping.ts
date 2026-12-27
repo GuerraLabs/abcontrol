@@ -1,5 +1,5 @@
 /**
- * Torqvoice records as Tripletex entities, and back.
+ * abcontrol records as Tripletex entities, and back.
  *
  * Pure functions, so the shape the API receives can be tested without a
  * company. Tripletex works out the VAT of an invoice itself from its lines
@@ -191,7 +191,7 @@ export function errorCode(body: string): number | null {
 /* ---------- invoice numbers ---------- */
 
 /**
- * The Torqvoice number as Tripletex can take it: a whole number from 1 up to
+ * The abcontrol number as Tripletex can take it: a whole number from 1 up to
  * its 32-bit limit, written as digits only. A number with a prefix or a dash
  * (the default format writes 2026-1043) has no form Tripletex accepts that
  * is the same number, so it gets null rather than a number the customer
@@ -334,7 +334,7 @@ export function referenceFor(inv: AccountingInvoice, choice: ReferenceChoice): s
  */
 export function invoiceComment(inv: AccountingInvoice, o: InvoiceOptions): string | null {
   const parts: string[] = []
-  if (o.invoiceNumber === 0 && inv.invoiceNumber) parts.push(`Torqvoice ${inv.invoiceNumber}`)
+  if (o.invoiceNumber === 0 && inv.invoiceNumber) parts.push(`abcontrol ${inv.invoiceNumber}`)
   const vehicle = o.includeVehicle ? vehicleDescription(inv, o.distanceUnit) : null
   if (vehicle) parts.push(`${o.vehicleLabel}: ${vehicle}`)
   const notes = o.includeNotes ? inv.notes?.trim() : null
@@ -386,7 +386,7 @@ export interface OrderLineBody {
 /**
  * The invoice as `POST /invoice` takes it, with its order and lines inline.
  *
- * Torqvoice keeps each line's exact total, rounds the subtotal from their
+ * abcontrol keeps each line's exact total, rounds the subtotal from their
  * sum and takes the discount off before the VAT. Tripletex has no discount
  * on an invoice, only a percentage per line that it rounds line by line, so
  * the printed net (the gross, when prices include VAT) is split over the
@@ -482,7 +482,7 @@ export function buildInvoice(inv: AccountingInvoice, o: InvoiceOptions): Record<
 
 /**
  * The lines' total split over the lines in whole øre, the lines that carry
- * VAT sharing exactly the part of the base Torqvoice charged VAT on
+ * VAT sharing exactly the part of the base abcontrol charged VAT on
  * (taxableBaseFor, the same figure the invoice's VAT was worked out from)
  * and the others sharing the rest. So the base of every VAT code in
  * Tripletex is the one on the invoice, before any øre is moved for the VAT.
@@ -541,7 +541,7 @@ export function tripletexLineVat(amount: number, rate: number, inclusive: boolea
 /**
  * Move single øre between lines that carry VAT, keeping their sum, until
  * the VAT Tripletex works out line by line adds up to the VAT on the
- * invoice, which Torqvoice works out on the total. Only lines with VAT trade
+ * invoice, which abcontrol works out on the total. Only lines with VAT trade
  * øre, so the base of each VAT code stays the one on the invoice. Each line
  * stays within a few øre of its share. When no such move exists (one taxed
  * line alone), the shares stay as they were and the read-back after the

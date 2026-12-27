@@ -4,7 +4,7 @@ import { withAuth } from '@/lib/with-auth'
 import { PermissionAction, PermissionSubject } from '@/lib/permissions'
 import { db } from '@/lib/db'
 import { demoGuard } from '@/lib/demo'
-import { billingRequest } from '@/lib/torqvoice-com'
+import { billingRequest } from '@/lib/abcontrol-com'
 
 /**
  * Cancel and resume go through torqvoice.com, which holds the Stripe keys

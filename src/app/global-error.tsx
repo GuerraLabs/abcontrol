@@ -109,7 +109,7 @@ export default function GlobalError({
   )
 }
 
-/** The themes in src/lib/themes.ts that are light, as the root layout maps them. */
+/** Stored values that mean light, retired presets included (src/lib/themes.ts). */
 const LIGHT_THEMES = ['light', 'graphite', 'ocean', 'forest']
 
 /**
@@ -137,18 +137,18 @@ function ConnectionLost({ onRetry }: { onRetry: () => void }) {
 
   const c = light
     ? {
-        bg: '#fafafa',
-        fg: '#09090b',
-        muted: '#71717a',
+        bg: '#f6f7f9',
+        fg: '#021d49',
+        muted: '#53607a',
         card: '#ffffff',
-        border: 'rgba(0,0,0,0.08)',
+        border: '#b2b2b4',
       }
     : {
-        bg: '#09090b',
-        fg: '#fafafa',
-        muted: '#a1a1aa',
-        card: 'rgba(255,255,255,0.03)',
-        border: 'rgba(255,255,255,0.1)',
+        bg: '#010d24',
+        fg: '#eceef3',
+        muted: '#b2b2b4',
+        card: '#04173a',
+        border: '#1d3660',
       }
 
   return (
@@ -216,7 +216,7 @@ function ConnectionLost({ onRetry }: { onRetry: () => void }) {
             </svg>
           </div>
           <h1 style={{ fontSize: 20, fontWeight: 600, margin: '0 0 8px' }}>
-            Couldn&apos;t reach Torqvoice
+            Couldn&apos;t reach abcontrol
           </h1>
           <p style={{ fontSize: 14, lineHeight: 1.5, color: c.muted, margin: '0 0 32px' }}>
             Your last change may not have been saved. Check your connection and try again.

@@ -10,7 +10,7 @@
     "orgNumberValid": "Gültig. Ihre Peppol-ID ist {peppolId}.",
     "orgNumberInvalid": "Dies ist keine gültige Organisationsnummer in {country}.",
     "orgNumberShared": "Dieselbe Nummer steht auf Ihren Rechnungen (Einstellungen, Unternehmen).",
-    "countryUnsupported": "Aus {country} können noch keine E-Rechnungen gesendet werden. Torqvoice sendet aus Norwegen, Schweden, Dänemark, Belgien und den Niederlanden.",
+    "countryUnsupported": "Aus {country} können noch keine E-Rechnungen gesendet werden. abcontrol sendet aus Norwegen, Schweden, Dänemark, Belgien und den Niederlanden.",
     "vatNumber": "USt-IdNr.",
     "vatNumberDerived": "Sie berechnen Umsatzsteuer (Einstellungen, Steuer), daher steht diese Nummer auf jeder E-Rechnung.",
     "vatNumberTyped": "Mit Länderpräfix, zum Beispiel {example}.",

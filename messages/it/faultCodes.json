@@ -43,7 +43,7 @@
     "inYourWorkshop": "Nella tua officina",
     "noJobs": "Non ancora letto su nessun lavoro della tua officina.",
     "resolved": "Risolto",
-    "notConnected": "Collega Torqvoice Codes per vedere cosa significano i codici.",
+    "notConnected": "Collega abcontrol Codes per vedere cosa significano i codici.",
     "connect": "Collega",
     "serviceDown": "Il significato non è disponibile al momento. I tuoi lavori sono qui sotto.",
     "pendingCheck": "Viene mostrato solo il titolo finché il testo non è stato controllato.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Condividi la tua soluzione",
-    "description": "Racconta alle altre officine cosa ha risolto {code}. Una persona di Torqvoice controlla ogni soluzione prima che altri la vedano.",
+    "description": "Racconta alle altre officine cosa ha risolto {code}. Una persona di abcontrol controlla ogni soluzione prima che altri la vedano.",
     "yourFixes": "Le tue soluzioni per {code}",
     "whatFixedIt": "Cosa l'ha risolto",
     "placeholder": "Filo sfregato al connettore della sonda lambda posteriore, dietro il cambio. Riparato, codice cancellato dopo una prova su strada.",
@@ -130,10 +130,10 @@
       "demo": "La condivisione delle soluzioni è disattivata nella demo."
     },
     "invite": "Hai risolto {code}? Racconta alle altre officine cosa ha funzionato.",
-    "inviteHint": "Con parole tue e, se le hai, qualche foto. Una persona di Torqvoice controlla ogni soluzione prima che le altre officine la vedano.",
+    "inviteHint": "Con parole tue e, se le hai, qualche foto. Una persona di abcontrol controlla ogni soluzione prima che le altre officine la vedano.",
     "start": "Condividi la tua soluzione",
     "dialogTitle": "Condividi la tua soluzione per {code}",
-    "dialogDescription": "Le altre officine la vedranno dopo che una persona di Torqvoice l’avrà controllata.",
+    "dialogDescription": "Le altre officine la vedranno dopo che una persona di abcontrol l’avrà controllata.",
     "characters": "{count} / {max}",
     "writingHint": "Cosa non andava, come l’hai trovato e cosa l’ha risolto. Codici ricambio e misurazioni sono ciò che aiuta di più gli altri.",
     "dropHere": "oppure trascinale qui",
@@ -204,7 +204,7 @@
     "lookupLabel": "Codice o parole",
     "lookupPlaceholder": "P0420 o magra bancata 1",
     "lookup": "Cerca",
-    "cloudOnly": "I significati dei codici di errore arrivano da Torqvoice Codes, parte di Torqvoice Cloud. I codici letti dalla tua officina sono comunque elencati qui.",
+    "cloudOnly": "I significati dei codici di errore arrivano da abcontrol Codes, parte di abcontrol Cloud. I codici letti dalla tua officina sono comunque elencati qui.",
     "results": "Codici per \"{query}\"",
     "noResults": "Nessun codice corrisponde a \"{query}\"",
     "recent": "Letti di recente nella tua officina",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Cerca una soluzione online",
-    "invite": "Cerchiamo {code} nella documentazione del costruttore, nei bollettini tecnici e nei forum delle officine. Si conserva solo una risposta precisa con fonti, e una persona di Torqvoice la controlla.",
+    "invite": "Cerchiamo {code} nella documentazione del costruttore, nei bollettini tecnici e nei forum delle officine. Si conserva solo una risposta precisa con fonti, e una persona di abcontrol la controlla.",
     "button": "Cerca una soluzione",
     "working": "Ricerca su {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Ricontrolla",
     "title": "Soluzione ricercata",
     "pending": "In attesa del controllo di una persona",
-    "published": "Controllato da Torqvoice",
+    "published": "Controllato da abcontrol",
     "pendingHint": "Trovato dall’IA dalle fonti qui sotto. Verificalo sul veicolo prima di sostituire parti.",
     "sources": "Fonti",
     "helpfulQuestion": "Ha risolto?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Non è stato possibile ritirare l'oscillogramma ora. Riprova tra un momento.",
     "shareDialog": {
       "title": "Condividi un oscillogramma per {code}",
-      "description": "Le altre officine lo vedono quando una persona di Torqvoice lo ha verificato.",
+      "description": "Le altre officine lo vedono quando una persona di abcontrol lo ha verificato.",
       "meaningHint": "Questo codice ha un altro significato in altre centraline. Il tuo oscillogramma viene condiviso solo per questo significato.",
       "kind": "Cosa mostra?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Aiutaci a migliorare",
     "title": "Aiutaci a migliorare i codici guasto",
-    "description": "Sai dove una marca pubblica i suoi codici, hai notato un errore o hai un'idea? Scrivici. Arriva direttamente al team Torqvoice.",
+    "description": "Sai dove una marca pubblica i suoi codici, hai notato un errore o hai un'idea? Scrivici. Arriva direttamente al team abcontrol.",
     "topic": "Di cosa si tratta? (facoltativo)",
     "topics": {
       "makes": "Codici che mancano",
@@ -489,7 +489,7 @@
     "replyHint": "Rispondiamo all'email del tuo account.",
     "cancel": "Annulla",
     "send": "Invia",
-    "sent": "Grazie. Il tuo messaggio sta arrivando al team Torqvoice.",
+    "sent": "Grazie. Il tuo messaggio sta arrivando al team abcontrol.",
     "errors": {
       "failed": "Non è stato possibile inviare il tuo messaggio ora. Riprova tra un momento.",
       "limited": "Hai già inviato alcuni messaggi. Riprova tra un'ora."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importa",
     "title": "Importa codici guasto",
-    "description": "Aggiungi i codici propri di una marca, o altro sui codici che abbiamo. Una persona di Torqvoice controlla ogni codice prima che un'officina lo veda.",
+    "description": "Aggiungi i codici propri di una marca, o altro sui codici che abbiamo. Una persona di abcontrol controlla ogni codice prima che un'officina lo veda.",
     "yours": "Le tue importazioni",
     "codes": "{count, plural, one {# codice} other {# codici}}",
     "status": {

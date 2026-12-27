@@ -181,13 +181,13 @@ export interface SharedFix {
   createdAt: string
 }
 
-/** A fix this workshop shared, with how the review at Torqvoice stands. */
+/** A fix this workshop shared, with how the review at abcontrol stands. */
 export interface OwnFix extends SharedFix {
   status: 'pending' | 'published' | 'rejected'
   /** Why it was not published, in the reviewer's words. */
   reason: string | null
   reviewedAt: string | null
-  /** A reviewer at Torqvoice corrected the text, the vehicle or the photos. */
+  /** A reviewer at abcontrol corrected the text, the vehicle or the photos. */
   edited: boolean
 }
 

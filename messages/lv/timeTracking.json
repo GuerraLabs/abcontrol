@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Šajā periodā nav hronometrēta laika",
-      "body": "Tehniķi hronometru ieslēdz lietotnē Torqvoice Technicians vai sadaļā Mani aktīvie darbi informācijas panelī. Ieraksti šeit parādās tajā brīdī, kad hronometrs sākas.",
+      "body": "Tehniķi hronometru ieslēdz lietotnē abcontrol Technicians vai sadaļā Mani aktīvie darbi informācijas panelī. Ieraksti šeit parādās tajā brīdī, kad hronometrs sākas.",
       "noTechnicians": "Komandas dalībnieki vēl nav iestatīti kā tehniķi. Sadaļā Iestatījumi → Komanda saistiet komandas dalībniekus ar tehniķiem.",
       "teamLink": "Atvērt komandas iestatījumus"
     },

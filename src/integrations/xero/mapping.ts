@@ -1,5 +1,5 @@
 /**
- * Torqvoice records in the shapes Xero's Accounting API takes, and Xero's
+ * abcontrol records in the shapes Xero's Accounting API takes, and Xero's
  * answers read back. Pure functions only: the server decides what to send
  * and when, this decides what it looks like.
  */
@@ -460,7 +460,7 @@ function plainNumber(n: number): string {
 /**
  * The invoice as Xero takes it, adding up to the printed invoice to the cent.
  *
- * Torqvoice keeps each line's exact total and rounds the subtotal from their
+ * abcontrol keeps each line's exact total and rounds the subtotal from their
  * sum, the discount and the tax on their own (calculateTotals). Xero instead
  * rounds every line and adds the results, which can land a cent away. So the
  * printed subtotal is split over the lines in whole cents first (each line
@@ -627,7 +627,7 @@ export function buildPayment(
   o: { invoiceId: string; accountId: string; timezone: string; currencyRate?: number }
 ): Record<string, unknown> {
   const reference = [
-    `Torqvoice ${p.method}`,
+    `abcontrol ${p.method}`,
     p.provider ? `via ${p.provider}` : null,
     p.externalId,
     p.note,

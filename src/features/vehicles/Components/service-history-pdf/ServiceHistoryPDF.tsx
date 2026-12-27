@@ -61,7 +61,7 @@ interface ServiceHistoryPDFProps {
     showCompanyName?: boolean
     logoSize?: number
   }
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   labels?: Record<string, string>
   /** The document's language, for a date format that spells the month. */
   locale?: string
@@ -74,7 +74,7 @@ export function ServiceHistoryPDF({
   invoiceSettings,
   logoDataUri,
   template,
-  torqvoiceLogoDataUri,
+  abcontrolLogoDataUri,
   labels = {},
   locale,
 }: ServiceHistoryPDFProps) {
@@ -91,7 +91,7 @@ export function ServiceHistoryPDF({
   const unitLabel = invoiceSettings?.unitSystem === 'metric' ? labels.km || 'km' : labels.mi || 'mi'
 
   const vehicleName = `${vehicleNameOf(vehicle)}`
-  const shopDisplayName = workshop?.name || 'Torqvoice'
+  const shopDisplayName = workshop?.name || 'abcontrol'
 
   // A cancelled job was never charged, nor its parts used: it stays in the list
   // below, marked as cancelled, and out of the sums, as on the vehicle's page.
@@ -135,10 +135,10 @@ export function ServiceHistoryPDF({
               </Text>
             )}
             {workshop?.email && <Text style={styles.brandContact}>{workshop.email}</Text>}
-            {torqvoiceLogoDataUri && (
+            {abcontrolLogoDataUri && (
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 3, marginTop: 4 }}>
-                <Image src={torqvoiceLogoDataUri} style={{ width: 16, height: 16 }} />
-                <Text style={{ fontSize: 9, fontFamily: fontBold, color: gray }}>Torqvoice</Text>
+                <Image src={abcontrolLogoDataUri} style={{ width: 16, height: 16 }} />
+                <Text style={{ fontSize: 9, fontFamily: fontBold, color: gray }}>abcontrol</Text>
               </View>
             )}
           </View>
@@ -328,7 +328,7 @@ export function ServiceHistoryPDF({
         </View>
 
         {/* Footer */}
-        {torqvoiceLogoDataUri ? (
+        {abcontrolLogoDataUri ? (
           <View
             style={{
               ...styles.footer,
@@ -342,8 +342,8 @@ export function ServiceHistoryPDF({
               {shopDisplayName} · {labels.serviceHistoryTitle || 'Service History'}
             </Text>
             <Text style={{ fontSize: 7, color: gray }}> · {labels.poweredBy || 'Powered by'}</Text>
-            <Image src={torqvoiceLogoDataUri} style={{ width: 14, height: 14 }} />
-            <Text style={{ fontSize: 7, color: gray, fontFamily: fontBold }}>Torqvoice</Text>
+            <Image src={abcontrolLogoDataUri} style={{ width: 14, height: 14 }} />
+            <Text style={{ fontSize: 7, color: gray, fontFamily: fontBold }}>abcontrol</Text>
           </View>
         ) : (
           <Text style={styles.footer}>

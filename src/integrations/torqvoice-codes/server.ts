@@ -32,7 +32,7 @@ import { isManufacturerCode } from '@/features/fault-codes/Lib/codes'
 import { manifest, SERVER_KEY_ENV, SERVICE_URL_ENV } from './manifest'
 
 /**
- * Torqvoice Codes, the code service: JSON over HTTP with a bearer key, as
+ * abcontrol Codes, the code service: JSON over HTTP with a bearer key, as
  * described in the service's API contract (v1).
  *
  * - POST /v1/lookups takes every code of a job at once (at most 50) and
@@ -188,7 +188,7 @@ const ownFixSchema = fixSchema.extend({
   status: z.enum(['pending', 'published', 'rejected']).catch('pending'),
   reason: z.string().nullish().catch(null),
   reviewed_at: z.string().nullish().catch(null),
-  // A reviewer at Torqvoice corrected the text, the vehicle or the photos.
+  // A reviewer at abcontrol corrected the text, the vehicle or the photos.
   edited: z.boolean().optional().catch(false),
 })
 const fixesReplySchema = z.object({ fixes: z.array(fixSchema) })
@@ -1229,7 +1229,7 @@ export const connector: ConnectorServer = {
     if (!serviceUrl()) {
       return { ok: false, message: 'The code service is not set up on this server' }
     }
-    if (!token(ctx)) return { ok: false, message: 'Torqvoice Codes: a key is required' }
+    if (!token(ctx)) return { ok: false, message: 'abcontrol Codes: a key is required' }
     // A search for a code every list has: one cheap call that needs the key.
     try {
       await call(ctx, '/v1/search?q=P0420&limit=1', { timeoutMs: TEST_TIMEOUT_MS })
@@ -1237,9 +1237,9 @@ export const connector: ConnectorServer = {
     } catch (err) {
       const reason = err instanceof Error ? err.message : ''
       if (/HTTP 40[13]/.test(reason)) {
-        return { ok: false, message: 'Torqvoice Codes refused the key' }
+        return { ok: false, message: 'abcontrol Codes refused the key' }
       }
-      return { ok: false, message: 'Torqvoice Codes could not be reached, try again in a moment' }
+      return { ok: false, message: 'abcontrol Codes could not be reached, try again in a moment' }
     }
   },
 

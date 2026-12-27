@@ -1,5 +1,5 @@
 /**
- * Torqvoice records in the shapes the Zoho Books API takes, and Zoho's
+ * abcontrol records in the shapes the Zoho Books API takes, and Zoho's
  * answers read back. Pure functions only: the server decides what to send
  * and when, this decides what it looks like.
  *
@@ -31,7 +31,7 @@ export { distribute, normalName, vehicleDescription }
 /** The contact a counter sale with no customer is billed to. */
 export const WALK_IN_NAME = 'Walk-in customer'
 /** Said to Zoho when an invoice it already marked sent changes; Zoho requires a reason. */
-export const UPDATE_REASON = 'Changed in Torqvoice'
+export const UPDATE_REASON = 'Changed in abcontrol'
 export const ROUNDING_LABEL = 'Rounding'
 
 /* ---------- Zoho's shapes ---------- */
@@ -322,7 +322,7 @@ export function exactCents(quantity: number, rate: number): number | null {
  * the printed discount over those, and a line goes as quantity times rate
  * only when that product is exactly its amount; otherwise as one unit at its
  * amount with the quantity and price kept in the description. Zoho works out
- * the tax itself, per rate on the line totals, the way Torqvoice does; what
+ * the tax itself, per rate on the line totals, the way abcontrol does; what
  * is left is a cent or two, which the adjustment takes (see the server).
  */
 export function buildInvoice(inv: AccountingInvoice, o: InvoiceOptions): Record<string, unknown> {
@@ -353,7 +353,7 @@ export function buildInvoice(inv: AccountingInvoice, o: InvoiceOptions): Record<
   const grossDiscounts =
     discount > 0 ? distribute(Math.min(discount, linesSum), amounts) : priced.map(() => 0)
   // Zoho takes a line discount off the amount before tax, even when prices
-  // include it. Torqvoice's discount on a tax-inclusive invoice is off the
+  // include it. abcontrol's discount on a tax-inclusive invoice is off the
   // price with tax, so a taxed line gets its share net of tax: 100 off a
   // 25% line goes over as 80, and Zoho's total lands where the invoice did.
   const inclusive = inv.taxInclusive && taxed
@@ -462,7 +462,7 @@ export function buildPayment(
   p: AccountingPayment,
   o: { customerId: string; invoiceId: string; accountId: string; timezone: string; amount: number }
 ): Record<string, unknown> {
-  const reference = [`Torqvoice ${p.method}`, p.provider ? `via ${p.provider}` : null]
+  const reference = [`abcontrol ${p.method}`, p.provider ? `via ${p.provider}` : null]
     .filter(Boolean)
     .join(' ')
   const description = [p.externalId, p.note].filter(Boolean).join(', ')

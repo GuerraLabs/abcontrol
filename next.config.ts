@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [],
   },
-  allowedDevOrigins: ['10.0.0.217', '192.168.30.111'],
+  allowedDevOrigins: ['10.0.0.217', '192.168.30.111', '10.207.121.17'],
   experimental: {
     proxyClientMaxBodySize: '2gb',
   },

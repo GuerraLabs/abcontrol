@@ -408,7 +408,7 @@ describe('Fiken: pushing an invoice', () => {
     expect(readSale.path).toBe(`${BASE}/sales/9001`)
     expect(reverse.method).toBe('PATCH')
     expect(reverse.path).toBe(`${BASE}/sales/9001/delete`)
-    expect(reverse.query).toEqual({ description: 'Changed in Torqvoice' })
+    expect(reverse.query).toEqual({ description: 'Changed in abcontrol' })
     expect(reverse.body).toBeNull()
     expect(findSale.query.saleNumber).toBe('INV-1001')
     expect(createSale.body).toEqual({ ...saleBody, dueDate: '2026-09-30' })
@@ -1111,7 +1111,7 @@ describe('Fiken: a deleted invoice', () => {
     expect(t.calls[1]).toMatchObject({
       method: 'PATCH',
       path: `${BASE}/sales/9001/delete`,
-      query: { description: 'Deleted in Torqvoice' },
+      query: { description: 'Deleted in abcontrol' },
     })
     expect(t.links.has('ServiceRecord:svc1')).toBe(false)
   })
@@ -1218,7 +1218,7 @@ describe('Fiken: payments', () => {
     expect(t.calls[0]).toMatchObject({
       method: 'DELETE',
       path: `${BASE}/sales/9001/payments/7001`,
-      query: { description: 'Deleted in Torqvoice' },
+      query: { description: 'Deleted in abcontrol' },
     })
     expect(t.links.has('Payment:pay1')).toBe(false)
     expect(t.links.get('ServiceRecord:svc1')?.metadata?.payments).toEqual([])
@@ -1400,7 +1400,7 @@ describe('Fiken: the connection', () => {
     const testCompany = makeCtx({
       answer: (call) =>
         call.path === BASE
-          ? { json: { slug: SLUG, name: 'Torqvoice Test', hasApiAccess: false, testCompany: true } }
+          ? { json: { slug: SLUG, name: 'abcontrol Test', hasApiAccess: false, testCompany: true } }
           : { json: { name: 'Kari' } },
     })
     expect(await connector.test(testCompany.ctx)).toEqual({ ok: true })
@@ -1417,7 +1417,7 @@ describe('Fiken: the connection', () => {
           return {
             json: [
               { slug: 'verksted-as', name: 'Verksted AS', organizationNumber: '987654321' },
-              { slug: 'test', name: 'Torqvoice Test' },
+              { slug: 'test', name: 'abcontrol Test' },
             ],
           }
         }
@@ -1433,7 +1433,7 @@ describe('Fiken: the connection', () => {
       },
     })
     expect(await connector.remoteOptions?.companies(t.ctx)).toEqual([
-      { value: 'test', label: 'Torqvoice Test' },
+      { value: 'test', label: 'abcontrol Test' },
       { value: 'verksted-as', label: 'Verksted AS, 987654321' },
     ])
     expect(await connector.remoteOptions?.incomeAccounts(t.ctx)).toEqual([

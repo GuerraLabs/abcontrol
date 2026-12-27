@@ -2,7 +2,7 @@ import 'server-only'
 
 import { db } from '@/lib/db'
 import { getFeatures } from '@/lib/features'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import type { DesignSource } from '@/features/invoice-designer/Lib/designSource'
 import { certificateSignatureDataUri } from '@/features/signatures/Lib/memberSignature.server'
 import type { MarkTypeRow } from '@/features/condition-map/Lib/markTypes'
@@ -133,7 +133,7 @@ export async function assembleCertificatePrint({
     labels,
     locale,
     signatureDataUri,
-    torqvoiceLogoDataUri: features.brandingRemoved ? undefined : await getTorqvoiceLogoDataUri(),
+    abcontrolLogoDataUri: features.brandingRemoved ? undefined : await getAbcontrolLogoDataUri(),
     dateFormat: settingsMap['workshop.dateFormat'] || undefined,
     timezone: settingsMap['workshop.timezone'] || undefined,
     conditionMarks,

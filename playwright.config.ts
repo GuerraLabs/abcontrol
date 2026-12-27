@@ -98,8 +98,8 @@ const googleStandin = {
 }
 
 /** Where the torqvoice.com stand-in listens, for the app's server and for the specs. */
-const torqvoiceComPort = process.env.E2E_TORQVOICE_COM_PORT ?? '8028'
-const torqvoiceComUrl = `http://127.0.0.1:${torqvoiceComPort}`
+const abcontrolComPort = process.env.E2E_TORQVOICE_COM_PORT ?? '8028'
+const abcontrolComUrl = `http://127.0.0.1:${abcontrolComPort}`
 /** Shared with the app as TORQVOICE_SERVICE_SECRET; throwaway, like the auth secret. */
 const serviceSecret = 'e2e-service-secret-0123456789abcdef'
 
@@ -109,14 +109,14 @@ const serviceSecret = 'e2e-service-secret-0123456789abcdef'
  * hands the browser to, and the account link. Tokens are verified there
  * the way the real site verifies them.
  */
-const torqvoiceComStandin = {
-  command: 'npx tsx e2e/torqvoice-com-standin.ts',
-  url: `${torqvoiceComUrl}/health`,
+const abcontrolComStandin = {
+  command: 'npx tsx e2e/abcontrol-com-standin.ts',
+  url: `${abcontrolComUrl}/health`,
   reuseExistingServer: !process.env.CI,
   timeout: 60_000,
   stdout: 'pipe' as const,
   stderr: 'pipe' as const,
-  env: { E2E_TORQVOICE_COM_PORT: torqvoiceComPort, E2E_SERVICE_SECRET: serviceSecret },
+  env: { E2E_TORQVOICE_COM_PORT: abcontrolComPort, E2E_SERVICE_SECRET: serviceSecret },
 }
 
 const mailSink = {
@@ -178,11 +178,11 @@ export default defineConfig({
    * and it is not the artifact that ships anyway.
    */
   webServer: process.env.E2E_BASE_URL
-    ? [mailSink, paymentSink, ...(cloud ? [googleStandin, torqvoiceComStandin] : [])]
+    ? [mailSink, paymentSink, ...(cloud ? [googleStandin, abcontrolComStandin] : [])]
     : [
         mailSink,
         paymentSink,
-        ...(cloud ? [googleStandin, torqvoiceComStandin] : []),
+        ...(cloud ? [googleStandin, abcontrolComStandin] : []),
         {
           // The database first, then the server, in one command: Playwright
           // starts this before global setup, and a server on an empty schema
@@ -233,7 +233,7 @@ export default defineConfig({
                   TORQVOICE_SERVICE_SECRET: serviceSecret,
                   // The server variable, not NEXT_PUBLIC_: that one is baked
                   // into the bundle at build time and would point at the real site.
-                  TORQVOICE_COM_URL: torqvoiceComUrl,
+                  TORQVOICE_COM_URL: abcontrolComUrl,
                   TORQVOICE_COM_LINK_TTL_SECONDS: '1',
                   TORQVOICE_COM_LINK_RETRY_SECONDS: '1',
                 }

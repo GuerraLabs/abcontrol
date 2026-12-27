@@ -36,7 +36,7 @@ import {
  *
  * Whose key fetched an answer decides who it serves. A workshop's own key
  * serves that workshop only. The key the server holds, for a service
- * Torqvoice pays for (CredentialField.serverKeyEnv), serves every workshop
+ * abcontrol pays for (CredentialField.serverKeyEnv), serves every workshop
  * that uses it, which is what keeps one shared key affordable.
  */
 
@@ -484,7 +484,7 @@ export async function askRepairDataItem<K extends RepairDataKind>(
  * own key has answers stored, ask the source whether its plan still allows
  * keeping them, and delete them when it does not or the key is refused. A
  * connection with nothing stored, or on the server's key, spends no call:
- * Torqvoice's own subscription is checked by every lookup made with it.
+ * abcontrol's own subscription is checked by every lookup made with it.
  */
 export function repairDataJobs(
   manifest: ConnectorManifest,

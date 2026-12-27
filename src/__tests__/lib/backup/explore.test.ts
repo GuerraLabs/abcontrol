@@ -192,7 +192,7 @@ function ids(items: { id: string }[]): string[] {
 }
 
 beforeEach(() => {
-  delete (globalThis as { __torqvoiceExplore?: unknown }).__torqvoiceExplore
+  delete (globalThis as { __abcontrolExplore?: unknown }).__abcontrolExplore
   rmSync(path.join(h.root, 'restore-explore'), { recursive: true, force: true })
   h.orgId = ORG
   h.found = {}

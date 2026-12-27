@@ -34,7 +34,7 @@ describe('describeUserAgent', () => {
   })
 
   it('names the technician app and gives up gracefully', () => {
-    expect(describeUserAgent('okhttp/4.12.0')).toBe('Torqvoice technician app')
+    expect(describeUserAgent('okhttp/4.12.0')).toBe('abcontrol technician app')
     expect(describeUserAgent('curl/8.5.0')).toBe('Unknown device')
     expect(describeUserAgent(null)).toBe('Unknown device')
   })

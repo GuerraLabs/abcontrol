@@ -60,6 +60,7 @@
     "allReminders": "Tous les rappels",
     "auditLog": "Journal d'audit",
     "aiAssistant": "Assistant IA",
+    "inventoryBot": "Bot de stock",
     "observations": "Observations",
     "tireHotel": "Hôtel à pneus",
     "allTireSets": "Tous les jeux de pneus",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Votre licence expire demain.",
   "licenseExpiresDays": "Votre licence expire dans {days} jours.",
   "licenseRenew": "Renouveler",
-  "licenseUnverifiedDays": "Votre licence n'a pas pu être vérifiée. La marque Torqvoice réapparaîtra dans {days} jours si ce serveur ne peut pas joindre torqvoice.com.",
-  "licenseUnverifiedNow": "Votre licence n'a pas pu être vérifiée et la marque Torqvoice est réapparue.",
+  "licenseUnverifiedDays": "Votre licence n'a pas pu être vérifiée. La marque abcontrol réapparaîtra dans {days} jours si ce serveur ne peut pas joindre torqvoice.com.",
+  "licenseUnverifiedNow": "Votre licence n'a pas pu être vérifiée et la marque abcontrol est réapparue.",
   "licenseVerify": "Vérifier",
   "sidebar": {
     "expandMenu": "Développer le menu",

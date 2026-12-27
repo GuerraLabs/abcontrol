@@ -1,6 +1,6 @@
 import { db } from '@/lib/db'
 import { removeOrganizationFiles } from '@/lib/files/manager'
-import { billingRequest, isTorqvoiceComBillingConfigured } from '@/lib/torqvoice-com'
+import { billingRequest, isAbcontrolComBillingConfigured } from '@/lib/abcontrol-com'
 
 /**
  * Delete an organization completely: cancels its Stripe subscription, deletes
@@ -21,7 +21,7 @@ export async function deleteOrganizationWithData(organizationId: string, userId?
     select: { stripeSubscriptionId: true },
   })
 
-  if (subscription?.stripeSubscriptionId && isTorqvoiceComBillingConfigured()) {
+  if (subscription?.stripeSubscriptionId && isAbcontrolComBillingConfigured()) {
     try {
       await billingRequest('end', { organizationId })
     } catch (error) {

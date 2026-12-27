@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Nenhum tempo registrado neste período",
-      "body": "Os técnicos batem ponto pelo app Torqvoice Technicians ou em Meus serviços ativos no painel. Os registros aparecem aqui assim que um relógio inicia.",
+      "body": "Os técnicos batem ponto pelo app abcontrol Technicians ou em Meus serviços ativos no painel. Os registros aparecem aqui assim que um relógio inicia.",
       "noTechnicians": "Ninguém da equipe está configurado como técnico ainda. Vincule membros da equipe a técnicos em Configurações, Equipe.",
       "teamLink": "Abrir configurações da equipe"
     },

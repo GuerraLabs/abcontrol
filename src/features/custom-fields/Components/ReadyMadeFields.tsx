@@ -15,7 +15,7 @@ import type { ReadyMadeField } from '../Lib/readyMadeFields'
 import { HEAVY_VEHICLE_DOCS_URL } from '../Lib/settingsPath'
 
 /**
- * The fields that come with Torqvoice, at the top of the Custom Fields tab:
+ * The fields that come with abcontrol, at the top of the Custom Fields tab:
  * Reference / PO and Fleet / unit number. Each switch saves as soon as it is
  * flipped; a save that fails puts it back. Read-only for someone who may not
  * change settings.

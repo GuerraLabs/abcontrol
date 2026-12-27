@@ -82,7 +82,7 @@ describe('backup export', () => {
 
     expect(response.headers.get('content-type')).toBe('application/zip')
     expect(response.headers.get('content-disposition')).toMatch(
-      /^attachment; filename="torqvoice-backup-\d{4}-\d{2}-\d{2}\.zip"$/
+      /^attachment; filename="abcontrol-backup-\d{4}-\d{2}-\d{2}\.zip"$/
     )
     expect(data.version).toBe(2)
     expect(data.data.customers).toEqual([{ id: 'c1', name: 'Ada' }])

@@ -136,8 +136,8 @@ export async function sendVerificationWarning(organizationId: string, daysUntilC
     `
         <div style="font-family: sans-serif; max-width: 600px;">
           <h2 style="color: #d97706;">License Verification Notice</h2>
-          <p>Your Torqvoice server has not been able to reach torqvoice.com to confirm its white-label license for more than ${LICENSE_TOKEN_WARN_AGE_DAYS} days.</p>
-          <p>A license that stays unverified for ${LICENSE_TOKEN_MAX_AGE_DAYS} days is treated as inactive and Torqvoice branding returns until it is verified again. Nothing else changes and no data is affected.</p>
+          <p>Your abcontrol server has not been able to reach torqvoice.com to confirm its white-label license for more than ${LICENSE_TOKEN_WARN_AGE_DAYS} days.</p>
+          <p>A license that stays unverified for ${LICENSE_TOKEN_MAX_AGE_DAYS} days is treated as inactive and abcontrol branding returns until it is verified again. Nothing else changes and no data is affected.</p>
           <p>Please check that the server can reach <strong>torqvoice.com</strong>, then open <strong>Settings &gt; License</strong> and choose <strong>Validate</strong>.</p>
         </div>
       `

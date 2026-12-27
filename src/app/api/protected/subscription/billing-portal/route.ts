@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import { db } from '@/lib/db'
 import { getAuthContext } from '@/lib/get-auth-context'
 import { isDemoMode } from '@/lib/demo'
-import { billingErrorResponse, billingRequest } from '@/lib/torqvoice-com'
+import { billingErrorResponse, billingRequest } from '@/lib/abcontrol-com'
 
 /** The Stripe billing portal, opened through torqvoice.com, returning here. */
 export async function POST() {

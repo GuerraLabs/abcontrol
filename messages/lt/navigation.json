@@ -60,6 +60,7 @@
     "allReminders": "Visi priminimai",
     "auditLog": "Audito žurnalas",
     "aiAssistant": "DI asistentas",
+    "inventoryBot": "Sandėlio botas",
     "observations": "Pastebėjimai",
     "tireHotel": "Padangų viešbutis",
     "allTireSets": "Visi komplektai",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Jūsų licencija baigiasi rytoj.",
   "licenseExpiresDays": "Jūsų licencija baigiasi po {days} d.",
   "licenseRenew": "Atnaujinti",
-  "licenseUnverifiedDays": "Nepavyko patikrinti jūsų licencijos. Torqvoice prekės ženklas grįš po {days} d., jei šis serveris nepasieks torqvoice.com.",
-  "licenseUnverifiedNow": "Nepavyko patikrinti jūsų licencijos ir Torqvoice prekės ženklas grįžo.",
+  "licenseUnverifiedDays": "Nepavyko patikrinti jūsų licencijos. abcontrol prekės ženklas grįš po {days} d., jei šis serveris nepasieks torqvoice.com.",
+  "licenseUnverifiedNow": "Nepavyko patikrinti jūsų licencijos ir abcontrol prekės ženklas grįžo.",
   "licenseVerify": "Patikrinti",
   "sidebar": {
     "expandMenu": "Išskleisti meniu",

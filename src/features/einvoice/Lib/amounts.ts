@@ -11,9 +11,9 @@ import {
 } from './types'
 
 /**
- * A Torqvoice invoice's amounts in the shape an e-invoice states them.
+ * A abcontrol invoice's amounts in the shape an e-invoice states them.
  *
- * Torqvoice holds one VAT rate per document, a taxable switch per line, one
+ * abcontrol holds one VAT rate per document, a taxable switch per line, one
  * discount on the whole document, and prices that may include VAT. An
  * e-invoice holds net lines, each with a VAT category, a discount per
  * category, and one VAT breakdown per category. The mapping below keeps the

@@ -168,7 +168,7 @@ describe('integration registry', () => {
   })
 
   /**
-   * The mirror: a service Torqvoice runs on its own network exists on the
+   * The mirror: a service abcontrol runs on its own network exists on the
    * cloud and nowhere else, so a self-hosted install neither lists it nor
    * loads it, wherever the id comes from.
    */
@@ -180,12 +180,12 @@ describe('integration registry', () => {
     const cloud = await cloudRegistry()
     const cloudOnly = cloud.listManifests().filter((m) => m.cloudOnly)
     expect(cloudOnly.map((m) => m.id)).toContain('torqvoice-codes')
-    expect(cloud.getManifest('torqvoice-codes')?.name).toBe('Torqvoice Codes')
+    expect(cloud.getManifest('torqvoice-codes')?.name).toBe('abcontrol Codes')
     expect((await cloud.getConnector('torqvoice-codes')).manifest.id).toBe('torqvoice-codes')
   })
 
   /**
-   * Tripletex on the cloud connects only through Torqvoice's partner app.
+   * Tripletex on the cloud connects only through abcontrol's partner app.
    * Until Tripletex approves it and its keys are set, the cloud lists it as
    * Coming soon with nothing to open, while a self-hosted install connects
    * with the workshop's own key as before.
@@ -249,7 +249,7 @@ describe('integration registry', () => {
   })
 
   /**
-   * On the cloud Torqvoice holds the code service key for every workshop, so
+   * On the cloud abcontrol holds the code service key for every workshop, so
    * there is nothing to type and no key of its own to put in its place. A
    * self-hosted install, with no key set, would be asked for one.
    */

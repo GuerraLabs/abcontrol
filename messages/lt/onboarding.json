@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Ši instaliacija jau turi savo dirbtuvę",
-    "description": "Torqvoice čia aptarnauja vieną dirbtuvę, ir ji jau sukurta. Norėdami joje dirbti, paprašykite savininko pakviesti {email} per Nustatymai, tada Komanda.",
+    "description": "abcontrol čia aptarnauja vieną dirbtuvę, ir ji jau sukurta. Norėdami joje dirbti, paprašykite savininko pakviesti {email} per Nustatymai, tada Komanda.",
     "signOut": "Atsijungti"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Kalba",
       "languageBoth": "Ja naudojami jūsų ekranai ir klientams siunčiamos sąskaitos, pasiūlymai bei el. laiškai.",
       "languageFromCountry": "Pasiūlyta šaliai {country}. Ja naudojami jūsų ekranai ir klientams siunčiamos sąskaitos, pasiūlymai bei el. laiškai.",
-      "languageMissing": "Torqvoice dar nėra {language} kalba, todėl šaliai {country} siūloma anglų kalba. Jei norite, pasirinkite kitą kalbą.",
+      "languageMissing": "abcontrol dar nėra {language} kalba, todėl šaliai {country} siūloma anglų kalba. Jei norite, pasirinkite kitą kalbą.",
       "languageScreensOnly": "Naudojama jūsų ekranuose.",
       "customerLanguageDifferent": "Klientams naudoti kitą kalbą",
       "customerLanguageSame": "Tokia pati kaip mano ({language})",
@@ -191,7 +191,7 @@
       "yes": "Taip",
       "no": "Ne",
       "rate": "Standartinis tarifas",
-      "rateHint": "Įvedate jūs. Torqvoice niekada nespėja mokesčio tarifo; pasitikrinkite su savo buhalteriu.",
+      "rateHint": "Įvedate jūs. abcontrol niekada nespėja mokesčio tarifo; pasitikrinkite su savo buhalteriu.",
       "rateInvalid": "Įveskite tarifą nuo 0 iki 100.",
       "name": "Pavadinimas sąskaitose",
       "namePlaceholder": "Mokestis",
@@ -246,7 +246,7 @@
       "customerAddress": "Stoties g. 12, 01100 Vilnius",
       "laborLine": "Alyvos keitimas ir patikra",
       "partLine": "Alyvos filtras",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Variklio alyva 5W-30",
       "part3": "Oro filtras",
       "part4": "Valytuvų šluotelės",

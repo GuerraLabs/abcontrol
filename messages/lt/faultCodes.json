@@ -43,7 +43,7 @@
     "inYourWorkshop": "Jūsų servise",
     "noJobs": "Jūsų servise dar nenuskaitytas jokiame darbe.",
     "resolved": "Išspręsta",
-    "notConnected": "Prijunkite Torqvoice Codes, kad matytumėte, ką reiškia kodai.",
+    "notConnected": "Prijunkite abcontrol Codes, kad matytumėte, ką reiškia kodai.",
     "connect": "Prijungti",
     "serviceDown": "Reikšmė šiuo metu nepasiekiama. Jūsų darbai yra žemiau.",
     "pendingCheck": "Kol tekstas nepatikrintas, rodomas tik pavadinimas.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Pasidalykite sprendimu",
-    "description": "Papasakokite kitiems servisams, kas pašalino {code}. Kiekvieną sprendimą patikrina Torqvoice darbuotojas, prieš jį pamatant kitiems.",
+    "description": "Papasakokite kitiems servisams, kas pašalino {code}. Kiekvieną sprendimą patikrina abcontrol darbuotojas, prieš jį pamatant kitiems.",
     "yourFixes": "Jūsų sprendimai kodui {code}",
     "whatFixedIt": "Kas padėjo",
     "placeholder": "Nutrintas laidas prie galinio lambda zondo jungties už pavarų dėžės. Sutaisyta, kodas išsitrynė po bandomojo važiavimo.",
@@ -130,10 +130,10 @@
       "demo": "Demonstracinėje versijoje dalijimasis sprendimais išjungtas."
     },
     "invite": "Pašalinote {code}? Papasakokite kitiems servisams, kas padėjo.",
-    "inviteHint": "Savais žodžiais ir, jei turite, su keliomis nuotraukomis. Torqvoice darbuotojas patikrina kiekvieną sprendimą, prieš jį pamatant kitiems servisams.",
+    "inviteHint": "Savais žodžiais ir, jei turite, su keliomis nuotraukomis. abcontrol darbuotojas patikrina kiekvieną sprendimą, prieš jį pamatant kitiems servisams.",
     "start": "Pasidalyti sprendimu",
     "dialogTitle": "Pasidalyti {code} sprendimu",
-    "dialogDescription": "Kiti servisai jį pamatys, kai Torqvoice darbuotojas jį patikrins.",
+    "dialogDescription": "Kiti servisai jį pamatys, kai abcontrol darbuotojas jį patikrins.",
     "characters": "{count} / {max}",
     "writingHint": "Kas buvo negerai, kaip tai radote ir kas padėjo. Detalių numeriai ir matavimai kitiems padeda labiausiai.",
     "dropHere": "arba nutempkite jas čia",
@@ -204,7 +204,7 @@
     "lookupLabel": "Kodas arba žodžiai",
     "lookupPlaceholder": "P0420 arba liesas bankas 1",
     "lookup": "Ieškoti",
-    "cloudOnly": "Gedimų kodų reikšmes teikia Torqvoice Codes, Torqvoice Cloud dalis. Jūsų serviso nuskaityti kodai čia rodomi bet kuriuo atveju.",
+    "cloudOnly": "Gedimų kodų reikšmes teikia abcontrol Codes, abcontrol Cloud dalis. Jūsų serviso nuskaityti kodai čia rodomi bet kuriuo atveju.",
     "results": "Kodai pagal „{query}“",
     "noResults": "Nė vienas kodas neatitinka „{query}“",
     "recent": "Neseniai nuskaityti jūsų servise",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Ieškoti sprendimo internete",
-    "invite": "Ieškome {code} gamintojo dokumentuose, techniniuose biuleteniuose ir servisų forumuose. Išsaugomas tik konkretus atsakymas su šaltiniais, o Torqvoice darbuotojas jį patikrina.",
+    "invite": "Ieškome {code} gamintojo dokumentuose, techniniuose biuleteniuose ir servisų forumuose. Išsaugomas tik konkretus atsakymas su šaltiniais, o abcontrol darbuotojas jį patikrina.",
     "button": "Ieškoti sprendimo",
     "working": "Ieškoma informacijos apie {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Patikrinti dar kartą",
     "title": "Rastas sprendimas",
     "pending": "Laukia žmogaus patikros",
-    "published": "Patikrinta Torqvoice",
+    "published": "Patikrinta abcontrol",
     "pendingHint": "Rasta DI iš toliau nurodytų šaltinių. Prieš keisdami dalis patikrinkite automobilyje.",
     "sources": "Šaltiniai",
     "helpfulQuestion": "Ar tai padėjo?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Šiuo metu nepavyko atšaukti oscilogramos. Bandykite dar kartą po akimirkos.",
     "shareDialog": {
       "title": "Dalintis oscilograma kodui {code}",
-      "description": "Kiti servisai ją pamatys, kai Torqvoice darbuotojas ją patikrins.",
+      "description": "Kiti servisai ją pamatys, kai abcontrol darbuotojas ją patikrins.",
       "meaningHint": "Kituose valdymo blokuose šis kodas reiškia ką kita. Jūsų oscilograma dalinama tik šiai reikšmei.",
       "kind": "Ką ji rodo?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Padėkite mums tobulėti",
     "title": "Padėkite mums patobulinti gedimų kodus",
-    "description": "Žinote, kur gamintojas skelbia savo kodus, pastebėjote klaidą ar turite idėją? Parašykite mums. Žinutė keliauja tiesiai Torqvoice komandai.",
+    "description": "Žinote, kur gamintojas skelbia savo kodus, pastebėjote klaidą ar turite idėją? Parašykite mums. Žinutė keliauja tiesiai abcontrol komandai.",
     "topic": "Apie ką tai? (neprivaloma)",
     "topics": {
       "makes": "Trūkstami kodai",
@@ -489,7 +489,7 @@
     "replyHint": "Atsakysime jūsų paskyros el. paštu.",
     "cancel": "Atšaukti",
     "send": "Siųsti",
-    "sent": "Ačiū. Jūsų žinutė keliauja Torqvoice komandai.",
+    "sent": "Ačiū. Jūsų žinutė keliauja abcontrol komandai.",
     "errors": {
       "failed": "Šiuo metu nepavyko išsiųsti žinutės. Bandykite dar kartą po akimirkos.",
       "limited": "Jau išsiuntėte kelias žinutes. Bandykite po valandos."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importuoti",
     "title": "Importuoti gedimų kodus",
-    "description": "Pridėkite gamintojo savus kodus arba daugiau apie mūsų turimus kodus. Torqvoice darbuotojas patikrina kiekvieną kodą, kol jo dar nemato joks servisas.",
+    "description": "Pridėkite gamintojo savus kodus arba daugiau apie mūsų turimus kodus. abcontrol darbuotojas patikrina kiekvieną kodą, kol jo dar nemato joks servisas.",
     "yours": "Jūsų importai",
     "codes": "{count, plural, one {# kodas} few {# kodai} other {# kodų}}",
     "status": {

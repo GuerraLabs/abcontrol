@@ -10,7 +10,7 @@
     "orgNumberValid": "Poprawny. Twój identyfikator Peppol to {peppolId}.",
     "orgNumberInvalid": "To nie jest poprawny numer organizacji w kraju {country}.",
     "orgNumberShared": "Ten sam numer jest drukowany na Twoich fakturach (Ustawienia, Firma).",
-    "countryUnsupported": "Z kraju {country} nie można jeszcze wysyłać e-faktur. Torqvoice wysyła z Norwegii, Szwecji, Danii, Belgii i Holandii.",
+    "countryUnsupported": "Z kraju {country} nie można jeszcze wysyłać e-faktur. abcontrol wysyła z Norwegii, Szwecji, Danii, Belgii i Holandii.",
     "vatNumber": "Numer VAT",
     "vatNumberDerived": "Naliczasz VAT (Ustawienia, Podatek), więc ten numer trafia na każdą e-fakturę.",
     "vatNumberTyped": "Z prefiksem kraju, na przykład {example}.",

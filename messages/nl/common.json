@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Inloggen",
     "save": "Opslaan",
@@ -57,7 +57,7 @@
     "backToDashboard": "Terug naar dashboard"
   },
   "updateBanner": {
-    "updated": "Torqvoice is bijgewerkt naar {version}",
+    "updated": "abcontrol is bijgewerkt naar {version}",
     "whatsNew": "Bekijk wat er nieuw is",
     "dismiss": "Sluiten"
   },
@@ -83,8 +83,8 @@
       "down": "Nee, niet wat ik verwachtte",
       "askUp": "Wat vindt u er goed aan? (optioneel)",
       "askDown": "Wat werkte niet zoals u verwachtte?",
-      "privacyIdentified": "Wordt met uw e-mailadres naar het Torqvoice-team gestuurd, zodat we kunnen reageren.",
-      "privacyAnonymous": "Wordt zonder uw naam of e-mailadres naar het Torqvoice-team gestuurd.",
+      "privacyIdentified": "Wordt met uw e-mailadres naar het abcontrol-team gestuurd, zodat we kunnen reageren.",
+      "privacyAnonymous": "Wordt zonder uw naam of e-mailadres naar het abcontrol-team gestuurd.",
       "skip": "Overslaan",
       "send": "Versturen",
       "thanks": "Bedankt, uw opmerking is verstuurd.",
@@ -114,7 +114,7 @@
     "installOwn": "Installeer je eigen",
     "install": "Installeren",
     "installApp": "App installeren",
-    "installTorqvoice": "Torqvoice installeren",
+    "installAbcontrol": "abcontrol installeren",
     "dismiss": "Sluiten",
     "useCamera": "Camera gebruiken",
     "enterManually": "Handmatig invoeren",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "De camera heeft HTTPS nodig",
-        "body": "Browsers staan de camera alleen toe via een beveiligde verbinding, en deze pagina draait op HTTP ({host}). Open Torqvoice via HTTPS om te scannen, of typ de code hieronder."
+        "body": "Browsers staan de camera alleen toe via een beveiligde verbinding, en deze pagina draait op HTTP ({host}). Open abcontrol via HTTPS om te scannen, of typ de code hieronder."
       },
       "notFound": {
         "title": "Geen camera gevonden",
@@ -149,8 +149,8 @@
     "title": "Upgrade om verder te gaan",
     "maxCustomers": "Uw abonnement omvat maximaal {limit} klanten en dat aantal is bereikt. Upgrade om er zoveel toe te voegen als u nodig heeft.",
     "maxUsers": "Uw abonnement omvat {limit, plural, one {één teamlid} other {# teamleden}}. Upgrade om meer mensen uit te nodigen.",
-    "maxPlatformMail": "Uw abonnement verstuurt tot {limit} e-mails per dag vanaf het Torqvoice-adres, en die van vandaag zijn op. Upgrade om er zoveel te versturen als u nodig hebt, of verstuur de rest morgen.",
-    "maxPlatformSms": "Uw abonnement verstuurt tot {limit} sms-berichten per dag vanaf het Torqvoice-nummer, en die van vandaag zijn op. Upgrade voor een hogere limiet, koppel uw eigen sms-provider om zonder limiet te versturen, of verstuur de rest morgen.",
+    "maxPlatformMail": "Uw abonnement verstuurt tot {limit} e-mails per dag vanaf het abcontrol-adres, en die van vandaag zijn op. Upgrade om er zoveel te versturen als u nodig hebt, of verstuur de rest morgen.",
+    "maxPlatformSms": "Uw abonnement verstuurt tot {limit} sms-berichten per dag vanaf het abcontrol-nummer, en die van vandaag zijn op. Upgrade voor een hogere limiet, koppel uw eigen sms-provider om zonder limiet te versturen, of verstuur de rest morgen.",
     "generic": "Deze functie is niet inbegrepen in uw huidige abonnement.",
     "featureNotIncluded": "{feature} is niet inbegrepen in uw huidige abonnement.",
     "notNow": "Niet nu"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "De camera heeft HTTPS nodig",
-      "body": "Browsers staan de camera alleen toe via een beveiligde verbinding, en deze pagina draait op HTTP ({host}). Open Torqvoice via HTTPS, of upload een bestand."
+      "body": "Browsers staan de camera alleen toe via een beveiligde verbinding, en deze pagina draait op HTTP ({host}). Open abcontrol via HTTPS, of upload een bestand."
     },
     "notFound": {
       "title": "Geen camera gevonden",
@@ -248,7 +248,7 @@
     "signIn": "Aanmelden"
   },
   "connectionLost": {
-    "title": "Torqvoice is niet bereikbaar",
+    "title": "abcontrol is niet bereikbaar",
     "description": "Je laatste wijziging is mogelijk niet opgeslagen. Controleer je verbinding en probeer het opnieuw."
   },
   "sendDocument": {

@@ -1,10 +1,10 @@
 import 'server-only'
 import { type AccountMail, type AccountMailRow, sendAccountMail } from '@/lib/account-mail'
 import { db } from '@/lib/db'
-import { appOrigin, torqvoiceComUrl } from '@/lib/torqvoice-com'
+import { appOrigin, abcontrolComUrl } from '@/lib/abcontrol-com'
 
 /**
- * The mail Torqvoice itself gets when a workshop's platform backups have not
+ * The mail abcontrol itself gets when a workshop's platform backups have not
  * succeeded for too long. It has to answer the first questions on its own:
  * which workshop, who to write to, since when, and what the error is. English
  * and UTC, because it goes to the operator and never to a workshop.
@@ -47,7 +47,7 @@ function lasted(from: Date, now: Date): string {
 /** The workshop's Backups tab in the torqvoice.com admin, in this app's environment. */
 export function workshopBackupsUrl(organizationId: string): string {
   const staging = new URL(appOrigin()).hostname.startsWith('staging.')
-  return `${torqvoiceComUrl()}/auth/admin/${staging ? 'staging/' : ''}workshops/${organizationId}?tab=backups`
+  return `${abcontrolComUrl()}/auth/admin/${staging ? 'staging/' : ''}workshops/${organizationId}?tab=backups`
 }
 
 /** Exported for tests: the whole mail from the facts. */

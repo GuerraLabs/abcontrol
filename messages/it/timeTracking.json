@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Nessun tempo registrato in questo intervallo",
-      "body": "I tecnici timbrano dall'app Torqvoice Technicians o da I miei lavori attivi nella dashboard. Le voci compaiono qui appena parte un timer.",
+      "body": "I tecnici timbrano dall'app abcontrol Technicians o da I miei lavori attivi nella dashboard. Le voci compaiono qui appena parte un timer.",
       "noTechnicians": "Nessuno della squadra è ancora configurato come tecnico. Collega i membri della squadra ai tecnici in Impostazioni, Squadra.",
       "teamLink": "Apri le impostazioni della squadra"
     },

@@ -19,7 +19,7 @@ import { ShareFixDialog } from './ShareFixDialog'
  * "Share your fix" on a code's page, in the main column: an invitation to
  * tell other workshops what fixed the code, this workshop's fixes with how
  * their review stands, and the dialog the fix is written in. Fixes go to
- * Torqvoice Codes, where a person checks each one before others see it.
+ * abcontrol Codes, where a person checks each one before others see it.
  */
 export function ShareFixCard({
   code,

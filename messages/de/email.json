@@ -43,7 +43,7 @@
       "name": "Team-Einladung",
       "subject": "Sie sind eingeladen, {workshop_name} beizutreten",
       "heading": "Werden Sie Teil von {workshop_name}",
-      "intro": "Sie wurden eingeladen, {workshop_name} auf Torqvoice als {role} beizutreten.\n\nKlicken Sie auf die Schaltfläche unten, um Ihr Konto zu erstellen und dem Team beizutreten.",
+      "intro": "Sie wurden eingeladen, {workshop_name} auf abcontrol als {role} beizutreten.\n\nKlicken Sie auf die Schaltfläche unten, um Ihr Konto zu erstellen und dem Team beizutreten.",
       "button": "Einladung annehmen",
       "linkFallback": "Wenn die Schaltfläche nicht funktioniert, kopieren Sie diesen Link in Ihren Browser:\n{invite_link}",
       "outro": "Diese Einladung gilt bis {invite_expires}. Wenn Sie sie nicht erwartet haben, können Sie diese E-Mail ignorieren."

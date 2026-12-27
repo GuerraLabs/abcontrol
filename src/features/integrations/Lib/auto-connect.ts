@@ -7,8 +7,8 @@ import type { ConnectorManifest } from './types'
 import { sealCredentials } from './vault'
 
 /**
- * Connectors that are on for every workshop: a service Torqvoice runs and
- * pays for, such as Torqvoice Codes on the cloud. The first page that asks
+ * Connectors that are on for every workshop: a service abcontrol runs and
+ * pays for, such as abcontrol Codes on the cloud. The first page that asks
  * for one creates the connection, with nothing in it but the server's key,
  * and from then on it is an ordinary connection the workshop can open,
  * check and disconnect.
@@ -69,7 +69,7 @@ export async function autoConnect(organizationId: string, connectorId: string): 
         status: 'active',
         credentials: sealCredentials({}),
         createdById: AUTO_CONNECT_ACTOR,
-        label: 'Connected by Torqvoice',
+        label: 'Connected by abcontrol',
       },
     })
   } catch (err) {

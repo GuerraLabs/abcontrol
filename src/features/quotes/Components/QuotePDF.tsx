@@ -35,7 +35,7 @@ export function QuotePDF({
   currencyFormat = 'symbol',
   logoDataUri,
   signer,
-  torqvoiceLogoDataUri,
+  abcontrolLogoDataUri,
   dateFormat,
   timezone,
   unitSystem,
@@ -60,7 +60,7 @@ export function QuotePDF({
   currencyFormat?: 'symbol' | 'code'
   logoDataUri?: string
   signer?: { name: string; dataUri?: string }
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   dateFormat?: string
   timezone?: string
   unitSystem?: string
@@ -89,7 +89,7 @@ export function QuotePDF({
     currencyFormat,
     logoDataUri,
     signer,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     dateFormat,
     timezone,
     unitSystem,

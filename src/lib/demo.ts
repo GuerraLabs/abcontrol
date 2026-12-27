@@ -24,7 +24,7 @@ export const DEMO_USER_PASSWORD = process.env.DEMO_USER_PASSWORD || 'demo'
 export function demoGuard(): void {
   if (isDemoMode) {
     throw new Error(
-      'This action is disabled on the demo. Install Torqvoice on your own server to use it.'
+      'This action is disabled on the demo. Install abcontrol on your own server to use it.'
     )
   }
 }

@@ -57,5 +57,27 @@
     "questionTooBig": "Cette question demande plus que ce qu'il reste de l'IA d'aujourd'hui. Posez une question plus courte ou connectez votre propre fournisseur d'IA.",
     "chatTooBigPaused": "Cette conversation demande plus que ce qu'il reste de l'IA incluse pour le moment. Commencez une nouvelle conversation ou connectez votre propre fournisseur d'IA.",
     "questionTooBigPaused": "Cette question demande plus que ce qu'il reste de l'IA incluse pour le moment. Posez une question plus courte ou connectez votre propre fournisseur d'IA."
+  },
+  "inventoryBot": {
+    "title": "Bot de stock",
+    "subtitle": "Chat de test, lecture seule",
+    "typing": "Écrit...",
+    "reset": "Effacer le chat",
+    "intro": "Posez vos questions sur les pièces comme dans WhatsApp. Le bot lit le stock de cet atelier et ne modifie rien.",
+    "suggestion1": "Avons-nous des plaquettes de frein ?",
+    "suggestion2": "Quelles pièces sont bientôt épuisées ?",
+    "suggestion3": "Où sont les filtres à huile ?",
+    "placeholder": "Écrire un message",
+    "send": "Envoyer",
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "noAnswer": "Le bot n'a pas répondu. Reformulez la question.",
+    "cutShort": "La réponse ci-dessus a été coupée.",
+    "noSearch": "Répondu sans chercher dans le stock",
+    "allParts": "Toutes les pièces",
+    "lowStock": "stock faible",
+    "found": "trouvées : {count}",
+    "usage": "{model} · {seconds} s · {input} jetons en entrée, {output} en sortie",
+    "notConnected": "Connectez un fournisseur d'IA, comme votre propre serveur Ollama ou Anthropic, et choisissez un modèle pour utiliser le bot.",
+    "connect": "Ouvrir les intégrations"
   }
 }

@@ -7,7 +7,7 @@
  * The two routes each assembled two hundred near-identical lines, and the
  * email built its own thin version: no print labels, so the customer's copy
  * said "Labor" where the others said "Labor & Services" and "Unit price" where
- * they said "Unit Price", and no Torqvoice mark at all.
+ * they said "Unit Price", and no abcontrol mark at all.
  *
  * What the sheet says is the quote's own rows; what is added here is not part
  * of it: the reader's translations, the workshop's palette and layout, its

@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "هذه النسخة لديها ورشتها بالفعل",
-    "description": "يدير Torqvoice هنا ورشة واحدة، وقد جرى إعدادها. للعمل فيها، اطلب من مالكها دعوة {email} من الإعدادات، ثم الفريق.",
+    "description": "يدير abcontrol هنا ورشة واحدة، وقد جرى إعدادها. للعمل فيها، اطلب من مالكها دعوة {email} من الإعدادات، ثم الفريق.",
     "signOut": "تسجيل الخروج"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "اللغة",
       "languageBoth": "تُستخدم في شاشاتك وفي فواتير عملائك وعروض أسعارهم ورسائلهم الإلكترونية.",
       "languageFromCountry": "مقترحة لـ {country}. تُستخدم في شاشاتك وفي فواتير عملائك وعروض أسعارهم ورسائلهم الإلكترونية.",
-      "languageMissing": "Torqvoice غير متوفر بعد باللغة {language}، لذلك تُقترح الإنجليزية لـ {country}. اختر لغة أخرى إن أحببت.",
+      "languageMissing": "abcontrol غير متوفر بعد باللغة {language}، لذلك تُقترح الإنجليزية لـ {country}. اختر لغة أخرى إن أحببت.",
       "languageScreensOnly": "تُستخدم في شاشاتك.",
       "customerLanguageDifferent": "استخدم لغة مختلفة للعملاء",
       "customerLanguageSame": "نفس لغتي ({language})",
@@ -191,7 +191,7 @@
       "yes": "نعم",
       "no": "لا",
       "rate": "النسبة القياسية",
-      "rateHint": "تكتبها أنت. لا يخمّن Torqvoice نسبة الضريبة أبداً؛ تحقق منها مع محاسبك.",
+      "rateHint": "تكتبها أنت. لا يخمّن abcontrol نسبة الضريبة أبداً؛ تحقق منها مع محاسبك.",
       "rateInvalid": "أدخل نسبة بين 0 و100.",
       "name": "الاسم على الفواتير",
       "namePlaceholder": "الضريبة",
@@ -246,7 +246,7 @@
       "customerAddress": "12 طريق المحطة، ريفرسايد",
       "laborLine": "تغيير الزيت والفحص",
       "partLine": "فلتر الزيت",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "زيت المحرك 5W-30",
       "part3": "فلتر الهواء",
       "part4": "ممسحات الزجاج",

@@ -35,13 +35,13 @@ export async function restorePlatformSnapshot(input: RestorePlatformSnapshotInpu
   return withAuth(
     async ({ organizationId, userId, isAdmin }): Promise<{ runId: string }> => {
       demoGuard()
-      if (!platformBackupConfig()) throw new Error('Backups by Torqvoice are not available here')
+      if (!platformBackupConfig()) throw new Error('Backups by abcontrol are not available here')
       if (!isAdmin) throw new Error('restoreOwnerOnly')
       if (!(await canRestoreBackups({ userId, organizationId, isAdmin }))) {
         throw new Error('restoreOwnerOnly')
       }
       if (!platformBackupAllowed(await getFeatures(organizationId))) {
-        throw new FeatureGatedError('platformBackups', 'Backups by Torqvoice are not in your plan.')
+        throw new FeatureGatedError('platformBackups', 'Backups by abcontrol are not in your plan.')
       }
       const { snapshotId, confirmName, password, totpCode } = restoreSchema.parse(input)
       const org = await db.organization.findUnique({
@@ -80,7 +80,7 @@ export async function restorePlatformSnapshot(input: RestorePlatformSnapshotInpu
         entityId: result.runId,
         details: {
           key: 'backup_restore_started',
-          params: { name: 'Backups by Torqvoice', snapshot: input.snapshotId.slice(0, 8) },
+          params: { name: 'Backups by abcontrol', snapshot: input.snapshotId.slice(0, 8) },
         },
       }),
     }

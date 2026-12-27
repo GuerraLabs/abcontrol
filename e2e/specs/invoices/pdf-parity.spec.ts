@@ -17,7 +17,7 @@ import {
  *
  * They must be the same document, and they were not. The emailed copy was
  * rendered from its own call and went out without the portal link, the
- * Telegram code and the Torqvoice mark the other three carry — a customer
+ * Telegram code and the abcontrol mark the other three carry — a customer
  * comparing the mail with the link would have been looking at two different
  * invoices. All four go through one renderer now.
  *
@@ -175,7 +175,7 @@ test.describe('the same invoice however it is handed over', () => {
     await expectSaysEverything(emailed, 'the emailed copy')
     expect(emailed.pages).toBe(shared.pages)
     expect(emailed.flat).toBe(shared.flat)
-    // The Torqvoice mark and the Telegram code are images and print no words:
+    // The abcontrol mark and the Telegram code are images and print no words:
     // the copy that went out without them read the same and weighed
     // kilobytes less, so both are checked.
     expect(Math.abs(emailed.size - shared.size)).toBeLessThan(2_048)

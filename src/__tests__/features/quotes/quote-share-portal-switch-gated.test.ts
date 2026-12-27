@@ -84,7 +84,7 @@ vi.mock('@/lib/db', () => ({
   },
 }))
 vi.mock('@/lib/features', () => ({ getFeatures: vi.fn(async () => state.features) }))
-vi.mock('@/lib/torqvoice-branding', () => ({ getTorqvoiceLogoDataUri: async () => undefined }))
+vi.mock('@/lib/abcontrol-branding', () => ({ getAbcontrolLogoDataUri: async () => undefined }))
 vi.mock('@/lib/app-url', () => ({ getAppBaseUrl: () => 'https://app.example' }))
 vi.mock('@/features/custom-fields/Lib/getCustomFieldsForPrint', () => ({
   getCustomFieldsForPrint: async () => [],

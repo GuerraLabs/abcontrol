@@ -57,5 +57,27 @@
     "questionTooBig": "Diese Frage braucht mehr, als heute noch an KI übrig ist. Stellen Sie eine kürzere Frage oder verbinden Sie Ihren eigenen KI-Anbieter.",
     "chatTooBigPaused": "Dieser Chat braucht mehr, als von der enthaltenen KI vorerst übrig ist. Beginnen Sie einen neuen Chat oder verbinden Sie Ihren eigenen KI-Anbieter.",
     "questionTooBigPaused": "Diese Frage braucht mehr, als von der enthaltenen KI vorerst übrig ist. Stellen Sie eine kürzere Frage oder verbinden Sie Ihren eigenen KI-Anbieter."
+  },
+  "inventoryBot": {
+    "title": "Lager-Bot",
+    "subtitle": "Testchat, nur Lesezugriff",
+    "typing": "Schreibt...",
+    "reset": "Chat leeren",
+    "intro": "Frag nach Teilen wie in WhatsApp. Der Bot liest den Lagerbestand dieser Werkstatt und ändert nichts.",
+    "suggestion1": "Haben wir Bremsbeläge?",
+    "suggestion2": "Welche Teile gehen zur Neige?",
+    "suggestion3": "Wo sind die Ölfilter?",
+    "placeholder": "Nachricht schreiben",
+    "send": "Senden",
+    "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "noAnswer": "Der Bot hat nicht geantwortet. Formuliere die Frage anders.",
+    "cutShort": "Die Antwort oben wurde abgeschnitten.",
+    "noSearch": "Ohne Suche im Lager beantwortet",
+    "allParts": "Alle Teile",
+    "lowStock": "niedriger Bestand",
+    "found": "gefunden: {count}",
+    "usage": "{model} · {seconds} s · {input} Tokens ein, {output} aus",
+    "notConnected": "Verbinde einen KI-Anbieter, etwa deinen eigenen Ollama-Server oder Anthropic, und wähle ein Modell, um den Bot zu nutzen.",
+    "connect": "Integrationen öffnen"
   }
 }

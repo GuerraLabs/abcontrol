@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Giriş Yap",
     "save": "Kaydet",
@@ -57,7 +57,7 @@
     "backToDashboard": "Panele Dön"
   },
   "updateBanner": {
-    "updated": "Torqvoice {version} sürümüne güncellendi",
+    "updated": "abcontrol {version} sürümüne güncellendi",
     "whatsNew": "Yenilikleri gör",
     "dismiss": "Kapat"
   },
@@ -83,8 +83,8 @@
       "down": "Hayır, beklediğim gibi değil",
       "askUp": "Nesini beğendiniz? (isteğe bağlı)",
       "askDown": "Ne beklediğiniz gibi çalışmadı?",
-      "privacyIdentified": "Size yanıt verebilmemiz için e-posta adresinizle birlikte Torqvoice ekibine gönderilir.",
-      "privacyAnonymous": "Adınız ve e-posta adresiniz olmadan Torqvoice ekibine gönderilir.",
+      "privacyIdentified": "Size yanıt verebilmemiz için e-posta adresinizle birlikte abcontrol ekibine gönderilir.",
+      "privacyAnonymous": "Adınız ve e-posta adresiniz olmadan abcontrol ekibine gönderilir.",
       "skip": "Atla",
       "send": "Gönder",
       "thanks": "Teşekkürler, yorumunuz gönderildi.",
@@ -114,7 +114,7 @@
     "installOwn": "Kendinizinkini kurun",
     "install": "Kur",
     "installApp": "Uygulamayı kur",
-    "installTorqvoice": "Torqvoice'i kur",
+    "installAbcontrol": "abcontrol'i kur",
     "dismiss": "Kapat",
     "useCamera": "Kamerayı kullan",
     "enterManually": "Elle gir",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "Kamera HTTPS gerektirir",
-        "body": "Tarayıcılar kameraya yalnızca güvenli bağlantıda izin verir ve bu sayfa HTTP ({host}) üzerinde. Taramak için Torqvoice'u HTTPS ile açın ya da kodu aşağıya yazın."
+        "body": "Tarayıcılar kameraya yalnızca güvenli bağlantıda izin verir ve bu sayfa HTTP ({host}) üzerinde. Taramak için abcontrol'u HTTPS ile açın ya da kodu aşağıya yazın."
       },
       "notFound": {
         "title": "Kamera bulunamadı",
@@ -149,8 +149,8 @@
     "title": "Devam etmek için planınızı yükseltin",
     "maxCustomers": "Planınız en fazla {limit} müşteri içeriyor ve bu sayıya ulaştınız. İhtiyacınız kadar müşteri eklemek için planınızı yükseltin.",
     "maxUsers": "Planınız {limit, plural, one {bir ekip üyesi} other {# ekip üyesi}} içeriyor. Daha fazla kişi davet etmek için planınızı yükseltin.",
-    "maxPlatformMail": "Planınız Torqvoice adresinden günde en fazla {limit} e-posta gönderir ve bugünkü hakkınız doldu. İhtiyacınız kadar göndermek için planınızı yükseltin veya kalanları yarın gönderin.",
-    "maxPlatformSms": "Planınız Torqvoice numarasından günde en fazla {limit} SMS gönderir ve bugünkü hakkınız doldu. Daha yüksek bir limit için planınızı yükseltin, sınırsız göndermek için kendi SMS sağlayıcınızı bağlayın veya kalanları yarın gönderin.",
+    "maxPlatformMail": "Planınız abcontrol adresinden günde en fazla {limit} e-posta gönderir ve bugünkü hakkınız doldu. İhtiyacınız kadar göndermek için planınızı yükseltin veya kalanları yarın gönderin.",
+    "maxPlatformSms": "Planınız abcontrol numarasından günde en fazla {limit} SMS gönderir ve bugünkü hakkınız doldu. Daha yüksek bir limit için planınızı yükseltin, sınırsız göndermek için kendi SMS sağlayıcınızı bağlayın veya kalanları yarın gönderin.",
     "generic": "Bu özellik mevcut planınıza dahil değil.",
     "featureNotIncluded": "{feature} mevcut planınıza dahil değil.",
     "notNow": "Şimdi değil"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "Kamera HTTPS gerektirir",
-      "body": "Tarayıcılar kameraya yalnızca güvenli bağlantıda izin verir ve bu sayfa HTTP ({host}) üzerinde. Torqvoice'u HTTPS ile açın ya da bir dosya yükleyin."
+      "body": "Tarayıcılar kameraya yalnızca güvenli bağlantıda izin verir ve bu sayfa HTTP ({host}) üzerinde. abcontrol'u HTTPS ile açın ya da bir dosya yükleyin."
     },
     "notFound": {
       "title": "Kamera bulunamadı",
@@ -248,7 +248,7 @@
     "signIn": "Giriş yap"
   },
   "connectionLost": {
-    "title": "Torqvoice'a ulaşılamadı",
+    "title": "abcontrol'a ulaşılamadı",
     "description": "Son değişikliğiniz kaydedilmemiş olabilir. Bağlantınızı kontrol edip tekrar deneyin."
   },
   "sendDocument": {

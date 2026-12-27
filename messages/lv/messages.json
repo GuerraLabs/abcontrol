@@ -1,7 +1,7 @@
 {
   "page": {
     "featureName": "SMS ziņojumi",
-    "featureDescription": "Sūtiet un saņemiet SMS ziņojumus ar saviem klientiem tieši no Torqvoice.",
+    "featureDescription": "Sūtiet un saņemiet SMS ziņojumus ar saviem klientiem tieši no abcontrol.",
     "tabs": {
       "inbox": "Iesūtne",
       "scheduled": "Ieplānotie",
@@ -48,7 +48,7 @@
     "deleteError": "Ziņu nevarēja dzēst",
     "sendError": "SMS nevarēja nosūtīt",
     "sendMessage": "Sūtīt ziņu",
-    "sharedNumber": "Sūtīts no kopīga Torqvoice numura, līdz {limit} ziņām dienā. Garš teksts tiek skaitīts kā vairāk nekā viena ziņa. Atbildes uz to jums nesasniegs. Divvirzienu sarakstei savienojiet savu SMS pakalpojumu sniedzēju iestatījumos."
+    "sharedNumber": "Sūtīts no kopīga abcontrol numura, līdz {limit} ziņām dienā. Garš teksts tiek skaitīts kā vairāk nekā viena ziņa. Atbildes uz to jums nesasniegs. Divvirzienu sarakstei savienojiet savu SMS pakalpojumu sniedzēju iestatījumos."
   },
   "sendDialog": {
     "send": "Sūtīt {label}",
@@ -78,7 +78,7 @@
     "templates": "Sagataves"
   },
   "errors": {
-    "countryNotAvailable": "Ziņas uz šo valsti no Torqvoice numura nav pieejamas. Lai sūtītu ziņas šim klientam, iestatījumos savienojiet savu SMS pakalpojumu sniedzēju.",
+    "countryNotAvailable": "Ziņas uz šo valsti no abcontrol numura nav pieejamas. Lai sūtītu ziņas šim klientam, iestatījumos savienojiet savu SMS pakalpojumu sniedzēju.",
     "countryNotAllowedOwn": "Jūsu Twilio konts neļauj sūtīt ziņas uz šo valsti. Twilio sadaļā Geo permissions ieslēdziet šo valsti un tad sūtiet vēlreiz."
   }
 }

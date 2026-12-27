@@ -1,9 +1,9 @@
 import type { ConnectorManifest } from '@/features/integrations/Lib/types'
 
 /**
- * Billit: a Peppol access point that takes the UBL Torqvoice builds as it is
+ * Billit: a Peppol access point that takes the UBL abcontrol builds as it is
  * (POST /v1/peppol/sendxml) and delivers it to the buyer's access point. The
- * buyer lookup is Torqvoice's own (src/features/einvoice/Lib/peppolLookup.ts),
+ * buyer lookup is abcontrol's own (src/features/einvoice/Lib/peppolLookup.ts),
  * so Billit only carries the document.
  *
  * Each workshop connects its own Billit company, which Billit verifies before

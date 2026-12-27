@@ -25,7 +25,7 @@ import {
 } from '@/integrations/tripletex/mapping'
 
 /**
- * What a Torqvoice invoice looks like when it reaches Tripletex. Field names
+ * What a abcontrol invoice looks like when it reaches Tripletex. Field names
  * are Tripletex's own (API v2.75.24, read from its OpenAPI spec on 2 Dec
  * 2026), so a wrong one here is a refused invoice there.
  */
@@ -270,7 +270,7 @@ describe('building the invoice', () => {
       { ...options, invoiceNumber: 0 }
     )
     expect(body.invoiceNumber).toBe(0)
-    expect(String(orderOf(body).invoiceComment)).toMatch(/^Torqvoice 2026-1043\n/)
+    expect(String(orderOf(body).invoiceComment)).toMatch(/^abcontrol 2026-1043\n/)
   })
 
   it('books the shop fee with its own product, or with labour when it has none', () => {
@@ -452,7 +452,7 @@ describe('what Tripletex booked', () => {
 
 describe('VAT on a mixed invoice', () => {
   it('lands on the billed VAT with prices including VAT, a discount and a line without VAT', async () => {
-    // The second invoice of the live run on 2 Dec 2026, with its totals worked out the way Torqvoice does.
+    // The second invoice of the live run on 2 Dec 2026, with its totals worked out the way abcontrol does.
     const { calculateTotals, discountAmountFor, storedTaxableSubtotal } = await import('@/lib/tax')
     const lines: AccountingInvoice['lines'] = [
       {

@@ -26,7 +26,7 @@
     },
     "webhook": {
       "label": "URL do webhook",
-      "description": "Cole isto no seu fornecedor para que as mensagens recebidas cheguem ao Torqvoice.",
+      "description": "Cole isto no seu fornecedor para que as mensagens recebidas cheguem ao abcontrol.",
       "copy": "Copiar URL do webhook",
       "copied": "URL do webhook copiado",
       "saveFirst": "Guarde estas definições antes de o fornecedor verificar o URL. A verificação usa o que está guardado aqui, por isso um formulário por guardar falha."
@@ -77,7 +77,7 @@
     },
     "disconnect": {
       "action": "Desligar WhatsApp",
-      "hint": "Remove as credenciais do Torqvoice. As suas conversas são mantidas.",
+      "hint": "Remove as credenciais do abcontrol. As suas conversas são mantidas.",
       "done": "WhatsApp desligado",
       "title": "Desligar"
     },
@@ -98,7 +98,7 @@
       },
       "webhook": {
         "title": "Registe o webhook",
-        "description": "Copie este endereço para o {provider} para que as mensagens dos clientes cheguem ao Torqvoice. Guarde primeiro esta página: o endereço é verificado face ao que está guardado aqui.",
+        "description": "Copie este endereço para o {provider} para que as mensagens dos clientes cheguem ao abcontrol. Guarde primeiro esta página: o endereço é verificado face ao que está guardado aqui.",
         "open": "Abrir definições de webhook do {provider}",
         "recheck": "Verificar novamente",
         "waiting": "Ainda não chegou nada a este endereço. Fica verde assim que o fornecedor o verificar ou entregar uma mensagem.",
@@ -127,7 +127,7 @@
   },
   "messages": {
     "featureName": "Mensagens WhatsApp",
-    "featureDescription": "Envie e receba mensagens de WhatsApp, incluindo fotos de peças, diretamente do Torqvoice.",
+    "featureDescription": "Envie e receba mensagens de WhatsApp, incluindo fotos de peças, diretamente do abcontrol.",
     "noThreads": "Ainda não há conversas",
     "noThreadsHint": "As mensagens aparecem aqui assim que um cliente escrever para o seu número de WhatsApp, ou quando escrever a um cliente.",
     "selectThread": "Escolha uma conversa",

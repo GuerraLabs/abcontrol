@@ -127,7 +127,7 @@ const DEFAULT_PROPS = {
   workshop: WORKSHOP,
   logoUrl: '',
   primaryColor: '#d97706',
-  showTorqvoiceBranding: false,
+  showAbcontrolBranding: false,
   publicToken: 'pub-tok-insp',
   orgId: 'org-1',
   hasExistingQuoteRequest: false,

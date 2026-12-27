@@ -14,7 +14,7 @@
     "availableDescription": "Services you can add. Each one is set up once and runs in the background.",
     "allConnected": "Every available service is connected.",
     "cloudOnly": "Cloud only",
-    "cloudOnlyHint": "Available on Torqvoice Cloud",
+    "cloudOnlyHint": "Available on abcontrol Cloud",
     "comingSoon": "Coming soon",
     "comingSoonHint": "Not available yet",
     "searchPlaceholder": "Search integrations",
@@ -113,13 +113,13 @@
     "reconnect": "Reconnect",
     "disconnect": "Disconnect",
     "disconnectTitle": "Disconnect {name}?",
-    "disconnectDescription": "Torqvoice forgets the account and stops using it. Nothing already sent to or stored in {name} is touched.",
-    "disconnectDescriptionCalendar": "Torqvoice forgets the account and stops syncing. Work orders already put in {name} stay there. The busy time shown from that calendar is removed from the Torqvoice calendar.",
-    "disconnectDescriptionConferencing": "Torqvoice forgets the account and stops creating meetings. Meetings already created stay in {name}, and the links on work orders are kept.",
-    "disconnectDescriptionAccounting": "Torqvoice forgets the account and stops sending and reading. Invoices, customers and payments already in {name} stay there.",
+    "disconnectDescription": "abcontrol forgets the account and stops using it. Nothing already sent to or stored in {name} is touched.",
+    "disconnectDescriptionCalendar": "abcontrol forgets the account and stops syncing. Work orders already put in {name} stay there. The busy time shown from that calendar is removed from the abcontrol calendar.",
+    "disconnectDescriptionConferencing": "abcontrol forgets the account and stops creating meetings. Meetings already created stay in {name}, and the links on work orders are kept.",
+    "disconnectDescriptionAccounting": "abcontrol forgets the account and stops sending and reading. Invoices, customers and payments already in {name} stay there.",
     "removeSetup": "Remove",
     "removeSetupTitle": "Remove {name}?",
-    "removeSetupDescription": "Nothing is connected yet. Torqvoice forgets what was entered, and {name} goes back to the list of available services.",
+    "removeSetupDescription": "Nothing is connected yet. abcontrol forgets what was entered, and {name} goes back to the list of available services.",
     "removeSetupDone": "{name} removed",
     "removeSetupHint": "Not going ahead with this? Remove it and the service returns to the list below.",
     "disconnected": "Disconnected",
@@ -157,7 +157,7 @@
     "inboundUrl": "Inbound webhook URL",
     "inboundHintSecret": "Paste this URL into the vendor's inbound message settings. It carries a secret that identifies your workshop, so keep it private.",
     "inboundHintMeta": "Paste this URL as the callback URL in your Meta app, with the verify token you entered above, and subscribe to messages.",
-    "inboundHintStripe": "Add this URL in the Stripe dashboard: open Workbench, then Webhooks, choose Create an event destination, and subscribe it to checkout.session.completed. Stripe then shows a signing secret for the endpoint; paste it into the signing secret field here so every notification is checked by its signature. Until it is in, Torqvoice confirms each notification by asking Stripe for the checkout itself.",
+    "inboundHintStripe": "Add this URL in the Stripe dashboard: open Workbench, then Webhooks, choose Create an event destination, and subscribe it to checkout.session.completed. Stripe then shows a signing secret for the endpoint; paste it into the signing secret field here so every notification is checked by its signature. Until it is in, abcontrol confirms each notification by asking Stripe for the checkout itself.",
     "inboundHintVipps": "Enter this URL as the callback URL in the Vipps MobilePay portal. Vipps also requires published terms of sale, which are set under Settings, Payment.",
     "inboundHintPaypal": "Add this URL in the PayPal developer dashboard under Webhooks, subscribed to PAYMENT.CAPTURE.COMPLETED.",
     "inboundHintPaystack": "Paste this URL as the Webhook URL in the Paystack dashboard under Settings, API Keys & Webhooks. Paystack keeps one for test mode and one for live mode, so set it in the mode your key belongs to.",
@@ -186,14 +186,14 @@
     },
     "supersedes": "Connecting {next} disconnects {current}. Only one at a time can be in charge, so {current} stops being used the moment {next} goes live.",
     "platformHandlesBackupsTitle": "Backups are already included",
-    "platformHandlesBackups": "Torqvoice already backs this workshop up every hour and keeps restore points for 30 days. Connect a bucket if you also want a copy you own, readable without Torqvoice.",
+    "platformHandlesBackups": "abcontrol already backs this workshop up every hour and keeps restore points for 30 days. Connect a bucket if you also want a copy you own, readable without abcontrol.",
     "platformHandlesBackupsLink": "See your restore points",
     "batchRetried": "{count, plural, =0 {Nothing to retry} one {# job queued again} other {# jobs queued again}}",
     "advanced": "Advanced",
     "generate": "Generate",
     "show": "Show",
     "hide": "Hide",
-    "generatedPasswordWarning": "Keep a copy of this password somewhere safe, away from this server. Without it nobody can open these backups, not even Torqvoice.",
+    "generatedPasswordWarning": "Keep a copy of this password somewhere safe, away from this server. Without it nobody can open these backups, not even abcontrol.",
     "backup": {
       "title": "Backups",
       "description": "When this destination last got a good backup, when the next one runs, and the latest runs.",
@@ -314,7 +314,7 @@
     "exchange": "The provider refused the sign-in. Check the app credentials and try again.",
     "identify": "Connected, but the account could not be read. Try reconnecting.",
     "backupRunning": "A backup is already running.",
-    "restoreOwnerOnly": "On Torqvoice Cloud only the workshop's owner can restore a backup.",
+    "restoreOwnerOnly": "On abcontrol Cloud only the workshop's owner can restore a backup.",
     "restoreBusy": "A backup or restore is already running on this server. Try again when it is done."
   },
   "meeting": {
@@ -329,7 +329,7 @@
   },
   "connectors": {
     "google-calendar": {
-      "description": "Put scheduled work orders on a Google Calendar, add a Google Meet link, and see the calendar's busy time in Torqvoice.",
+      "description": "Put scheduled work orders on a Google Calendar, add a Google Meet link, and see the calendar's busy time in abcontrol.",
       "tenantHelp": "Create an OAuth client in Google Cloud Console (APIs & Services → Credentials), enable the Google Calendar API, add the redirect URI below, and paste the client id and secret here.",
       "fields": {
         "clientId": "Client ID",
@@ -341,13 +341,13 @@
         "includeCustomer": "Include the customer's name and phone in the event",
         "addConference": "Add a Google Meet meeting to every scheduled work order",
         "addConferenceHelp": "On: every work order pushed to the calendar gets a Google Meet meeting, and the join link shows on the work order. Off: add a Google Meet meeting to a single work order from its page. Either way the customer only gets the link when you send it.",
-        "pullEnabled": "Show this calendar's busy time on the Torqvoice calendar",
+        "pullEnabled": "Show this calendar's busy time on the abcontrol calendar",
         "pullEnabledHelp": "Read-only. Refreshed every 15 minutes, one week back and two months ahead."
       }
     },
     "microsoft-365": {
       "name": "Microsoft 365 Calendar",
-      "description": "Put scheduled work orders on an Outlook calendar, add a Microsoft Teams link, and see the calendar's busy time in Torqvoice.",
+      "description": "Put scheduled work orders on an Outlook calendar, add a Microsoft Teams link, and see the calendar's busy time in abcontrol.",
       "tenantHelp": "Register an application in Microsoft Entra (App registrations), allow personal and work accounts, add the redirect URI below as a Web platform, create a client secret, and paste both here.",
       "fields": {
         "clientId": "Application (client) ID",
@@ -359,7 +359,7 @@
         "includeCustomer": "Include the customer's name and phone in the event",
         "addConference": "Add a Microsoft Teams meeting to every scheduled work order",
         "addConferenceHelp": "On: every work order pushed to the calendar gets a Microsoft Teams meeting, and the join link shows on the work order. Off: add a Microsoft Teams meeting to a single work order from its page. Either way the customer only gets the link when you send it.",
-        "pullEnabled": "Show this calendar's busy time on the Torqvoice calendar",
+        "pullEnabled": "Show this calendar's busy time on the abcontrol calendar",
         "pullEnabledHelp": "Read-only. Refreshed every 15 minutes, one week back and two months ahead."
       }
     },
@@ -659,7 +659,7 @@
       "description": "Service descriptions, history summaries, document scanning and the assistant, answered by any server that speaks OpenAI's chat API: Ollama, Open WebUI, LocalAI, vLLM, LM Studio, LiteLLM and the like. Your data stays on your own hardware.",
       "fields": {
         "baseUrl": "Base URL",
-        "baseUrlHelp": "Where the server's OpenAI-style API starts, including the path: /v1 for Ollama, vLLM, LocalAI and LM Studio, /api for Open WebUI. Torqvoice appends /models and /chat/completions to it.",
+        "baseUrlHelp": "Where the server's OpenAI-style API starts, including the path: /v1 for Ollama, vLLM, LocalAI and LM Studio, /api for Open WebUI. abcontrol appends /models and /chat/completions to it.",
         "apiKey": "API key",
         "apiKeyHelp": "Only if the server asks for one. Ollama and vLLM usually run without a key; Open WebUI issues one under Settings, Account."
       },
@@ -669,13 +669,13 @@
       }
     },
     "stripe": {
-      "description": "Card payments from the invoice link, into your own Stripe account. The customer pays, Stripe tells Torqvoice, and the invoice marks itself paid.",
+      "description": "Card payments from the invoice link, into your own Stripe account. The customer pays, Stripe tells abcontrol, and the invoice marks itself paid.",
       "fields": {
         "secretKey": "Secret key",
         "secretKeyHelp": "From the Stripe dashboard under Developers, API keys. Test keys process nothing real, so try a payment on them first and swap to live keys after.",
         "publishableKey": "Publishable key",
         "webhookSecret": "Webhook signing secret",
-        "webhookSecretHelp": "Optional, and can be added after connecting. Stripe shows it under Reveal secret once the notification URL from this page is added as an endpoint. With it, every notification is verified by its signature; without it, Torqvoice asks Stripe for the checkout before recording a payment."
+        "webhookSecretHelp": "Optional, and can be added after connecting. Stripe shows it under Reveal secret once the notification URL from this page is added as an endpoint. With it, every notification is verified by its signature; without it, abcontrol asks Stripe for the checkout before recording a payment."
       },
       "settings": {
         "enabled": "Offer on invoice links",
@@ -750,24 +750,24 @@
         "partsItemIdHelp": "Leave empty and an item named Parts is created under your income account the first time.",
         "taxAmounts": "Tax amounts",
         "taxAmountsHelp": "As billed sends the tax exactly as it stands on the invoice the customer received, so both systems agree to the cent. Worked out by QuickBooks lets QuickBooks apply the rate of the tax code, or the customer's address in the US, and the log says when the totals differ.",
-        "taxAmountsBilled": "As billed in Torqvoice",
+        "taxAmountsBilled": "As billed in abcontrol",
         "taxAmountsQuickbooks": "Worked out by QuickBooks",
         "taxCodeId": "Tax code for taxable invoices",
-        "taxCodeIdHelp": "QuickBooks books the tax under a tax code. Torqvoice picks the code whose rate matches each invoice; this one is used when none does. A US company uses TAX unless you choose otherwise.",
+        "taxCodeIdHelp": "QuickBooks books the tax under a tax code. abcontrol picks the code whose rate matches each invoice; this one is used when none does. A US company uses TAX unless you choose otherwise.",
         "zeroTaxCodeId": "Tax code for tax-free invoices",
         "zeroTaxCodeIdHelp": "Used when the invoice has no tax or the customer is tax exempt. A US company uses NON unless you choose otherwise.",
         "pushPayments": "Record payments in QuickBooks",
         "depositAccountId": "Deposit payments to",
         "depositAccountIdHelp": "Leave empty to use Undeposited Funds.",
         "manualPaidAsPayment": "Record a payment when an invoice is marked paid by hand",
-        "manualPaidAsPaymentHelp": "An invoice marked as paid in Torqvoice without a payment entry gets one payment in QuickBooks for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
+        "manualPaidAsPaymentHelp": "An invoice marked as paid in abcontrol without a payment entry gets one payment in QuickBooks for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
         "pullPayments": "Bring back payments recorded in QuickBooks",
-        "pullPaymentsHelp": "Every 30 minutes. A payment received in QuickBooks against an invoice from Torqvoice is recorded on the invoice here."
+        "pullPaymentsHelp": "Every 30 minutes. A payment received in QuickBooks against an invoice from abcontrol is recorded on the invoice here."
       }
     },
     "xero": {
       "description": "Send issued invoices, their customers and their payments to Xero, and bring back payments recorded there.",
-      "tenantHelp": "Create a Web app at developer.xero.com under My Apps. On its Configuration page copy the client id, generate a secret, and add the redirect URI below. For payments recorded in Xero to arrive straight away, open the app's Webhooks page, point it at your Torqvoice address followed by /api/webhooks/xero, tick Invoices and Payments, and enter the webhook key below.",
+      "tenantHelp": "Create a Web app at developer.xero.com under My Apps. On its Configuration page copy the client id, generate a secret, and add the redirect URI below. For payments recorded in Xero to arrive straight away, open the app's Webhooks page, point it at your abcontrol address followed by /api/webhooks/xero, tick Invoices and Payments, and enter the webhook key below.",
       "fields": {
         "clientId": "Client ID",
         "clientSecret": "Client secret",
@@ -788,14 +788,14 @@
         "invoiceStatusSubmitted": "Awaiting approval",
         "invoiceStatusDraft": "Draft",
         "invoiceNumbers": "Invoice numbers",
-        "invoiceNumbersHelp": "Keep the Torqvoice number so both systems agree, or let Xero number the invoice in its own sequence. With Xero numbering, choose the Torqvoice invoice number as the reference to find each invoice again.",
-        "invoiceNumbersTorqvoice": "Use the Torqvoice number",
+        "invoiceNumbersHelp": "Keep the abcontrol number so both systems agree, or let Xero number the invoice in its own sequence. With Xero numbering, choose the abcontrol invoice number as the reference to find each invoice again.",
+        "invoiceNumbersAbcontrol": "Use the abcontrol number",
         "invoiceNumbersXero": "Let Xero number them",
         "reference": "Reference",
         "referenceHelp": "What goes in the invoice's Reference field in Xero, which shows on the invoice and in lists and searches there.",
         "referenceVehicle": "Vehicle and plate",
         "referenceTitle": "Job title",
-        "referenceInvoiceNumber": "Torqvoice invoice number",
+        "referenceInvoiceNumber": "abcontrol invoice number",
         "referenceCustomerReference": "Reference / PO from the work order (vehicle and plate when it has none)",
         "referenceNone": "Nothing",
         "includeVehicle": "Name the vehicle on the invoice",
@@ -824,10 +824,10 @@
         "matchItemsByPartNumberHelp": "A part whose number is also the code of an item in Xero is sold as that item, so stock tracked in Xero goes down. Xero refuses the invoice when a tracked item does not have enough on hand.",
         "taxAmounts": "Tax amounts",
         "taxAmountsHelp": "As billed sends the tax on each line exactly as it stands on the invoice the customer received, so both systems agree to the cent. Worked out by Xero lets Xero apply the rate of each line's tax rate, and the log says when the totals differ.",
-        "taxAmountsBilled": "As billed in Torqvoice",
+        "taxAmountsBilled": "As billed in abcontrol",
         "taxAmountsXero": "Worked out by Xero",
         "taxType": "Tax rate for taxed lines",
-        "taxTypeHelp": "Torqvoice picks the Xero tax rate whose percentage matches each invoice, such as GST on Income. Choose one here to always use it instead.",
+        "taxTypeHelp": "abcontrol picks the Xero tax rate whose percentage matches each invoice, such as GST on Income. Choose one here to always use it instead.",
         "zeroTaxType": "Tax rate for untaxed lines",
         "zeroTaxTypeHelp": "Used for lines without tax and for tax-exempt customers. Leave empty to use GST Free Income, Zero Rated or No GST, whichever the organisation has.",
         "tracking1": "Tracking option",
@@ -835,11 +835,11 @@
         "tracking2": "Second tracking option",
         "tracking2Help": "An option from the other tracking category, if the organisation has two.",
         "sendFromXero": "Email the invoice to the customer from Xero",
-        "sendFromXeroHelp": "Xero sends its own copy of the invoice to the customer's email, with any online payment options set up in Xero. Turn this off if Torqvoice already sends the invoice, so the customer does not get it twice.",
+        "sendFromXeroHelp": "Xero sends its own copy of the invoice to the customer's email, with any online payment options set up in Xero. Turn this off if abcontrol already sends the invoice, so the customer does not get it twice.",
         "markAsSent": "Mark invoices as sent in Xero",
-        "markAsSentHelp": "Torqvoice delivers the invoice, so Xero shows it as sent instead of waiting for someone to send it there. Applies to approved invoices.",
+        "markAsSentHelp": "abcontrol delivers the invoice, so Xero shows it as sent instead of waiting for someone to send it there. Applies to approved invoices.",
         "attachPdf": "Attach the invoice PDF",
-        "attachPdfHelp": "The invoice the customer received from Torqvoice is attached to the invoice in Xero.",
+        "attachPdfHelp": "The invoice the customer received from abcontrol is attached to the invoice in Xero.",
         "updateContacts": "Keep customer details up to date in Xero",
         "updateContactsHelp": "A change to a customer's name, email, phone, address or tax number here is copied to their contact in Xero. Off, contacts are only created and then left as the bookkeeper has them.",
         "sameEmail": "Customers with the same email",
@@ -850,7 +850,7 @@
         "voidOnDeleteHelp": "An invoice with payments in Xero is never voided; the log says it was left alone.",
         "pushPayments": "Record payments in Xero",
         "paymentAccount": "Pay into",
-        "paymentAccountHelp": "The bank account payments recorded in Torqvoice are put into in Xero. Leave empty to use the first bank account.",
+        "paymentAccountHelp": "The bank account payments recorded in abcontrol are put into in Xero. Leave empty to use the first bank account.",
         "cashAccount": "Cash payments into",
         "cardAccount": "Card payments into",
         "transferAccount": "Bank transfers into",
@@ -858,9 +858,9 @@
         "methodAccountHelp": "Leave empty to use the account above.",
         "onlineAccountHelp": "Payments taken through Stripe, PayPal, Vipps and the other payment connectors, often a clearing account. Leave empty to use the account above.",
         "manualPaidAsPayment": "Record a payment when an invoice is marked paid by hand",
-        "manualPaidAsPaymentHelp": "An invoice marked as paid in Torqvoice without a payment entry gets one payment in Xero for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
+        "manualPaidAsPaymentHelp": "An invoice marked as paid in abcontrol without a payment entry gets one payment in Xero for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
         "pullPayments": "Bring back payments recorded in Xero",
-        "pullPaymentsHelp": "A payment recorded in Xero against an invoice from Torqvoice is recorded on the invoice here, straight away with a webhook, otherwise within 30 minutes."
+        "pullPaymentsHelp": "A payment recorded in Xero against an invoice from abcontrol is recorded on the invoice here, straight away with a webhook, otherwise within 30 minutes."
       }
     },
     "zoho-books": {
@@ -883,14 +883,14 @@
         "invoiceStatusSent": "Sent",
         "invoiceStatusDraft": "Draft",
         "invoiceNumbers": "Invoice numbers",
-        "invoiceNumbersHelp": "Keep the Torqvoice number so both systems agree, or let Zoho Books number the invoice in its own sequence. With Zoho numbering, choose the Torqvoice invoice number as the reference to find each invoice again.",
-        "invoiceNumbersTorqvoice": "Use the Torqvoice number",
+        "invoiceNumbersHelp": "Keep the abcontrol number so both systems agree, or let Zoho Books number the invoice in its own sequence. With Zoho numbering, choose the abcontrol invoice number as the reference to find each invoice again.",
+        "invoiceNumbersAbcontrol": "Use the abcontrol number",
         "invoiceNumbersZoho": "Let Zoho Books number them",
         "reference": "Reference",
         "referenceHelp": "What goes in the invoice's Reference# field in Zoho Books, which shows on the invoice and in lists and searches there.",
         "referenceVehicle": "Vehicle and plate",
         "referenceTitle": "Job title",
-        "referenceInvoiceNumber": "Torqvoice invoice number",
+        "referenceInvoiceNumber": "abcontrol invoice number",
         "referenceCustomerReference": "Reference / PO from the work order (vehicle and plate when it has none)",
         "referenceNone": "Nothing",
         "includeVehicle": "Name the vehicle on the invoice",
@@ -921,15 +921,15 @@
         "matchItemsByPartNumber": "Match parts to Zoho items by part number",
         "matchItemsByPartNumberHelp": "A part whose number is also the SKU of an item in Zoho Books is sold as that item, so stock tracked in Zoho goes down. Switch on SKUs under Settings, Items in Zoho Books for this to find anything.",
         "taxId": "Tax for taxed lines",
-        "taxIdHelp": "Torqvoice picks the Zoho Books tax whose percentage matches each invoice. Choose one here for when several have the same percentage, or none does.",
+        "taxIdHelp": "abcontrol picks the Zoho Books tax whose percentage matches each invoice. Choose one here for when several have the same percentage, or none does.",
         "zeroTaxId": "Tax for untaxed lines",
         "zeroTaxIdHelp": "Used for lines without tax and for tax-exempt customers, when the organisation has a 0% tax for them. Leave empty to send those lines without a tax.",
         "roundingAdjustment": "Match the total to the cent",
         "roundingAdjustmentHelp": "Zoho Books works out the tax itself. When its total lands a cent or two from the invoice the customer received, the difference goes in as Zoho's rounding adjustment, so both systems agree. Off, the log says when they differ.",
         "sendFromZoho": "Email the invoice to the customer from Zoho Books",
-        "sendFromZohoHelp": "Zoho Books sends its own copy of the invoice to the customer's email, with any online payment options set up in Zoho. Turn this off if Torqvoice already sends the invoice, so the customer does not get it twice.",
+        "sendFromZohoHelp": "Zoho Books sends its own copy of the invoice to the customer's email, with any online payment options set up in Zoho. Turn this off if abcontrol already sends the invoice, so the customer does not get it twice.",
         "attachPdf": "Attach the invoice PDF",
-        "attachPdfHelp": "The invoice the customer received from Torqvoice is attached to the invoice in Zoho Books, and replaced when it changes.",
+        "attachPdfHelp": "The invoice the customer received from abcontrol is attached to the invoice in Zoho Books, and replaced when it changes.",
         "updateContacts": "Keep customer details up to date in Zoho Books",
         "updateContactsHelp": "A change to a customer's name, email, phone or address here is copied to their contact in Zoho Books. Off, contacts are only created and then left as the bookkeeper has them.",
         "sameEmail": "Customers with the same email",
@@ -940,7 +940,7 @@
         "voidOnDeleteHelp": "A draft is deleted and a sent invoice is voided. An invoice with payments in Zoho Books is never touched; the log says it was left alone.",
         "pushPayments": "Record payments in Zoho Books",
         "paymentAccount": "Deposit to",
-        "paymentAccountHelp": "The account payments recorded in Torqvoice are deposited to in Zoho Books. Leave empty to use Undeposited Funds.",
+        "paymentAccountHelp": "The account payments recorded in abcontrol are deposited to in Zoho Books. Leave empty to use Undeposited Funds.",
         "cashAccount": "Cash payments to",
         "cardAccount": "Card payments to",
         "transferAccount": "Bank transfers to",
@@ -948,9 +948,9 @@
         "methodAccountHelp": "Leave empty to use the account above.",
         "onlineAccountHelp": "Payments taken through Stripe, PayPal, Vipps, Paystack and the other payment connectors, often a clearing account. Leave empty to use the account above.",
         "manualPaidAsPayment": "Record a payment when an invoice is marked paid by hand",
-        "manualPaidAsPaymentHelp": "An invoice marked as paid in Torqvoice without a payment entry gets one payment in Zoho Books for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
+        "manualPaidAsPaymentHelp": "An invoice marked as paid in abcontrol without a payment entry gets one payment in Zoho Books for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
         "pullPayments": "Bring back payments recorded in Zoho Books",
-        "pullPaymentsHelp": "A payment recorded in Zoho Books against an invoice from Torqvoice is recorded on the invoice here within 30 minutes, and one deleted there is removed here."
+        "pullPaymentsHelp": "A payment recorded in Zoho Books against an invoice from abcontrol is recorded on the invoice here within 30 minutes, and one deleted there is removed here."
       }
     },
     "fiken": {
@@ -969,7 +969,7 @@
         "startDate": "Only invoices dated on or after",
         "startDateHelp": "Leave empty to send every issued invoice. Use the date your books moved to Fiken so older invoices are not entered twice.",
         "attachPdf": "Attach the invoice PDF",
-        "attachPdfHelp": "An invoice goes into Fiken as a sale (Annet salg) under its Torqvoice number. With this on, the PDF the customer received is filed on the sale as its voucher.",
+        "attachPdfHelp": "An invoice goes into Fiken as a sale (Annet salg) under its abcontrol number. With this on, the PDF the customer received is filed on the sale as its voucher.",
         "customerReferenceInText": "Put the customer reference / PO in the text of the sale",
         "customerReferenceInTextHelp": "A sale in Fiken has no field for a reference, so the Reference / PO from the work order goes in front of the first line as Deres ref. Fiken cannot change a sale once it is entered: a reference added after the invoice went over is not sent.",
         "laborAccount": "Income account for labor",
@@ -989,16 +989,16 @@
         "paymentAccount": "Deposit payments to",
         "paymentAccountHelp": "Leave empty to use the company's first bank account.",
         "manualPaidAsPayment": "Record a payment when an invoice is marked paid by hand",
-        "manualPaidAsPaymentHelp": "An invoice marked as paid in Torqvoice without a payment entry gets one payment in Fiken for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
+        "manualPaidAsPaymentHelp": "An invoice marked as paid in abcontrol without a payment entry gets one payment in Fiken for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
         "pullPayments": "Bring back payments recorded in Fiken",
-        "pullPaymentsHelp": "Every 30 minutes. A payment received in Fiken against an invoice from Torqvoice is recorded on the invoice here."
+        "pullPaymentsHelp": "Every 30 minutes. A payment received in Fiken against an invoice from abcontrol is recorded on the invoice here."
       }
     },
     "tripletex": {
       "description": "Send issued invoices, their customers and their payments to Tripletex, and bring back payments recorded there.",
       "fields": {
         "apiToken": "Tripletex key",
-        "apiTokenHelpEmployee": "Create a user key in Tripletex: open the person under “Lønn > Ansatte” (or “Kunde > Kontakter”), go to the “API-tilgang” tab and choose “Ny nøkkel”. Pick Torqvoice under “Applikasjon” (or choose “Tilpasset oppsett” and type Torqvoice as “Applikasjonsnavn”), fill in “Gi nøkkelen et navn” and choose “Opprett nøkkel”. Paste the key here; Tripletex shows it only once.",
+        "apiTokenHelpEmployee": "Create a user key in Tripletex: open the person under “Lønn > Ansatte” (or “Kunde > Kontakter”), go to the “API-tilgang” tab and choose “Ny nøkkel”. Pick abcontrol under “Applikasjon” (or choose “Tilpasset oppsett” and type abcontrol as “Applikasjonsnavn”), fill in “Gi nøkkelen et navn” and choose “Opprett nøkkel”. Paste the key here; Tripletex shows it only once.",
         "apiTokenHelpCompany": "Create an API key in Tripletex under “Selskap > API-nøkler” with “Opprett nøkkel” (a user administrator can do this; the “Integrasjoner” add-on must be active). Leave the expiry date empty, or the connection stops on that day. Paste the key here; Tripletex shows it only once."
       },
       "settings": {
@@ -1010,14 +1010,14 @@
         "startDate": "Only invoices dated on or after",
         "startDateHelp": "Leave empty to send every issued invoice. Use the date your books moved to Tripletex so older invoices are not entered twice.",
         "invoiceNumbers": "Invoice numbers",
-        "invoiceNumbersHelp": "Tripletex takes the Torqvoice number only when it is a whole number, such as 20261043. A number with letters or a dash, like 2026-1043, is not sent: change the Invoice Number Format under Settings, Invoice & Quotes, General, or let Tripletex number the invoices and keep the Torqvoice number in the invoice comment. Tripletex numbers its own credit notes from 1, so a long format such as '{year}' keeps them clear of the invoice numbers.",
-        "invoiceNumbersTorqvoice": "Use the Torqvoice number",
+        "invoiceNumbersHelp": "Tripletex takes the abcontrol number only when it is a whole number, such as 20261043. A number with letters or a dash, like 2026-1043, is not sent: change the Invoice Number Format under Settings, Invoice & Quotes, General, or let Tripletex number the invoices and keep the abcontrol number in the invoice comment. Tripletex numbers its own credit notes from 1, so a long format such as '{year}' keeps them clear of the invoice numbers.",
+        "invoiceNumbersAbcontrol": "Use the abcontrol number",
         "invoiceNumbersTripletex": "Let Tripletex number them",
         "reference": "Reference",
         "referenceHelp": "What goes in the order's Reference field in Tripletex, which shows on the invoice there.",
         "referenceVehicle": "Vehicle and plate",
         "referenceTitle": "Job title",
-        "referenceInvoiceNumber": "Torqvoice invoice number",
+        "referenceInvoiceNumber": "abcontrol invoice number",
         "referenceCustomerReference": "Reference / PO from the work order (vehicle and plate when it has none)",
         "referenceNone": "Nothing",
         "includeVehicle": "Name the vehicle on the invoice",
@@ -1037,14 +1037,14 @@
         "department": "Department",
         "departmentHelp": "Optional. Every invoice is booked to this department in Tripletex, for reports by location or team.",
         "attachPdf": "Attach the invoice PDF",
-        "attachPdfHelp": "The PDF the customer received from Torqvoice is filed on the invoice's voucher in Tripletex.",
+        "attachPdfHelp": "The PDF the customer received from abcontrol is filed on the invoice's voucher in Tripletex.",
         "updateContacts": "Keep customer details up to date in Tripletex",
         "updateContactsHelp": "A change to a customer's name, email, phone or organisation number here is copied to Tripletex. Off, customers are only created and then left as the bookkeeper has them.",
         "creditOnDelete": "Credit the Tripletex invoice when the job is deleted here",
         "creditOnDeleteHelp": "An invoice with payments in Tripletex is never credited; the log says it was left alone.",
         "pushPayments": "Record payments in Tripletex",
         "paymentType": "Payment type",
-        "paymentTypeHelp": "Payments recorded in Torqvoice are registered in Tripletex with this payment type, which decides the account the money goes to. Leave empty to use the first payment type there.",
+        "paymentTypeHelp": "Payments recorded in abcontrol are registered in Tripletex with this payment type, which decides the account the money goes to. Leave empty to use the first payment type there.",
         "cashPaymentType": "Payment type for cash",
         "cardPaymentType": "Payment type for card",
         "transferPaymentType": "Payment type for bank transfers",
@@ -1052,13 +1052,13 @@
         "methodPaymentTypeHelp": "Leave empty to use the payment type above.",
         "onlinePaymentTypeHelp": "Payments taken through Stripe, PayPal, Vipps and the other payment connectors, often a clearing account. Leave empty to use the payment type above.",
         "manualPaidAsPayment": "Record a payment when an invoice is marked paid by hand",
-        "manualPaidAsPaymentHelp": "An invoice marked as paid in Torqvoice without a payment entry gets one payment in Tripletex for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
+        "manualPaidAsPaymentHelp": "An invoice marked as paid in abcontrol without a payment entry gets one payment in Tripletex for whatever it still shows as owed. Off, it stays open there until a payment is recorded.",
         "pullPayments": "Bring back payments recorded in Tripletex",
-        "pullPaymentsHelp": "Every 30 minutes. A payment registered in Tripletex against an invoice from Torqvoice is recorded on the invoice here, and one reversed there is removed again."
+        "pullPaymentsHelp": "Every 30 minutes. A payment registered in Tripletex against an invoice from abcontrol is recorded on the invoice here, and one reversed there is removed again."
       }
     },
     "billit": {
-      "description": "Send invoices and credit notes as e-invoices over Peppol (EHF in Norway) through your own Billit account. Torqvoice builds each e-invoice, checks the buyer can receive it, and Billit delivers it to the buyer's accounting system. Billit checks every document against the Peppol rules before it goes, and bills your account for what you send.",
+      "description": "Send invoices and credit notes as e-invoices over Peppol (EHF in Norway) through your own Billit account. abcontrol builds each e-invoice, checks the buyer can receive it, and Billit delivers it to the buyer's accounting system. Billit checks every document against the Peppol rules before it goes, and bills your account for what you send.",
       "fields": {
         "apiKey": "API key",
         "apiKeyHelp": "Copy the API key from your Billit account (my.billit.be). A sandbox account (my.sandbox.billit.be) has a key of its own.",
@@ -1124,7 +1124,7 @@
         "apiKey": "API key",
         "apiKeyHelp": "An OpenAI key from platform.openai.com under API keys; OpenAI bills the usage, by the minute. For your own server, only if it asks for one.",
         "baseUrl": "Server address",
-        "baseUrlHelp": "Leave empty to use OpenAI. For a server of your own (a local Whisper, LocalAI, Groq), where its OpenAI-style API starts, including the path, such as /v1. Torqvoice appends /audio/transcriptions to it."
+        "baseUrlHelp": "Leave empty to use OpenAI. For a server of your own (a local Whisper, LocalAI, Groq), where its OpenAI-style API starts, including the path, such as /v1. abcontrol appends /audio/transcriptions to it."
       },
       "settings": {
         "model": "Model",
@@ -1140,10 +1140,10 @@
       "description": "Encrypted backups of this workshop to a bucket you own at Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner Object Storage or any other S3-compatible storage, on a schedule you choose. After the first run only what changed is uploaded, so hourly backups stay cheap.",
       "fields": {
         "accessKeyId": "Access key ID",
-        "accessKeyIdHelp": "A key from your storage provider with permission to list, read, write and delete objects in the bucket. Make a key for Torqvoice alone, so it can be revoked on its own.",
+        "accessKeyIdHelp": "A key from your storage provider with permission to list, read, write and delete objects in the bucket. Make a key for abcontrol alone, so it can be revoked on its own.",
         "secretAccessKey": "Secret access key",
         "password": "Backup password",
-        "passwordHelp": "Every backup is encrypted with this password. Make one up or press Generate, and keep a copy away from this server: without it nobody can open these backups, not even Torqvoice. To reconnect storage that already holds Torqvoice backups, enter the password they were made with.",
+        "passwordHelp": "Every backup is encrypted with this password. Make one up or press Generate, and keep a copy away from this server: without it nobody can open these backups, not even abcontrol. To reconnect storage that already holds abcontrol backups, enter the password they were made with.",
         "endpoint": "Custom endpoint",
         "endpointHelp": "Only for the Other provider: the S3 address of your own storage, such as a MinIO server, as a host name with a port if needed."
       },
@@ -1182,7 +1182,7 @@
         "monthDay": "Day of the month",
         "monthDayLast": "Last day",
         "contents": "Contents",
-        "contentsHelp": "Secret keys are the ones this workshop typed into Torqvoice: payment, AI and webhook keys. Every backup is encrypted with the backup password either way. A backup holds the workshop's records and, when chosen, its files. User accounts and passwords are not in it: on a new server you sign in, invite the team and restore the data into that workshop.",
+        "contentsHelp": "Secret keys are the ones this workshop typed into abcontrol: payment, AI and webhook keys. Every backup is encrypted with the backup password either way. A backup holds the workshop's records and, when chosen, its files. User accounts and passwords are not in it: on a new server you sign in, invite the team and restore the data into that workshop.",
         "contentsData": "Data only",
         "contentsDataAndSecrets": "Data and secret keys",
         "includeFiles": "Include photos and files",
@@ -1200,7 +1200,7 @@
       "description": "Encrypted backups of this workshop to a folder on this server: the backups volume in the compose file, or a network drive mounted there. A copy on the same disk as the database is not safe on its own; pair it with storage elsewhere.",
       "fields": {
         "password": "Backup password",
-        "passwordHelp": "Every backup is encrypted with this password. Make one up or press Generate, and keep a copy away from this server: without it nobody can open these backups, not even Torqvoice. To reconnect storage that already holds Torqvoice backups, enter the password they were made with."
+        "passwordHelp": "Every backup is encrypted with this password. Make one up or press Generate, and keep a copy away from this server: without it nobody can open these backups, not even abcontrol. To reconnect storage that already holds abcontrol backups, enter the password they were made with."
       },
       "settings": {
         "folder": "Folder",
@@ -1224,7 +1224,7 @@
         "monthDay": "Day of the month",
         "monthDayLast": "Last day",
         "contents": "Contents",
-        "contentsHelp": "Secret keys are the ones this workshop typed into Torqvoice: payment, AI and webhook keys. Every backup is encrypted with the backup password either way. A backup holds the workshop's records and, when chosen, its files. User accounts and passwords are not in it: on a new server you sign in, invite the team and restore the data into that workshop.",
+        "contentsHelp": "Secret keys are the ones this workshop typed into abcontrol: payment, AI and webhook keys. Every backup is encrypted with the backup password either way. A backup holds the workshop's records and, when chosen, its files. User accounts and passwords are not in it: on a new server you sign in, invite the team and restore the data into that workshop.",
         "contentsData": "Data only",
         "contentsDataAndSecrets": "Data and secret keys",
         "includeFiles": "Include photos and files",
@@ -1238,10 +1238,10 @@
       }
     },
     "torqvoice-codes": {
-      "description": "See what a fault code means on the vehicle in front of you, in your own language: the meaning, likely causes and related codes. Type or paste codes on a work order and they become observations with their meaning saved, so prints and history never wait on a connection. Run by Torqvoice and included in every cloud plan. A lookup sends only make, model, year and engine, never a VIN, a plate or a customer.",
+      "description": "See what a fault code means on the vehicle in front of you, in your own language: the meaning, likely causes and related codes. Type or paste codes on a work order and they become observations with their meaning saved, so prints and history never wait on a connection. Run by abcontrol and included in every cloud plan. A lookup sends only make, model, year and engine, never a VIN, a plate or a customer.",
       "fields": {
         "apiToken": "Access key",
-        "apiTokenHelp": "The key Torqvoice gave you for the code service."
+        "apiTokenHelp": "The key abcontrol gave you for the code service."
       },
       "settings": {}
     }
@@ -1286,12 +1286,12 @@
     "overdueNever": "No backup to {name} has finished yet.",
     "overdueSubject": "Backup to {name} is overdue",
     "openToSee": "Open Settings, Integrations, {name} to see what went wrong.",
-    "platformName": "Backups by Torqvoice",
+    "platformName": "Backups by abcontrol",
     "restoredTitle": "Workshop restored",
     "restoredSubject": "Your workshop was restored from a backup",
     "restoredIntro": "{name}: the workshop was put back to restore point {snapshot} on {time}. Everything entered after that point is no longer in the workshop.",
     "restoredByMember": "A member of your workshop asked for this restore.",
-    "restoredBySupport": "Torqvoice support did this at your request. Reason given: {reason}",
+    "restoredBySupport": "abcontrol support did this at your request. Reason given: {reason}",
     "noReason": "none given",
     "restoredUndo": "A safety copy of the workshop as it was right before the restore was taken first and is kept for 90 days. Contact support to go back to it."
   },

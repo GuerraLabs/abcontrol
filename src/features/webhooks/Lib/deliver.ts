@@ -7,7 +7,7 @@ const DELIVERY_TIMEOUT_MS = 10_000
 const RESPONSE_TRUNCATE_BYTES = 4096
 const MAX_RESPONSE_BYTES = 64 * 1024
 const MAX_PAYLOAD_BYTES = 256 * 1024
-const USER_AGENT = 'Torqvoice-Webhooks/1.0'
+const USER_AGENT = 'abcontrol-Webhooks/1.0'
 const AUTO_DISABLE_THRESHOLD = 20
 const STUCK_INFLIGHT_MS = 5 * 60 * 1000
 

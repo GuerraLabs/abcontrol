@@ -46,7 +46,7 @@ export default async function DataSettingsPage() {
         }),
       ])
     : [null, null]
-  // Backups by Torqvoice, on the cloud instance only (null elsewhere). A
+  // Backups by abcontrol, on the cloud instance only (null elsewhere). A
   // repository that cannot be read never takes the rest of the page with it.
   const ctx = await getAuthContext()
   const platformBackup = ctx

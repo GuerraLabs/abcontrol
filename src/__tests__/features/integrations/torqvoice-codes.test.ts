@@ -86,7 +86,7 @@ afterEach(() => {
   vi.unstubAllEnvs()
 })
 
-describe('Torqvoice Codes lookups', () => {
+describe('abcontrol Codes lookups', () => {
   it('asks for every code at once with the vehicle and the language, and maps the answers', async () => {
     fetchMock.mockResolvedValueOnce(
       reply(200, {
@@ -463,7 +463,7 @@ const FIX = {
   created_at: '2026-11-05T10:00:00Z',
 }
 
-describe('Torqvoice Codes shared fixes', () => {
+describe('abcontrol Codes shared fixes', () => {
   it('sends a fix as multipart with its photos, the vehicle and nothing that names the car', async () => {
     fetchMock.mockResolvedValueOnce(reply(201, { id: FIX.id, status: 'pending' }))
     const photo = new Blob([new Uint8Array([0xff, 0xd8, 0xff])], { type: 'image/jpeg' })
@@ -588,7 +588,7 @@ describe('Torqvoice Codes shared fixes', () => {
   })
 })
 
-describe('Torqvoice Codes when the service is not there', () => {
+describe('abcontrol Codes when the service is not there', () => {
   it('turns a connection failure into FaultCodesUnavailable and logs it', async () => {
     fetchMock.mockRejectedValueOnce(new TypeError('fetch failed'))
     const c = ctx()
@@ -637,7 +637,7 @@ describe('Torqvoice Codes when the service is not there', () => {
     )
     expect(await connector.test(ctx())).toEqual({
       ok: false,
-      message: 'Torqvoice Codes refused the key',
+      message: 'abcontrol Codes refused the key',
     })
     fetchMock.mockRejectedValueOnce(new TypeError('fetch failed'))
     expect((await connector.test(ctx())).ok).toBe(false)

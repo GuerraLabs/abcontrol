@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Entrar",
     "save": "Salvar",
@@ -57,7 +57,7 @@
     "backToDashboard": "Voltar ao painel"
   },
   "updateBanner": {
-    "updated": "O Torqvoice foi atualizado para {version}",
+    "updated": "O abcontrol foi atualizado para {version}",
     "whatsNew": "Ver novidades",
     "dismiss": "Fechar"
   },
@@ -83,8 +83,8 @@
       "down": "Não, não era o que eu esperava",
       "askUp": "Do que você gostou? (opcional)",
       "askDown": "O que não funcionou como você esperava?",
-      "privacyIdentified": "Enviado à equipe da Torqvoice com seu e-mail, para que possamos responder.",
-      "privacyAnonymous": "Enviado à equipe da Torqvoice sem seu nome nem e-mail.",
+      "privacyIdentified": "Enviado à equipe da abcontrol com seu e-mail, para que possamos responder.",
+      "privacyAnonymous": "Enviado à equipe da abcontrol sem seu nome nem e-mail.",
       "skip": "Pular",
       "send": "Enviar",
       "thanks": "Obrigado, seu comentário foi enviado.",
@@ -114,7 +114,7 @@
     "installOwn": "Instale a sua",
     "install": "Instalar",
     "installApp": "Instalar aplicativo",
-    "installTorqvoice": "Instalar Torqvoice",
+    "installAbcontrol": "Instalar abcontrol",
     "dismiss": "Dispensar",
     "useCamera": "Usar a câmera",
     "enterManually": "Digitar manualmente",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "A câmera precisa de HTTPS",
-        "body": "Os navegadores só liberam a câmera em uma conexão segura, e esta página está em HTTP ({host}). Abra o Torqvoice por HTTPS para escanear, ou digite o código abaixo."
+        "body": "Os navegadores só liberam a câmera em uma conexão segura, e esta página está em HTTP ({host}). Abra o abcontrol por HTTPS para escanear, ou digite o código abaixo."
       },
       "notFound": {
         "title": "Nenhuma câmera encontrada",
@@ -149,8 +149,8 @@
     "title": "Faça upgrade para continuar",
     "maxCustomers": "Seu plano inclui até {limit} clientes, e você chegou a esse número. Faça upgrade para adicionar quantos precisar.",
     "maxUsers": "Seu plano inclui {limit, plural, one {um membro na equipe} other {# membros na equipe}}. Faça upgrade para convidar mais pessoas.",
-    "maxPlatformMail": "Seu plano envia até {limit} e-mails por dia pelo endereço da Torqvoice, e os de hoje já foram usados. Faça upgrade para enviar quantos precisar ou envie o restante amanhã.",
-    "maxPlatformSms": "Seu plano envia até {limit} SMS por dia pelo número da Torqvoice, e os de hoje já foram usados. Faça upgrade para ter um limite maior, conecte seu próprio provedor de SMS para enviar sem limite ou envie o restante amanhã.",
+    "maxPlatformMail": "Seu plano envia até {limit} e-mails por dia pelo endereço da abcontrol, e os de hoje já foram usados. Faça upgrade para enviar quantos precisar ou envie o restante amanhã.",
+    "maxPlatformSms": "Seu plano envia até {limit} SMS por dia pelo número da abcontrol, e os de hoje já foram usados. Faça upgrade para ter um limite maior, conecte seu próprio provedor de SMS para enviar sem limite ou envie o restante amanhã.",
     "generic": "Este recurso não está incluído no seu plano atual.",
     "featureNotIncluded": "{feature} não está incluído no seu plano atual.",
     "notNow": "Agora não"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "A câmera precisa de HTTPS",
-      "body": "Os navegadores só liberam a câmera em uma conexão segura, e esta página está em HTTP ({host}). Abra o Torqvoice por HTTPS, ou envie um arquivo."
+      "body": "Os navegadores só liberam a câmera em uma conexão segura, e esta página está em HTTP ({host}). Abra o abcontrol por HTTPS, ou envie um arquivo."
     },
     "notFound": {
       "title": "Nenhuma câmera encontrada",
@@ -248,7 +248,7 @@
     "signIn": "Entrar"
   },
   "connectionLost": {
-    "title": "Não foi possível conectar ao Torqvoice",
+    "title": "Não foi possível conectar ao abcontrol",
     "description": "Sua última alteração pode não ter sido salva. Verifique sua conexão e tente novamente."
   },
   "sendDocument": {

@@ -29,7 +29,7 @@ import { isCloudMode } from './features'
  * built, so a container or a test harness could never point it elsewhere.
  * The public name is still honoured for a development .env.
  */
-export function torqvoiceComUrl(): string {
+export function abcontrolComUrl(): string {
   return (
     process.env.TORQVOICE_COM_URL ||
     process.env.NEXT_PUBLIC_TORQVOICE_COM_URL ||
@@ -69,7 +69,7 @@ function serviceSecret(): string | null {
 }
 
 /** Cloud mode with the shared secret set: the only state in which plans can be bought. */
-export function isTorqvoiceComBillingConfigured(): boolean {
+export function isAbcontrolComBillingConfigured(): boolean {
   return isCloudMode() && serviceSecret() !== null
 }
 
@@ -117,7 +117,7 @@ export function createHandoffToken(
 }
 
 export function checkoutUrl(token: string): string {
-  const url = new URL('/checkout', torqvoiceComUrl())
+  const url = new URL('/checkout', abcontrolComUrl())
   url.searchParams.set('token', token)
   return url.toString()
 }
@@ -173,20 +173,20 @@ export function createAccountLinkToken(
 }
 
 export function accountLinkUrl(token: string): string {
-  const url = new URL('/api/auth/sso/app-link', torqvoiceComUrl())
+  const url = new URL('/api/auth/sso/app-link', abcontrolComUrl())
   url.searchParams.set('token', token)
   return url.toString()
 }
 
 /** torqvoice.com answered, but with an error: its message is safe to show. */
-export class TorqvoiceComError extends Error {
+export class AbcontrolComError extends Error {
   /** What the app answers its own caller with. */
   status: number
   /** What torqvoice.com actually answered, when that differs. */
   upstreamStatus: number
   constructor(message: string, status: number, upstreamStatus = status) {
     super(message)
-    this.name = 'TorqvoiceComError'
+    this.name = 'AbcontrolComError'
     this.status = status
     this.upstreamStatus = upstreamStatus
   }
@@ -212,11 +212,11 @@ export async function billingRequest<T>(
   timeoutMs = 20_000
 ): Promise<T> {
   const secret = serviceSecret()
-  if (!secret) throw new TorqvoiceComError('Billing is not configured', 500)
+  if (!secret) throw new AbcontrolComError('Billing is not configured', 500)
 
   let response: Response
   try {
-    response = await fetch(`${torqvoiceComUrl()}/api/app/subscription/${path}`, {
+    response = await fetch(`${abcontrolComUrl()}/api/app/subscription/${path}`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -226,7 +226,7 @@ export async function billingRequest<T>(
       signal: AbortSignal.timeout(timeoutMs),
     })
   } catch {
-    throw new TorqvoiceComError('Could not reach torqvoice.com. Please try again.', 502)
+    throw new AbcontrolComError('Could not reach torqvoice.com. Please try again.', 502)
   }
 
   const data = (await response.json().catch(() => null)) as
@@ -240,17 +240,17 @@ export async function billingRequest<T>(
     // with its real status and the caller sees a temporary failure, never
     // an "Unauthorized" from a page they are signed in to.
     if (data?.code === 'billing' && upstream && response.status < 500) {
-      throw new TorqvoiceComError(upstream, response.status)
+      throw new AbcontrolComError(upstream, response.status)
     }
     console.error(`[torqvoice.com] ${path} failed (${response.status}): ${upstream}`)
-    throw new TorqvoiceComError('Billing is temporarily unavailable', 502, response.status)
+    throw new AbcontrolComError('Billing is temporarily unavailable', 502, response.status)
   }
   return (data ?? {}) as T
 }
 
 /** The JSON a route answers with when a billing call fails. */
 export function billingErrorResponse(error: unknown, fallback: string) {
-  if (error instanceof TorqvoiceComError) {
+  if (error instanceof AbcontrolComError) {
     return NextResponse.json({ error: error.message }, { status: error.status })
   }
   console.error('[subscription]', error)
@@ -288,7 +288,7 @@ export type BillingPriceList = Record<
  * works; it just offers the plans without amounts.
  */
 export async function fetchBillingPrices(organizationId: string): Promise<BillingPriceList | null> {
-  if (!isTorqvoiceComBillingConfigured()) return null
+  if (!isAbcontrolComBillingConfigured()) return null
   try {
     const data = await billingRequest<{ prices?: BillingPriceList }>(
       'prices',

@@ -43,7 +43,7 @@
     "inYourWorkshop": "In Ihrer Werkstatt",
     "noJobs": "In Ihrer Werkstatt noch bei keinem Auftrag ausgelesen.",
     "resolved": "Erledigt",
-    "notConnected": "Verbinden Sie Torqvoice Codes, um zu sehen, was Codes bedeuten.",
+    "notConnected": "Verbinden Sie abcontrol Codes, um zu sehen, was Codes bedeuten.",
     "connect": "Verbinden",
     "serviceDown": "Die Bedeutung ist gerade nicht verfügbar. Ihre Aufträge stehen unten.",
     "pendingCheck": "Bis der Text geprüft ist, wird nur der Titel angezeigt.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Ihre Lösung teilen",
-    "description": "Erzählen Sie anderen Werkstätten, was {code} behoben hat. Jede Lösung prüft ein Mensch bei Torqvoice, bevor andere sie sehen.",
+    "description": "Erzählen Sie anderen Werkstätten, was {code} behoben hat. Jede Lösung prüft ein Mensch bei abcontrol, bevor andere sie sehen.",
     "yourFixes": "Ihre Lösungen für {code}",
     "whatFixedIt": "Was hat den Fehler behoben?",
     "placeholder": "Durchgescheuertes Kabel am Stecker der hinteren Lambdasonde hinter dem Getriebe. Repariert, Code nach der Probefahrt gelöscht.",
@@ -130,10 +130,10 @@
       "demo": "Das Teilen von Lösungen ist in der Demo ausgeschaltet."
     },
     "invite": "{code} behoben? Erzählen Sie anderen Werkstätten, was geholfen hat.",
-    "inviteHint": "In Ihren eigenen Worten, gern mit ein paar Fotos. Eine Person bei Torqvoice prüft jede Lösung, bevor andere Werkstätten sie sehen.",
+    "inviteHint": "In Ihren eigenen Worten, gern mit ein paar Fotos. Eine Person bei abcontrol prüft jede Lösung, bevor andere Werkstätten sie sehen.",
     "start": "Lösung teilen",
     "dialogTitle": "Lösung für {code} teilen",
-    "dialogDescription": "Andere Werkstätten sehen sie, sobald eine Person bei Torqvoice sie geprüft hat.",
+    "dialogDescription": "Andere Werkstätten sehen sie, sobald eine Person bei abcontrol sie geprüft hat.",
     "characters": "{count} / {max}",
     "writingHint": "Was war defekt, wie haben Sie es gefunden und was hat es behoben? Teilenummern und Messwerte helfen anderen am meisten.",
     "dropHere": "oder hierher ziehen",
@@ -204,7 +204,7 @@
     "lookupLabel": "Code oder Wörter",
     "lookupPlaceholder": "P0420 oder mager Bank 1",
     "lookup": "Nachschlagen",
-    "cloudOnly": "Die Bedeutungen der Fehlercodes kommen von Torqvoice Codes, einem Teil von Torqvoice Cloud. Codes, die Ihre Werkstatt ausgelesen hat, stehen hier trotzdem.",
+    "cloudOnly": "Die Bedeutungen der Fehlercodes kommen von abcontrol Codes, einem Teil von abcontrol Cloud. Codes, die Ihre Werkstatt ausgelesen hat, stehen hier trotzdem.",
     "results": "Codes zu „{query}“",
     "noResults": "Kein Code passt zu „{query}“",
     "recent": "Zuletzt in Ihrer Werkstatt ausgelesen",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Lösung online recherchieren",
-    "invite": "Wir durchsuchen Herstellerunterlagen, Servicemitteilungen und Werkstattforen nach {code}. Gespeichert wird nur eine konkrete Antwort mit Quellen, und eine Person bei Torqvoice prüft sie.",
+    "invite": "Wir durchsuchen Herstellerunterlagen, Servicemitteilungen und Werkstattforen nach {code}. Gespeichert wird nur eine konkrete Antwort mit Quellen, und eine Person bei abcontrol prüft sie.",
     "button": "Lösung recherchieren",
     "working": "Recherche zu {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Erneut prüfen",
     "title": "Recherchierte Lösung",
     "pending": "Wartet auf Prüfung durch eine Person",
-    "published": "Von Torqvoice geprüft",
+    "published": "Von abcontrol geprüft",
     "pendingHint": "Von KI aus den Quellen unten gefunden. Prüfen Sie es am Fahrzeug, bevor Sie Teile tauschen.",
     "sources": "Quellen",
     "helpfulQuestion": "Hat das geholfen?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Die Messkurve konnte gerade nicht zurückgezogen werden. Versuchen Sie es gleich noch einmal.",
     "shareDialog": {
       "title": "Messkurve für {code} teilen",
-      "description": "Andere Werkstätten sehen sie, sobald eine Person bei Torqvoice sie geprüft hat.",
+      "description": "Andere Werkstätten sehen sie, sobald eine Person bei abcontrol sie geprüft hat.",
       "meaningHint": "Dieser Code bedeutet in anderen Steuergeräten etwas anderes. Ihre Messkurve wird nur für diese Bedeutung geteilt.",
       "kind": "Was zeigt sie?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Helfen Sie uns",
     "title": "Helfen Sie uns, die Fehlercodes zu verbessern",
-    "description": "Wissen Sie, wo die eigenen Codes einer Marke veröffentlicht sind, haben Sie einen Fehler entdeckt oder eine Idee? Schreiben Sie uns. Es geht direkt an das Torqvoice-Team.",
+    "description": "Wissen Sie, wo die eigenen Codes einer Marke veröffentlicht sind, haben Sie einen Fehler entdeckt oder eine Idee? Schreiben Sie uns. Es geht direkt an das abcontrol-Team.",
     "topic": "Worum geht es? (optional)",
     "topics": {
       "makes": "Codes, die fehlen",
@@ -489,7 +489,7 @@
     "replyHint": "Wir antworten an die E-Mail-Adresse Ihres Kontos.",
     "cancel": "Abbrechen",
     "send": "Senden",
-    "sent": "Danke. Ihre Nachricht ist auf dem Weg zum Torqvoice-Team.",
+    "sent": "Danke. Ihre Nachricht ist auf dem Weg zum abcontrol-Team.",
     "errors": {
       "failed": "Ihre Nachricht konnte gerade nicht gesendet werden. Versuchen Sie es gleich noch einmal.",
       "limited": "Sie haben schon einige Nachrichten gesendet. Versuchen Sie es in einer Stunde wieder."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importieren",
     "title": "Fehlercodes importieren",
-    "description": "Fügen Sie die eigenen Codes einer Marke hinzu oder mehr zu Codes, die wir haben. Eine Person bei Torqvoice prüft jeden Code, bevor eine Werkstatt ihn sieht.",
+    "description": "Fügen Sie die eigenen Codes einer Marke hinzu oder mehr zu Codes, die wir haben. Eine Person bei abcontrol prüft jeden Code, bevor eine Werkstatt ihn sieht.",
     "yours": "Ihre Importe",
     "codes": "{count, plural, one {# Code} other {# Codes}}",
     "status": {

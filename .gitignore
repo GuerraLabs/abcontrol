@@ -61,3 +61,6 @@ next-env.d.ts
 /playwright-report
 /blob-report
 /playwright/.cache
+
+# local HTTPS certificates for development
+/certificates

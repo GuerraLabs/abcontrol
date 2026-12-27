@@ -110,11 +110,11 @@ export const auth = betterAuth({
       try {
         await sendAccountMail({
           to: user.email,
-          subject: 'Verify your Torqvoice email',
+          subject: 'Verify your abcontrol email',
           name: user.name,
           paragraphs: ['Please confirm this is your email address by opening the link below.'],
           link: { text: 'Verify your email', url },
-          notes: ["If you didn't create a Torqvoice account, you can ignore this mail."],
+          notes: ["If you didn't create a abcontrol account, you can ignore this mail."],
         })
       } catch (error) {
         console.error('[emailVerification] Failed to send verification email:', error)
@@ -173,10 +173,10 @@ export const auth = betterAuth({
     sendResetPassword: async ({ user, url }) => {
       await sendAccountMail({
         to: user.email,
-        subject: 'Reset your Torqvoice password',
+        subject: 'Reset your abcontrol password',
         name: user.name,
         paragraphs: [
-          'We received a request to reset the password on your Torqvoice account. Open the link below to choose a new one.',
+          'We received a request to reset the password on your abcontrol account. Open the link below to choose a new one.',
         ],
         link: { text: 'Reset your password', url },
         notes: [
@@ -374,10 +374,10 @@ export const auth = betterAuth({
     // Better Auth rather than being reimplemented against the session table,
     // so signing out on the web really does kill the phone's session too.
     bearer(),
-    twoFactor({ issuer: 'Torqvoice' }),
+    twoFactor({ issuer: 'abcontrol' }),
     passkey({
       rpID: baseURL ? new URL(baseURL).hostname : 'localhost',
-      rpName: 'Torqvoice',
+      rpName: 'abcontrol',
       origin: baseURL || 'http://localhost:3000',
     }),
     nextCookies(), // Must be last plugin

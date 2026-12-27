@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Demnächst: {title}",
     "emailSubject": "Demnächst: {title}, {when}",
-    "emailFooter": "Sie haben diese Benachrichtigung im Werkstattkalender in Torqvoice eingerichtet.",
+    "emailFooter": "Sie haben diese Benachrichtigung im Werkstattkalender in abcontrol eingerichtet.",
     "customerSubject": "Ihr Termin bei {workshop}",
     "customerBody": "Hallo {name}, wir möchten Sie an Ihren Termin bei {workshop} am {when} erinnern. Wir freuen uns auf Sie!"
   }

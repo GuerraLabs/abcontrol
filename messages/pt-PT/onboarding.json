@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Esta instalação já tem a sua oficina",
-    "description": "Esta instalação do Torqvoice gere uma única oficina, que já foi configurada. Para trabalhar nela, peça ao proprietário que convide {email} em Definições, Equipa.",
+    "description": "Esta instalação do abcontrol gere uma única oficina, que já foi configurada. Para trabalhar nela, peça ao proprietário que convide {email} em Definições, Equipa.",
     "signOut": "Terminar sessão"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Idioma",
       "languageBoth": "Os seus ecrãs e as faturas, orçamentos e e-mails dos seus clientes usam este idioma.",
       "languageFromCountry": "Sugerido para {country}. Os seus ecrãs e as faturas, orçamentos e e-mails dos seus clientes usam este idioma.",
-      "languageMissing": "O Torqvoice ainda não está disponível em {language}, por isso o inglês é sugerido para {country}. Escolha outro idioma se preferir.",
+      "languageMissing": "O abcontrol ainda não está disponível em {language}, por isso o inglês é sugerido para {country}. Escolha outro idioma se preferir.",
       "languageScreensOnly": "Usado nos seus ecrãs.",
       "customerLanguageDifferent": "Usar outro idioma para os clientes",
       "customerLanguageSame": "Igual ao meu ({language})",
@@ -191,7 +191,7 @@
       "yes": "Sim",
       "no": "Não",
       "rate": "Taxa normal",
-      "rateHint": "Escrita por si. O Torqvoice nunca adivinha uma taxa de imposto; confirme-a com o seu contabilista.",
+      "rateHint": "Escrita por si. O abcontrol nunca adivinha uma taxa de imposto; confirme-a com o seu contabilista.",
       "rateInvalid": "Escreva uma taxa entre 0 e 100.",
       "name": "Nome nas faturas",
       "namePlaceholder": "Imposto",
@@ -246,7 +246,7 @@
       "customerAddress": "Rua das Flores 12, 1200-195 Lisboa",
       "laborLine": "Mudança de óleo e revisão",
       "partLine": "Filtro de óleo",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Óleo de motor 5W-30",
       "part3": "Filtro de ar",
       "part4": "Escovas limpa-vidros",

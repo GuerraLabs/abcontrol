@@ -130,7 +130,7 @@ describe('browser branding', () => {
   it('refuses branding keys in cloud mode', async () => {
     // The card is hidden there, but a client can still post the key.
     features.cloud = true
-    const result = await setSystemSettings({ 'branding.appName': 'Not TorqVoice' })
+    const result = await setSystemSettings({ 'branding.appName': 'Not abcontrol' })
     expect(result.success).toBe(false)
     expect(written()).toEqual({})
     expect(invalidateAppBranding).not.toHaveBeenCalled()

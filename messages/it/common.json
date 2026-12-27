@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Accedi",
     "save": "Salva",
@@ -57,7 +57,7 @@
     "backToDashboard": "Torna alla dashboard"
   },
   "updateBanner": {
-    "updated": "Torqvoice è stato aggiornato alla versione {version}",
+    "updated": "abcontrol è stato aggiornato alla versione {version}",
     "whatsNew": "Scopri le novità",
     "dismiss": "Chiudi"
   },
@@ -83,8 +83,8 @@
       "down": "No, non è quello che mi aspettavo",
       "askUp": "Cosa Le piace? (facoltativo)",
       "askDown": "Cosa non ha funzionato come si aspettava?",
-      "privacyIdentified": "Inviato al team di Torqvoice con il Suo indirizzo email, così possiamo risponderLe.",
-      "privacyAnonymous": "Inviato al team di Torqvoice senza il Suo nome né il Suo indirizzo email.",
+      "privacyIdentified": "Inviato al team di abcontrol con il Suo indirizzo email, così possiamo risponderLe.",
+      "privacyAnonymous": "Inviato al team di abcontrol senza il Suo nome né il Suo indirizzo email.",
       "skip": "Salta",
       "send": "Invia",
       "thanks": "Grazie, il Suo commento è stato inviato.",
@@ -114,7 +114,7 @@
     "installOwn": "Installa la tua",
     "install": "Installa",
     "installApp": "Installa l'app",
-    "installTorqvoice": "Installa Torqvoice",
+    "installAbcontrol": "Installa abcontrol",
     "dismiss": "Chiudi",
     "useCamera": "Usa la fotocamera",
     "enterManually": "Inserisci manualmente",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "La fotocamera richiede HTTPS",
-        "body": "I browser consentono la fotocamera solo su una connessione sicura, e questa pagina è in HTTP ({host}). Apri Torqvoice in HTTPS per scansionare, oppure digita il codice qui sotto."
+        "body": "I browser consentono la fotocamera solo su una connessione sicura, e questa pagina è in HTTP ({host}). Apri abcontrol in HTTPS per scansionare, oppure digita il codice qui sotto."
       },
       "notFound": {
         "title": "Nessuna fotocamera trovata",
@@ -149,8 +149,8 @@
     "title": "Passi a un piano superiore per continuare",
     "maxCustomers": "Il Suo piano include fino a {limit} clienti e ha raggiunto quel numero. Passi a un piano superiore per aggiungerne quanti ne servono.",
     "maxUsers": "Il Suo piano include {limit, plural, one {un membro del team} other {# membri del team}}. Passi a un piano superiore per invitare altre persone.",
-    "maxPlatformMail": "Il Suo piano invia fino a {limit} email al giorno dall'indirizzo Torqvoice, e quelle di oggi sono esaurite. Passi a un piano superiore per inviarne quante ne servono, oppure invii le restanti domani.",
-    "maxPlatformSms": "Il Suo piano invia fino a {limit} SMS al giorno dal numero Torqvoice, e quelli di oggi sono esauriti. Passi a un piano superiore per un limite più alto, colleghi il Suo provider SMS per inviare senza limiti, oppure invii i restanti domani.",
+    "maxPlatformMail": "Il Suo piano invia fino a {limit} email al giorno dall'indirizzo abcontrol, e quelle di oggi sono esaurite. Passi a un piano superiore per inviarne quante ne servono, oppure invii le restanti domani.",
+    "maxPlatformSms": "Il Suo piano invia fino a {limit} SMS al giorno dal numero abcontrol, e quelli di oggi sono esauriti. Passi a un piano superiore per un limite più alto, colleghi il Suo provider SMS per inviare senza limiti, oppure invii i restanti domani.",
     "generic": "Questa funzione non è inclusa nel Suo piano attuale.",
     "featureNotIncluded": "{feature} non è incluso nel Suo piano attuale.",
     "notNow": "Non ora"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "La fotocamera richiede HTTPS",
-      "body": "I browser consentono la fotocamera solo su una connessione sicura, e questa pagina è in HTTP ({host}). Apri Torqvoice in HTTPS, oppure carica un file."
+      "body": "I browser consentono la fotocamera solo su una connessione sicura, e questa pagina è in HTTP ({host}). Apri abcontrol in HTTPS, oppure carica un file."
     },
     "notFound": {
       "title": "Nessuna fotocamera trovata",
@@ -248,7 +248,7 @@
     "signIn": "Accedi"
   },
   "connectionLost": {
-    "title": "Impossibile raggiungere Torqvoice",
+    "title": "Impossibile raggiungere abcontrol",
     "description": "L'ultima modifica potrebbe non essere stata salvata. Controlla la connessione e riprova."
   },
   "sendDocument": {

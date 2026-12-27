@@ -32,16 +32,16 @@ const TOPICS = {
 } as const
 
 /**
- * "Help us improve" on the fault code pages: a workshop tells the Torqvoice team where a
+ * "Help us improve" on the fault code pages: a workshop tells the abcontrol team where a
  * make's codes are published, what is wrong, a link worth reading or an idea. Mailed through
  * the platform mailer to the support address (post@torqvoice.com unless the admin set
- * another), with the person as reply-to and the code on screen in the subject. Torqvoice
+ * another), with the person as reply-to and the code on screen in the subject. abcontrol
  * Cloud only: a self-hosted install has nobody at the other end of that address.
  */
 export async function sendFaultCodeFeedback(input: unknown) {
   return withAuth(async ({ userId, organizationId }) => {
     demoGuard()
-    if (!isCloudMode()) throw new Error('Messages to Torqvoice are sent from Torqvoice Cloud.')
+    if (!isCloudMode()) throw new Error('Messages to abcontrol are sent from abcontrol Cloud.')
     const data = improveFaultCodesSchema.parse(input)
     if (!allowed(userId, Date.now())) return { sent: false as const, reason: 'limited' as const }
 
@@ -64,7 +64,7 @@ export async function sendFaultCodeFeedback(input: unknown) {
       appVersion: process.env.APP_VERSION || null,
       submittedAt: new Date().toISOString(),
     })
-    // The platform mailer, not the workshop's own: this is mail to Torqvoice.
+    // The platform mailer, not the workshop's own: this is mail to abcontrol.
     const [from, to] = await Promise.all([getFromAddress(), getSupportRecipient()])
     await sendMail({
       from,

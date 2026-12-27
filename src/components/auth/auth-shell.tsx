@@ -16,7 +16,7 @@ const PanelContext = createContext(false)
  *
  * In cloud mode a visitor arriving from an ad or the marketing site gets a
  * split screen: the product pitch on the left, and the form in a full-height
- * panel on the right. What Torqvoice does, that the plan is free, and what
+ * panel on the right. What abcontrol does, that the plan is free, and what
  * the app looks like all sit beside the form. Four in ten people who reached
  * the bare form left without touching it, and a form with no reason attached
  * is the most likely cause.

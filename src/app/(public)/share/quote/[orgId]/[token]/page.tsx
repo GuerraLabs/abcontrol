@@ -22,7 +22,7 @@ import { quoteConditionMap } from '@/features/condition-map/Lib/loadMarks.server
 import { linkedCertificateInspectionId } from '@/features/inspections/Lib/linkedCertificate.server'
 import { inspectionResultsFor } from '@/features/inspections/Lib/linkedInspectionResults.server'
 import { resolveCustomerLocale } from '@/i18n/locale-from-request'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { headers } from 'next/headers'
 import type { Metadata } from 'next'
 import {
@@ -248,9 +248,9 @@ export default async function PublicQuotePage({
     inspectionResultsFor(orgId, quote, layoutConfig),
   ])
 
-  const torqvoiceLogoDataUri = features.brandingRemoved
+  const abcontrolLogoDataUri = features.brandingRemoved
     ? undefined
-    : await getTorqvoiceLogoDataUri()
+    : await getAbcontrolLogoDataUri()
 
   // Whoever wrote the quote signs it.
   const signer = await documentSigner(orgId, quote.userId)
@@ -272,7 +272,7 @@ export default async function PublicQuotePage({
     currencyFormat,
     logoDataUri: logoUrl || undefined,
     signer,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     dateFormat: settingsMap['workshop.dateFormat'] || undefined,
     timezone: settingsMap['workshop.timezone'] || undefined,
     unitSystem: settingsMap['workshop.unitSystem'] || 'imperial',
@@ -319,7 +319,7 @@ export default async function PublicQuotePage({
       orgId={orgId}
       token={token}
       logoUrl={logoUrl}
-      showTorqvoiceBranding={!features.brandingRemoved}
+      showAbcontrolBranding={!features.brandingRemoved}
       dateFormat={settingsMap['workshop.dateFormat'] || undefined}
       timezone={settingsMap['workshop.timezone'] || undefined}
       primaryColor={primaryColor}

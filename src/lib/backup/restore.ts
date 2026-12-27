@@ -36,7 +36,7 @@ const log = createLogger('restore')
 
 /**
  * Putting a snapshot back into the workshop, from a destination it connected
- * or from the platform repository Torqvoice keeps for it.
+ * or from the platform repository abcontrol keeps for it.
  *
  * `listSnapshots` is what the Restore section of a destination shows (the
  * platform repository's restore points are stored after each run instead).

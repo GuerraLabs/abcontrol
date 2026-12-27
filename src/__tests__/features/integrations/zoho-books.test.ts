@@ -24,7 +24,7 @@ import {
 } from '@/integrations/zoho-books/mapping'
 
 /**
- * What a Torqvoice invoice looks like when it reaches Zoho Books. Field
+ * What a abcontrol invoice looks like when it reaches Zoho Books. Field
  * names are Zoho's own (Books API v3); the rules about text, omitted fields
  * and lines were learned from a live organisation on 14 Nov 2026, so a
  * wrong one here is a refused invoice there.
@@ -238,7 +238,7 @@ describe('invoices', () => {
     expect(linesOf(body)[1].description).toBe('Castrol Edge')
   })
 
-  it('sends the Torqvoice number, or none so Zoho numbers it', () => {
+  it('sends the abcontrol number, or none so Zoho numbers it', () => {
     expect(buildInvoice(invoice, options()).invoice_number).toBe('2026-1054')
     expect(buildInvoice(invoice, options({ invoiceNumber: null }))).not.toHaveProperty(
       'invoice_number'
@@ -458,7 +458,7 @@ describe('payments and references', () => {
       amount: 1000,
       // 23:30 UTC is already the next day in Oslo.
       date: '2026-11-15',
-      reference_number: 'Torqvoice card',
+      reference_number: 'abcontrol card',
       description: 'Terminal ‹2›',
       account_id: 'acc-bank',
       invoices: [{ invoice_id: 'zi1', amount_applied: 1000 }],

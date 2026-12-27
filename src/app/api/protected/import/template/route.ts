@@ -22,7 +22,7 @@ export async function GET(request: NextRequest) {
 
   const fields = templateFieldsFor(entity)
   return spreadsheetTemplateResponse({
-    fileBase: `torqvoice-${entity}-template`,
+    fileBase: `abcontrol-${entity}-template`,
     sheetName: entity,
     headers: fields.map((f) => f.templateHeader),
     rows: [fields.map((f) => f.example)],

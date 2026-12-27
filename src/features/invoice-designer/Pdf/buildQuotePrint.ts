@@ -164,7 +164,7 @@ export interface QuotePrintInput {
   logoDataUri?: string
   /** Who signs the sheet, for a layout with the Signature section on. */
   signer?: { name: string; dataUri?: string }
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   dateFormat?: string
   timezone?: string
   /** The workshop's units, for the warranty's distance limit. */
@@ -289,7 +289,7 @@ export function quoteDocumentData(
   const createdDate = formatDateForPdf(data.createdAt, df, tz, input.locale)
   const validDate = data.validUntil ? formatDateForPdf(data.validUntil, df, tz, input.locale) : null
   const quoteNum = data.quoteNumber || 'QUOTE'
-  const shopName = workshop?.name || 'Torqvoice'
+  const shopName = workshop?.name || 'abcontrol'
 
   const fields: Record<string, string> = {
     customer_name: data.customer?.name || '',
@@ -521,7 +521,7 @@ export function quoteDocumentData(
     equipment: equipmentForPrint(data.equipment, { dateFormat: df, locale: input.locale }),
     // Only where the design prints it; the Vehicle block places it.
     vehiclePhoto: data.vehiclePhoto,
-    branding: input.torqvoiceLogoDataUri ? { logoDataUri: input.torqvoiceLogoDataUri } : undefined,
+    branding: input.abcontrolLogoDataUri ? { logoDataUri: input.abcontrolLogoDataUri } : undefined,
     portalUrl: input.portalUrl,
     signature: {
       heading: L('signature', 'Signature'),

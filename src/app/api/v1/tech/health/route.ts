@@ -3,7 +3,7 @@ import { rateLimit } from '@/lib/rate-limit'
 import { MIN_APP_VERSION } from '@/lib/tech-app-version'
 
 /**
- * Confirms a URL is a Torqvoice server, for the app's first screen.
+ * Confirms a URL is a abcontrol server, for the app's first screen.
  *
  * Unauthenticated by necessity: the technician types a workshop address
  * before they have any credentials for it. That makes this the one endpoint

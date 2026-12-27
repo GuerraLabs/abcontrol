@@ -65,13 +65,13 @@ describe('NoticeToast', () => {
       <NoticeToast
         toastId="t1"
         icon={RefreshCw}
-        title="Couldn't reach Torqvoice"
+        title="Couldn't reach abcontrol"
         description="Your last change may not have been saved."
         dismissLabel="Dismiss"
       />
     )
 
-    expect(screen.getByRole('status')).toHaveTextContent("Couldn't reach Torqvoice")
+    expect(screen.getByRole('status')).toHaveTextContent("Couldn't reach abcontrol")
     expect(screen.getAllByRole('button')).toHaveLength(1)
     expect(screen.getByRole('button', { name: 'Dismiss' })).toBeInTheDocument()
   })

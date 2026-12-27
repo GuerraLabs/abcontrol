@@ -1,7 +1,7 @@
 /**
  * When a release is worth a banner, and for how long.
  *
- * Torqvoice ships most days, and a strip at the top of every screen for
+ * abcontrol ships most days, and a strip at the top of every screen for
  * every patch stopped being read: nobody pressed the X, and the next release
  * arrived before the notice had let itself out. So a patch (1.2.53 to 1.2.54)
  * says nothing, and only a minor or major release (1.2.x to 1.3.0) is

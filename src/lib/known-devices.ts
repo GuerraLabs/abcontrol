@@ -134,12 +134,12 @@ export function newDeviceMail(input: NewDeviceMailInput): AccountMail {
   rows.push({ label: 'When', value: formatSignInTime(input.at) })
   return {
     to: input.to,
-    subject: 'New sign-in to your Torqvoice account',
+    subject: 'New sign-in to your abcontrol account',
     heading: 'New sign-in to your account',
     name: input.name,
-    reason: 'a new device signed in to your Torqvoice account',
+    reason: 'a new device signed in to your abcontrol account',
     paragraphs: [
-      'A device we have not seen before just signed in to your Torqvoice account.',
+      'A device we have not seen before just signed in to your abcontrol account.',
       { rows },
       'If this was you, there is nothing to do.',
       'If it was not, change your password and sign out the other devices from your account page.',

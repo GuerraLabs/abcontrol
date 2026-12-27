@@ -10,7 +10,7 @@
     "orgNumberValid": "Valido. Il tuo ID Peppol è {peppolId}.",
     "orgNumberInvalid": "Non è un numero organizzazione valido in {country}.",
     "orgNumberShared": "Lo stesso numero è stampato sulle tue fatture (Impostazioni, Azienda).",
-    "countryUnsupported": "Non è ancora possibile inviare fatture elettroniche da {country}. Torqvoice invia da Norvegia, Svezia, Danimarca, Belgio e Paesi Bassi.",
+    "countryUnsupported": "Non è ancora possibile inviare fatture elettroniche da {country}. abcontrol invia da Norvegia, Svezia, Danimarca, Belgio e Paesi Bassi.",
     "vatNumber": "Partita IVA",
     "vatNumberDerived": "Applichi l'IVA (Impostazioni, Imposta), quindi questo numero compare su ogni fattura elettronica.",
     "vatNumberTyped": "Con il prefisso del paese, ad esempio {example}.",

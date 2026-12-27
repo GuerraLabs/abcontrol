@@ -43,7 +43,7 @@
       "name": "Invitation dans l'équipe",
       "subject": "Vous êtes invité à rejoindre {workshop_name}",
       "heading": "Rejoignez {workshop_name}",
-      "intro": "Vous avez été invité à rejoindre {workshop_name} sur Torqvoice en tant que {role}.\n\nUtilisez le bouton ci-dessous pour créer votre compte et rejoindre l'équipe.",
+      "intro": "Vous avez été invité à rejoindre {workshop_name} sur abcontrol en tant que {role}.\n\nUtilisez le bouton ci-dessous pour créer votre compte et rejoindre l'équipe.",
       "button": "Accepter l'invitation",
       "linkFallback": "Si le bouton ne fonctionne pas, copiez ce lien dans votre navigateur :\n{invite_link}",
       "outro": "Cette invitation est valable jusqu'au {invite_expires}. Si vous ne l'attendiez pas, vous pouvez ignorer cet e-mail."

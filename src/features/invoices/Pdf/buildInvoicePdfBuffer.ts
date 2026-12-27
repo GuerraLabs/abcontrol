@@ -5,7 +5,7 @@
  * workshop's download, the customer's share link (with the portal behind it),
  * and the copy attached to an email. They have to be the same document. They
  * were not — the emailed copy was rendered from its own call, and so went out
- * without the portal link, the Telegram code and the Torqvoice mark that every
+ * without the portal link, the Telegram code and the abcontrol mark that every
  * other copy carries — which is why building the element lives here and
  * nowhere else.
  *
@@ -25,7 +25,7 @@ import { pdfFontsReady } from '@/features/vehicles/Components/invoice-pdf/fonts'
 import React from 'react'
 import { InvoicePDF } from '@/features/vehicles/Components/InvoicePDF'
 import { getFeatures } from '@/lib/features'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { resolveCustomerLocale } from '@/i18n/locale-from-request'
 import { loadPrintLabels } from '@/features/invoice-designer/Pdf/printLabels'
 import { visitConditionMapIn } from '@/features/condition-map/Lib/loadMarks.server'
@@ -62,9 +62,9 @@ export async function renderInvoicePdf(
 
   // The mark comes off for the plans that paid to remove it.
   const features = await getFeatures(orgId)
-  const torqvoiceLogoDataUri = features.brandingRemoved
+  const abcontrolLogoDataUri = features.brandingRemoved
     ? undefined
-    : await getTorqvoiceLogoDataUri()
+    : await getAbcontrolLogoDataUri()
 
   const portalEnabled = settingsMap['portal.enabled'] === 'true'
   const portalUrl = portalEnabled
@@ -85,7 +85,7 @@ export async function renderInvoicePdf(
     logoDataUri: assembly.logoDataUri,
     signer: assembly.signer,
     template: assembly.template,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     portalUrl,
     telegramQrDataUri: telegramQr?.dataUri,
     telegramLabel: labels?.telegramConnect || 'Chat with us on Telegram',

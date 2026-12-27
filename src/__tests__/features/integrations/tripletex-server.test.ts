@@ -182,7 +182,7 @@ function fakeTripletex(
         return { status: 403, json: { status: 403, code: 9000, message: 'No access' } }
       return {
         json: {
-          value: { id: COMPANY, name: 'Torqvoice testselskap', organizationNumber: '999999999' },
+          value: { id: COMPANY, name: 'abcontrol testselskap', organizationNumber: '999999999' },
         },
       }
     }
@@ -566,7 +566,7 @@ describe('Tripletex: pushing an invoice', () => {
     const create = tx.calls.find((c) => c.method === 'POST' && c.path === '/v2/invoice')
     expect(create?.body?.invoiceNumber).toBe(0)
     const [order] = create?.body?.orders as Record<string, unknown>[]
-    expect(order.invoiceComment).toBe('Torqvoice 2026-1043')
+    expect(order.invoiceComment).toBe('abcontrol 2026-1043')
   })
 
   it('waits for the bookkeeper to choose a VAT code before sending a sale without VAT', async () => {
@@ -794,7 +794,7 @@ describe('Tripletex: a changed or cancelled invoice', () => {
     expect((await push(t))?.summary).toMatch(/^invoice 1001 credited and entered again/)
     const credit = tx.calls.find((c) => c.path.endsWith(':createCreditNote'))
     expect(credit?.query).toMatchObject({
-      comment: 'Changed in Torqvoice',
+      comment: 'Changed in abcontrol',
       sendToCustomer: 'false',
     })
     expect(tx.invoices.size).toBe(2)
@@ -827,7 +827,7 @@ describe('Tripletex: a changed or cancelled invoice', () => {
     expect((await push(t))?.summary).toBe('invoice 1001 credited')
     const credit = tx.calls.find((c) => c.path.endsWith(':createCreditNote'))
     expect(credit?.query).toMatchObject({
-      comment: 'Cancelled in Torqvoice',
+      comment: 'Cancelled in abcontrol',
       sendToCustomer: 'false',
     })
   })
@@ -1084,7 +1084,7 @@ describe('Tripletex: the connected account', () => {
     const tx = fakeTripletex()
     expect(await connector.identify?.(makeCtx({ tx }).ctx)).toEqual({
       id: `tripletex-${COMPANY}`,
-      name: 'Torqvoice testselskap, 999999999',
+      name: 'abcontrol testselskap, 999999999',
     })
   })
 
@@ -1143,7 +1143,7 @@ describe('Tripletex: connecting with a pasted token', () => {
   const basic = (company: string, token: string) =>
     `Basic ${Buffer.from(`${company}:${token}`).toString('base64')}`
 
-  it('makes a session from Torqvoice’s consumer token and the workshop’s employee token, and reuses it', async () => {
+  it('makes a session from abcontrol’s consumer token and the workshop’s employee token, and reuses it', async () => {
     const tx = fakeTripletex()
     const t = makeCtx({ tx, credentials: { apiToken: 'employee-token' } })
     t.ctx.connection.id = `conn-employee-${Math.random()}`
@@ -1216,7 +1216,7 @@ describe('Tripletex: connecting with a pasted token', () => {
     t.ctx.connection.id = `conn-cloud-${Math.random()}`
     const result = await connector.test(t.ctx)
     expect(result.ok).toBe(false)
-    expect(result.message).toMatch(/Create a user key for Torqvoice instead/)
+    expect(result.message).toMatch(/Create a user key for abcontrol instead/)
     expect(sessionCalls).toHaveLength(0)
   })
 })

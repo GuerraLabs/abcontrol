@@ -14,7 +14,7 @@
     "availableDescription": "Paslaugos, kurias galite pridėti. Kiekviena nustatoma vieną kartą ir veikia fone.",
     "allConnected": "Visos galimos paslaugos prijungtos.",
     "cloudOnly": "Tik debesyje",
-    "cloudOnlyHint": "Galima naudoti Torqvoice Cloud",
+    "cloudOnlyHint": "Galima naudoti abcontrol Cloud",
     "comingSoon": "Netrukus",
     "comingSoonHint": "Dar negalima naudoti",
     "searchPlaceholder": "Ieškoti integracijų",
@@ -113,13 +113,13 @@
     "reconnect": "Prijungti iš naujo",
     "disconnect": "Atjungti",
     "disconnectTitle": "Atjungti {name}?",
-    "disconnectDescription": "Torqvoice pamiršta paskyrą ir nustoja ja naudotis. Tai, kas jau išsiųsta į {name} ar ten saugoma, neliečiama.",
-    "disconnectDescriptionCalendar": "Torqvoice pamiršta paskyrą ir nustoja sinchronizuoti. Darbo užsakymai, jau įrašyti į {name}, lieka ten. Iš to kalendoriaus rodytas užimtas laikas pašalinamas iš Torqvoice kalendoriaus.",
-    "disconnectDescriptionConferencing": "Torqvoice pamiršta paskyrą ir nebekuria susitikimų. Jau sukurti susitikimai lieka {name}, o nuorodos darbo užsakymuose išsaugomos.",
-    "disconnectDescriptionAccounting": "Torqvoice pamiršta paskyrą ir nustoja siųsti bei skaityti. Sąskaitos, klientai ir mokėjimai, jau esantys {name}, lieka ten.",
+    "disconnectDescription": "abcontrol pamiršta paskyrą ir nustoja ja naudotis. Tai, kas jau išsiųsta į {name} ar ten saugoma, neliečiama.",
+    "disconnectDescriptionCalendar": "abcontrol pamiršta paskyrą ir nustoja sinchronizuoti. Darbo užsakymai, jau įrašyti į {name}, lieka ten. Iš to kalendoriaus rodytas užimtas laikas pašalinamas iš abcontrol kalendoriaus.",
+    "disconnectDescriptionConferencing": "abcontrol pamiršta paskyrą ir nebekuria susitikimų. Jau sukurti susitikimai lieka {name}, o nuorodos darbo užsakymuose išsaugomos.",
+    "disconnectDescriptionAccounting": "abcontrol pamiršta paskyrą ir nustoja siųsti bei skaityti. Sąskaitos, klientai ir mokėjimai, jau esantys {name}, lieka ten.",
     "removeSetup": "Pašalinti",
     "removeSetupTitle": "Pašalinti {name}?",
-    "removeSetupDescription": "Dar niekas neprijungta. Torqvoice pamiršta, kas buvo įvesta, o {name} grįžta į galimų paslaugų sąrašą.",
+    "removeSetupDescription": "Dar niekas neprijungta. abcontrol pamiršta, kas buvo įvesta, o {name} grįžta į galimų paslaugų sąrašą.",
     "removeSetupDone": "{name} pašalinta",
     "removeSetupHint": "Nebetęsite? Pašalinkite, ir paslauga grįš į sąrašą žemiau.",
     "disconnected": "Atjungta",
@@ -157,7 +157,7 @@
     "inboundUrl": "Gaunamųjų žinučių webhook URL",
     "inboundHintSecret": "Įklijuokite šį URL tiekėjo gaunamųjų žinučių nustatymuose. Jame yra paslaptis, identifikuojanti jūsų dirbtuves, todėl niekam jo nerodykite.",
     "inboundHintMeta": "Įklijuokite šį URL kaip atgalinio iškvietimo URL savo Meta programoje kartu su aukščiau įvestu patvirtinimo žetonu ir užsiprenumeruokite žinutes (messages).",
-    "inboundHintStripe": "Pridėkite šį URL Stripe valdymo skydelyje: atidarykite Workbench, tada Webhooks, pasirinkite Create an event destination ir prenumeruokite checkout.session.completed. Tada Stripe parodys šio galinio taško parašo paslaptį; įklijuokite ją čia į parašo paslapties lauką, kad kiekvienas pranešimas būtų tikrinamas pagal parašą. Iki tol Torqvoice patvirtina kiekvieną pranešimą užklausdamas Stripe apie patį atsiskaitymą.",
+    "inboundHintStripe": "Pridėkite šį URL Stripe valdymo skydelyje: atidarykite Workbench, tada Webhooks, pasirinkite Create an event destination ir prenumeruokite checkout.session.completed. Tada Stripe parodys šio galinio taško parašo paslaptį; įklijuokite ją čia į parašo paslapties lauką, kad kiekvienas pranešimas būtų tikrinamas pagal parašą. Iki tol abcontrol patvirtina kiekvieną pranešimą užklausdamas Stripe apie patį atsiskaitymą.",
     "inboundHintVipps": "Įveskite šį URL kaip atgalinio iškvietimo URL Vipps MobilePay portale. Vipps taip pat reikalauja paskelbtų pardavimo sąlygų, kurios nustatomos skiltyje Nustatymai, Mokėjimas.",
     "inboundHintPaypal": "Pridėkite šį URL PayPal kūrėjų skydelyje, skiltyje Webhooks, prenumeruodami PAYMENT.CAPTURE.COMPLETED.",
     "inboundHintPaystack": "Įklijuokite šį URL kaip Webhook URL Paystack skydelyje, skiltyje Settings, API Keys & Webhooks. Paystack saugo vieną bandomajam režimui ir vieną tikrajam, todėl nustatykite jį tame režime, kuriam priklauso jūsų raktas.",
@@ -186,14 +186,14 @@
     },
     "supersedes": "Prijungus {next}, {current} bus atjungtas. Vienu metu gali veikti tik vienas, todėl {current} nustos būti naudojamas, kai tik {next} pradės veikti.",
     "platformHandlesBackupsTitle": "Atsarginės kopijos jau įtrauktos",
-    "platformHandlesBackups": "Torqvoice jau kas valandą kuria šios dirbtuvės atsargines kopijas ir 30 dienų saugo atkūrimo taškus. Prijunkite talpyklą, jei taip pat norite jums priklausančios kopijos, kurią galima perskaityti be Torqvoice.",
+    "platformHandlesBackups": "abcontrol jau kas valandą kuria šios dirbtuvės atsargines kopijas ir 30 dienų saugo atkūrimo taškus. Prijunkite talpyklą, jei taip pat norite jums priklausančios kopijos, kurią galima perskaityti be abcontrol.",
     "platformHandlesBackupsLink": "Peržiūrėti atkūrimo taškus",
     "batchRetried": "{count, plural, =0 {Nėra ko kartoti} one {# užduotis vėl eilėje} few {# užduotys vėl eilėje} many {# užduoties vėl eilėje} other {# užduočių vėl eilėje}}",
     "advanced": "Išplėstiniai",
     "generate": "Generuoti",
     "show": "Rodyti",
     "hide": "Slėpti",
-    "generatedPasswordWarning": "Laikykite šio slaptažodžio kopiją saugioje vietoje, ne šiame serveryje. Be jo niekas negali atidaryti šių atsarginių kopijų, net ir „Torqvoice“.",
+    "generatedPasswordWarning": "Laikykite šio slaptažodžio kopiją saugioje vietoje, ne šiame serveryje. Be jo niekas negali atidaryti šių atsarginių kopijų, net ir „abcontrol“.",
     "backup": {
       "title": "Atsarginės kopijos",
       "description": "Kada ši paskirties vieta paskutinį kartą gavo sėkmingą atsarginę kopiją, kada vyks kita ir paskutiniai vykdymai.",
@@ -314,7 +314,7 @@
     "exchange": "Tiekėjas atmetė prisijungimą. Patikrinkite programos prisijungimo duomenis ir bandykite dar kartą.",
     "identify": "Prijungta, bet paskyros nuskaityti nepavyko. Pabandykite prijungti iš naujo.",
     "backupRunning": "Atsarginė kopija jau kuriama.",
-    "restoreOwnerOnly": "Torqvoice Cloud atsarginę kopiją atkurti gali tik dirbtuvės savininkas.",
+    "restoreOwnerOnly": "abcontrol Cloud atsarginę kopiją atkurti gali tik dirbtuvės savininkas.",
     "restoreBusy": "Šiame serveryje jau vykdomas atsarginės kopijos kūrimas arba atkūrimas. Bandykite dar kartą, kai jis bus baigtas."
   },
   "meeting": {
@@ -329,7 +329,7 @@
   },
   "connectors": {
     "google-calendar": {
-      "description": "Įtraukite suplanuotus darbo užsakymus į Google Calendar, pridėkite Google Meet nuorodą ir matykite kalendoriaus užimtą laiką Torqvoice.",
+      "description": "Įtraukite suplanuotus darbo užsakymus į Google Calendar, pridėkite Google Meet nuorodą ir matykite kalendoriaus užimtą laiką abcontrol.",
       "tenantHelp": "Sukurkite OAuth klientą Google Cloud Console (APIs & Services → Credentials), įjunkite Google Calendar API, pridėkite žemiau nurodytą nukreipimo URI ir įklijuokite čia kliento ID ir slaptažodį.",
       "fields": {
         "clientId": "Kliento ID",
@@ -341,13 +341,13 @@
         "includeCustomer": "Įtraukti į įvykį kliento vardą ir telefoną",
         "addConference": "Pridėti Google Meet susitikimą prie kiekvieno suplanuoto darbo užsakymo",
         "addConferenceHelp": "Įjungta: kiekvienas į kalendorių įkeltas darbo užsakymas gauna Google Meet susitikimą, o nuoroda rodoma užsakyme. Išjungta: pridėkite Google Meet susitikimą prie vieno užsakymo iš jo puslapio. Bet kuriuo atveju klientas nuorodą gauna tik tada, kai ją išsiunčiate.",
-        "pullEnabled": "Rodyti šio kalendoriaus užimtą laiką Torqvoice kalendoriuje",
+        "pullEnabled": "Rodyti šio kalendoriaus užimtą laiką abcontrol kalendoriuje",
         "pullEnabledHelp": "Tik skaitymui. Atnaujinama kas 15 minučių, viena savaitė atgal ir du mėnesiai į priekį."
       }
     },
     "microsoft-365": {
       "name": "Microsoft 365 kalendorius",
-      "description": "Įtraukite suplanuotus darbo užsakymus į Outlook kalendorių, pridėkite Microsoft Teams nuorodą ir matykite kalendoriaus užimtą laiką Torqvoice.",
+      "description": "Įtraukite suplanuotus darbo užsakymus į Outlook kalendorių, pridėkite Microsoft Teams nuorodą ir matykite kalendoriaus užimtą laiką abcontrol.",
       "tenantHelp": "Užregistruokite programą Microsoft Entra (App registrations), leiskite asmenines ir darbo paskyras, pridėkite žemiau nurodytą nukreipimo URI kaip Web platformą, sukurkite kliento slaptažodį ir įklijuokite abu čia.",
       "fields": {
         "clientId": "Programos (kliento) ID",
@@ -359,7 +359,7 @@
         "includeCustomer": "Įtraukti į įvykį kliento vardą ir telefoną",
         "addConference": "Pridėti Microsoft Teams susitikimą prie kiekvieno suplanuoto darbo užsakymo",
         "addConferenceHelp": "Įjungta: kiekvienas į kalendorių įkeltas darbo užsakymas gauna Microsoft Teams susitikimą, o nuoroda rodoma užsakyme. Išjungta: pridėkite Microsoft Teams susitikimą prie vieno užsakymo iš jo puslapio. Bet kuriuo atveju klientas nuorodą gauna tik tada, kai ją išsiunčiate.",
-        "pullEnabled": "Rodyti šio kalendoriaus užimtą laiką Torqvoice kalendoriuje",
+        "pullEnabled": "Rodyti šio kalendoriaus užimtą laiką abcontrol kalendoriuje",
         "pullEnabledHelp": "Tik skaitymui. Atnaujinama kas 15 minučių, viena savaitė atgal ir du mėnesiai į priekį."
       }
     },
@@ -659,7 +659,7 @@
       "description": "Paslaugų aprašymai, istorijos santraukos, dokumentų nuskaitymas ir asistentas, kuriuos atsako bet kuris serveris, kalbantis OpenAI pokalbių API: Ollama, Open WebUI, LocalAI, vLLM, LM Studio, LiteLLM ir panašūs. Jūsų duomenys lieka jūsų pačių įrangoje.",
       "fields": {
         "baseUrl": "Bazinis URL",
-        "baseUrlHelp": "Kur prasideda serverio OpenAI tipo API, įskaitant kelią: /v1 Ollama, vLLM, LocalAI ir LM Studio, /api Open WebUI. Torqvoice prideda /models ir /chat/completions.",
+        "baseUrlHelp": "Kur prasideda serverio OpenAI tipo API, įskaitant kelią: /v1 Ollama, vLLM, LocalAI ir LM Studio, /api Open WebUI. abcontrol prideda /models ir /chat/completions.",
         "apiKey": "API raktas",
         "apiKeyHelp": "Tik jei serveris jo reikalauja. Ollama ir vLLM paprastai veikia be rakto; Open WebUI jį išduoda skiltyje Nustatymai, Paskyra."
       },
@@ -669,13 +669,13 @@
       }
     },
     "stripe": {
-      "description": "Mokėjimai kortele iš sąskaitos nuorodos į jūsų Stripe paskyrą. Klientas sumoka, Stripe praneša Torqvoice, ir sąskaita pati pažymima kaip apmokėta.",
+      "description": "Mokėjimai kortele iš sąskaitos nuorodos į jūsų Stripe paskyrą. Klientas sumoka, Stripe praneša abcontrol, ir sąskaita pati pažymima kaip apmokėta.",
       "fields": {
         "secretKey": "Slaptasis raktas",
         "secretKeyHelp": "Iš Stripe valdymo skydelio, Developers, API keys. Bandomieji raktai nieko tikro neapdoroja, todėl pirmiausia išbandykite mokėjimą su jais, o paskui pereikite prie tikrų raktų.",
         "publishableKey": "Viešasis raktas",
         "webhookSecret": "Webhook parašo paslaptis",
-        "webhookSecretHelp": "Neprivaloma, galima pridėti ir po prijungimo. Stripe ją rodo skiltyje Reveal secret, kai šio puslapio pranešimų URL pridedamas kaip galinis taškas. Su ja kiekvienas pranešimas tikrinamas pagal parašą; be jos Torqvoice prieš užregistruodamas mokėjimą užklausia Stripe apie atsiskaitymą."
+        "webhookSecretHelp": "Neprivaloma, galima pridėti ir po prijungimo. Stripe ją rodo skiltyje Reveal secret, kai šio puslapio pranešimų URL pridedamas kaip galinis taškas. Su ja kiekvienas pranešimas tikrinamas pagal parašą; be jos abcontrol prieš užregistruodamas mokėjimą užklausia Stripe apie atsiskaitymą."
       },
       "settings": {
         "enabled": "Siūlyti sąskaitų nuorodose",
@@ -750,24 +750,24 @@
         "partsItemIdHelp": "Palikite tuščią ir pirmą kartą po jūsų pajamų sąskaita bus sukurta prekė pavadinimu Parts.",
         "taxAmounts": "Mokesčių sumos",
         "taxAmountsHelp": "Kaip sąskaitoje siunčia mokestį tiksliai tokį, koks nurodytas kliento gautoje sąskaitoje, todėl abi sistemos sutampa iki cento. Apskaičiuoja QuickBooks leidžia QuickBooks taikyti mokesčio kodo tarifą, JAV – kliento adresą, o žurnalas praneša, kai sumos skiriasi.",
-        "taxAmountsBilled": "Kaip sąskaitoje Torqvoice",
+        "taxAmountsBilled": "Kaip sąskaitoje abcontrol",
         "taxAmountsQuickbooks": "Apskaičiuoja QuickBooks",
         "taxCodeId": "Mokesčio kodas apmokestinamoms sąskaitoms",
-        "taxCodeIdHelp": "QuickBooks mokestį apskaito pagal mokesčio kodą. Torqvoice parenka kodą, kurio tarifas sutampa su kiekviena sąskaita; šis naudojamas, kai nė vienas nesutampa. JAV įmonė naudoja TAX, nebent pasirinksite kitą kodą.",
+        "taxCodeIdHelp": "QuickBooks mokestį apskaito pagal mokesčio kodą. abcontrol parenka kodą, kurio tarifas sutampa su kiekviena sąskaita; šis naudojamas, kai nė vienas nesutampa. JAV įmonė naudoja TAX, nebent pasirinksite kitą kodą.",
         "zeroTaxCodeId": "Mokesčio kodas sąskaitoms be mokesčio",
         "zeroTaxCodeIdHelp": "Naudojamas, kai sąskaitoje nėra mokesčio arba klientas atleistas nuo mokesčio. JAV įmonė naudoja NON, nebent pasirinksite kitą kodą.",
         "pushPayments": "Registruoti mokėjimus QuickBooks",
         "depositAccountId": "Mokėjimus įnešti į",
         "depositAccountIdHelp": "Palikite tuščią, kad būtų naudojama Undeposited Funds.",
         "manualPaidAsPayment": "Registruoti mokėjimą, kai sąskaita ranka pažymima kaip apmokėta",
-        "manualPaidAsPaymentHelp": "Torqvoice be mokėjimo įrašo kaip apmokėta pažymėta sąskaita QuickBooks gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
+        "manualPaidAsPaymentHelp": "abcontrol be mokėjimo įrašo kaip apmokėta pažymėta sąskaita QuickBooks gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
         "pullPayments": "Parsisiųsti QuickBooks užregistruotus mokėjimus",
-        "pullPaymentsHelp": "Kas 30 minučių. QuickBooks gautas mokėjimas už Torqvoice sąskaitą užregistruojamas čia prie sąskaitos."
+        "pullPaymentsHelp": "Kas 30 minučių. QuickBooks gautas mokėjimas už abcontrol sąskaitą užregistruojamas čia prie sąskaitos."
       }
     },
     "xero": {
       "description": "Siųskite išrašytas sąskaitas, jų klientus ir mokėjimus į Xero ir parsisiųskite ten užregistruotus mokėjimus.",
-      "tenantHelp": "Sukurkite Web app tipo programą developer.xero.com skiltyje My Apps. Jos puslapyje Configuration nukopijuokite kliento ID, sugeneruokite kliento slaptažodį ir įveskite žemiau esantį peradresavimo URI. Kad Xero užregistruoti mokėjimai atkeliautų iš karto, atidarykite programos puslapį Webhooks, kaip URL nurodykite savo Torqvoice adresą su /api/webhooks/xero gale, pažymėkite Invoices ir Payments ir žemiau įveskite webhook raktą.",
+      "tenantHelp": "Sukurkite Web app tipo programą developer.xero.com skiltyje My Apps. Jos puslapyje Configuration nukopijuokite kliento ID, sugeneruokite kliento slaptažodį ir įveskite žemiau esantį peradresavimo URI. Kad Xero užregistruoti mokėjimai atkeliautų iš karto, atidarykite programos puslapį Webhooks, kaip URL nurodykite savo abcontrol adresą su /api/webhooks/xero gale, pažymėkite Invoices ir Payments ir žemiau įveskite webhook raktą.",
       "fields": {
         "clientId": "Kliento ID",
         "clientSecret": "Kliento slaptažodis",
@@ -788,14 +788,14 @@
         "invoiceStatusSubmitted": "Laukia patvirtinimo",
         "invoiceStatusDraft": "Juodraštis",
         "invoiceNumbers": "Sąskaitų numeriai",
-        "invoiceNumbersHelp": "Palikite Torqvoice numerį, kad abi sistemos sutaptų, arba leiskite Xero sunumeruoti sąskaitą pagal savo seką. Jei numeruoja Xero, kaip nuorodą pasirinkite Torqvoice sąskaitos numerį, kad kiekvieną sąskaitą galėtumėte vėl rasti.",
-        "invoiceNumbersTorqvoice": "Naudoti Torqvoice numerį",
+        "invoiceNumbersHelp": "Palikite abcontrol numerį, kad abi sistemos sutaptų, arba leiskite Xero sunumeruoti sąskaitą pagal savo seką. Jei numeruoja Xero, kaip nuorodą pasirinkite abcontrol sąskaitos numerį, kad kiekvieną sąskaitą galėtumėte vėl rasti.",
+        "invoiceNumbersAbcontrol": "Naudoti abcontrol numerį",
         "invoiceNumbersXero": "Leisti numeruoti Xero",
         "reference": "Nuoroda",
         "referenceHelp": "Kas įrašoma į sąskaitos lauką Nuoroda (Reference) Xero sistemoje. Jis rodomas sąskaitoje ir Xero sąrašuose bei paieškose.",
         "referenceVehicle": "Transporto priemonė ir valstybinis numeris",
         "referenceTitle": "Darbo pavadinimas",
-        "referenceInvoiceNumber": "Torqvoice sąskaitos numeris",
+        "referenceInvoiceNumber": "abcontrol sąskaitos numeris",
         "referenceCustomerReference": "Nuoroda / užsakymo nr. iš darbo užsakymo (jei jos nėra, transporto priemonė ir valstybinis numeris)",
         "referenceNone": "Nieko",
         "includeVehicle": "Nurodyti transporto priemonę sąskaitoje",
@@ -824,10 +824,10 @@
         "matchItemsByPartNumberHelp": "Dalis, kurios numeris sutampa su Xero prekės kodu, parduodama kaip ta prekė, todėl Xero sekamas likutis sumažėja. Xero atmeta sąskaitą, kai sekamos prekės likučio nepakanka.",
         "taxAmounts": "Mokesčių sumos",
         "taxAmountsHelp": "Kaip sąskaitoje siunčia kiekvienos eilutės mokestį tiksliai tokį, koks nurodytas kliento gautoje sąskaitoje, todėl abi sistemos sutampa iki cento. Apskaičiuoja Xero leidžia Xero taikyti kiekvienos eilutės mokesčio tarifo procentą, o žurnalas praneša, kai sumos skiriasi.",
-        "taxAmountsBilled": "Kaip sąskaitoje Torqvoice",
+        "taxAmountsBilled": "Kaip sąskaitoje abcontrol",
         "taxAmountsXero": "Apskaičiuoja Xero",
         "taxType": "Mokesčio tarifas apmokestinamoms eilutėms",
-        "taxTypeHelp": "Torqvoice parenka Xero mokesčio tarifą, kurio procentas sutampa su kiekviena sąskaita, pavyzdžiui, GST on Income. Pasirinkite tarifą čia, kad visada būtų naudojamas jis.",
+        "taxTypeHelp": "abcontrol parenka Xero mokesčio tarifą, kurio procentas sutampa su kiekviena sąskaita, pavyzdžiui, GST on Income. Pasirinkite tarifą čia, kad visada būtų naudojamas jis.",
         "zeroTaxType": "Mokesčio tarifas eilutėms be mokesčio",
         "zeroTaxTypeHelp": "Naudojamas eilutėms be mokesčio ir nuo mokesčio atleistiems klientams. Palikite tuščią, kad būtų naudojamas GST Free Income, Zero Rated arba No GST, priklausomai nuo to, kurį turi organizacija.",
         "tracking1": "Sekimo parinktis",
@@ -835,11 +835,11 @@
         "tracking2": "Antra sekimo parinktis",
         "tracking2Help": "Parinktis iš kitos sekimo kategorijos, jei organizacija turi dvi.",
         "sendFromXero": "Siųsti sąskaitą klientui el. paštu iš Xero",
-        "sendFromXeroHelp": "Xero išsiunčia savo sąskaitos kopiją kliento el. pašto adresu su Xero nustatytomis internetinio mokėjimo galimybėmis. Išjunkite, jei sąskaitą jau siunčia Torqvoice, kad klientas negautų jos dukart.",
+        "sendFromXeroHelp": "Xero išsiunčia savo sąskaitos kopiją kliento el. pašto adresu su Xero nustatytomis internetinio mokėjimo galimybėmis. Išjunkite, jei sąskaitą jau siunčia abcontrol, kad klientas negautų jos dukart.",
         "markAsSent": "Pažymėti sąskaitas kaip išsiųstas Xero sistemoje",
-        "markAsSentHelp": "Sąskaitą pristato Torqvoice, todėl Xero rodo ją kaip išsiųstą ir nelaukia, kol kas nors ją išsiųs iš ten. Taikoma patvirtintoms sąskaitoms.",
+        "markAsSentHelp": "Sąskaitą pristato abcontrol, todėl Xero rodo ją kaip išsiųstą ir nelaukia, kol kas nors ją išsiųs iš ten. Taikoma patvirtintoms sąskaitoms.",
         "attachPdf": "Pridėti sąskaitos PDF",
-        "attachPdfHelp": "Kliento iš Torqvoice gauta sąskaita pridedama prie sąskaitos Xero sistemoje.",
+        "attachPdfHelp": "Kliento iš abcontrol gauta sąskaita pridedama prie sąskaitos Xero sistemoje.",
         "updateContacts": "Atnaujinti klientų duomenis Xero sistemoje",
         "updateContactsHelp": "Čia pakeisti kliento vardas, el. paštas, telefonas, adresas ar PVM kodas nukopijuojami į jo kontaktą Xero sistemoje. Išjungus kontaktai tik sukuriami ir paliekami tokie, kokius juos tvarko buhalteris.",
         "sameEmail": "Klientai su tuo pačiu el. paštu",
@@ -850,7 +850,7 @@
         "voidOnDeleteHelp": "Sąskaita, kuriai Xero sistemoje yra mokėjimų, niekada neanuliuojama; žurnale nurodoma, kad ji palikta nepakeista.",
         "pushPayments": "Registruoti mokėjimus Xero",
         "paymentAccount": "Mokėjimus įnešti į",
-        "paymentAccountHelp": "Xero banko sąskaita, į kurią įnešami Torqvoice užregistruoti mokėjimai. Palikite tuščią, kad būtų naudojama pirmoji banko sąskaita.",
+        "paymentAccountHelp": "Xero banko sąskaita, į kurią įnešami abcontrol užregistruoti mokėjimai. Palikite tuščią, kad būtų naudojama pirmoji banko sąskaita.",
         "cashAccount": "Grynųjų pinigų mokėjimus įnešti į",
         "cardAccount": "Mokėjimus kortele įnešti į",
         "transferAccount": "Banko pavedimus įnešti į",
@@ -858,9 +858,9 @@
         "methodAccountHelp": "Palikite tuščią, kad būtų naudojama aukščiau nurodyta sąskaita.",
         "onlineAccountHelp": "Mokėjimai, gauti per Stripe, PayPal, Vipps ir kitas mokėjimų integracijas, dažnai į tarpinę sąskaitą. Palikite tuščią, kad būtų naudojama aukščiau nurodyta sąskaita.",
         "manualPaidAsPayment": "Registruoti mokėjimą, kai sąskaita ranka pažymima kaip apmokėta",
-        "manualPaidAsPaymentHelp": "Torqvoice be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Xero gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
+        "manualPaidAsPaymentHelp": "abcontrol be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Xero gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
         "pullPayments": "Parsisiųsti Xero užregistruotus mokėjimus",
-        "pullPaymentsHelp": "Xero užregistruotas mokėjimas už Torqvoice sąskaitą užregistruojamas čia prie sąskaitos: iš karto, jei nustatytas webhook, kitaip per 30 minučių."
+        "pullPaymentsHelp": "Xero užregistruotas mokėjimas už abcontrol sąskaitą užregistruojamas čia prie sąskaitos: iš karto, jei nustatytas webhook, kitaip per 30 minučių."
       }
     },
     "zoho-books": {
@@ -883,14 +883,14 @@
         "invoiceStatusSent": "Išsiųsta",
         "invoiceStatusDraft": "Juodraštis",
         "invoiceNumbers": "Sąskaitų numeriai",
-        "invoiceNumbersHelp": "Palikite Torqvoice numerį, kad abi sistemos sutaptų, arba leiskite Zoho Books sunumeruoti sąskaitą pagal savo seką. Jei numeruoja Zoho, kaip nuorodą pasirinkite Torqvoice sąskaitos numerį, kad kiekvieną sąskaitą galėtumėte vėl rasti.",
-        "invoiceNumbersTorqvoice": "Naudoti Torqvoice numerį",
+        "invoiceNumbersHelp": "Palikite abcontrol numerį, kad abi sistemos sutaptų, arba leiskite Zoho Books sunumeruoti sąskaitą pagal savo seką. Jei numeruoja Zoho, kaip nuorodą pasirinkite abcontrol sąskaitos numerį, kad kiekvieną sąskaitą galėtumėte vėl rasti.",
+        "invoiceNumbersAbcontrol": "Naudoti abcontrol numerį",
         "invoiceNumbersZoho": "Leisti numeruoti Zoho Books",
         "reference": "Nuoroda",
         "referenceHelp": "Kas įrašoma į sąskaitos lauką Reference# Zoho Books sistemoje. Jis rodomas sąskaitoje ir Zoho sąrašuose bei paieškose.",
         "referenceVehicle": "Transporto priemonė ir valstybinis numeris",
         "referenceTitle": "Darbo pavadinimas",
-        "referenceInvoiceNumber": "Torqvoice sąskaitos numeris",
+        "referenceInvoiceNumber": "abcontrol sąskaitos numeris",
         "referenceCustomerReference": "Nuoroda / užsakymo nr. iš darbo užsakymo (jei jos nėra, transporto priemonė ir valstybinis numeris)",
         "referenceNone": "Nieko",
         "includeVehicle": "Nurodyti transporto priemonę sąskaitoje",
@@ -921,15 +921,15 @@
         "matchItemsByPartNumber": "Susieti dalis su Zoho prekėmis pagal dalies numerį",
         "matchItemsByPartNumberHelp": "Dalis, kurios numeris sutampa su Zoho Books prekės SKU, parduodama kaip ta prekė, todėl Zoho sekamas likutis sumažėja. Kad būtų kas nors rasta, Zoho Books skiltyje Settings, Items įjunkite SKU.",
         "taxId": "Mokestis apmokestinamoms eilutėms",
-        "taxIdHelp": "Torqvoice parenka Zoho Books mokestį, kurio procentas sutampa su kiekviena sąskaita. Pasirinkite mokestį čia tam atvejui, kai keli turi tą patį procentą arba nė vienas nesutampa.",
+        "taxIdHelp": "abcontrol parenka Zoho Books mokestį, kurio procentas sutampa su kiekviena sąskaita. Pasirinkite mokestį čia tam atvejui, kai keli turi tą patį procentą arba nė vienas nesutampa.",
         "zeroTaxId": "Mokestis eilutėms be mokesčio",
         "zeroTaxIdHelp": "Naudojamas eilutėms be mokesčio ir nuo mokesčio atleistiems klientams, kai organizacija turi tam 0 % mokestį. Palikite tuščią, kad šios eilutės būtų siunčiamos be mokesčio.",
         "roundingAdjustment": "Suderinti sumą iki cento",
         "roundingAdjustmentHelp": "Zoho Books mokestį apskaičiuoja pats. Kai jo suma vienu ar dviem centais skiriasi nuo kliento gautos sąskaitos, skirtumas įrašomas kaip Zoho apvalinimo korekcija, todėl abi sistemos sutampa. Išjungus žurnalas praneša, kai sumos skiriasi.",
         "sendFromZoho": "Siųsti sąskaitą klientui el. paštu iš Zoho Books",
-        "sendFromZohoHelp": "Zoho Books išsiunčia savo sąskaitos kopiją kliento el. pašto adresu su Zoho nustatytomis internetinio mokėjimo galimybėmis. Išjunkite, jei sąskaitą jau siunčia Torqvoice, kad klientas negautų jos dukart.",
+        "sendFromZohoHelp": "Zoho Books išsiunčia savo sąskaitos kopiją kliento el. pašto adresu su Zoho nustatytomis internetinio mokėjimo galimybėmis. Išjunkite, jei sąskaitą jau siunčia abcontrol, kad klientas negautų jos dukart.",
         "attachPdf": "Pridėti sąskaitos PDF",
-        "attachPdfHelp": "Kliento iš Torqvoice gauta sąskaita pridedama prie sąskaitos Zoho Books sistemoje ir pakeičiama, kai ji pasikeičia.",
+        "attachPdfHelp": "Kliento iš abcontrol gauta sąskaita pridedama prie sąskaitos Zoho Books sistemoje ir pakeičiama, kai ji pasikeičia.",
         "updateContacts": "Atnaujinti klientų duomenis Zoho Books sistemoje",
         "updateContactsHelp": "Čia pakeisti kliento vardas, el. paštas, telefonas ar adresas nukopijuojami į jo kontaktą Zoho Books sistemoje. Išjungus kontaktai tik sukuriami ir paliekami tokie, kokius juos tvarko buhalteris.",
         "sameEmail": "Klientai su tuo pačiu el. paštu",
@@ -940,7 +940,7 @@
         "voidOnDeleteHelp": "Juodraštis ištrinamas, o išsiųsta sąskaita anuliuojama. Sąskaita, kuriai Zoho Books sistemoje yra mokėjimų, niekada neliečiama; žurnale nurodoma, kad ji palikta nepakeista.",
         "pushPayments": "Registruoti mokėjimus Zoho Books",
         "paymentAccount": "Įnešti į",
-        "paymentAccountHelp": "Zoho Books sąskaita, į kurią įnešami Torqvoice užregistruoti mokėjimai. Palikite tuščią, kad būtų naudojama Undeposited Funds.",
+        "paymentAccountHelp": "Zoho Books sąskaita, į kurią įnešami abcontrol užregistruoti mokėjimai. Palikite tuščią, kad būtų naudojama Undeposited Funds.",
         "cashAccount": "Grynųjų pinigų mokėjimus įnešti į",
         "cardAccount": "Mokėjimus kortele įnešti į",
         "transferAccount": "Banko pavedimus įnešti į",
@@ -948,9 +948,9 @@
         "methodAccountHelp": "Palikite tuščią, kad būtų naudojama aukščiau nurodyta sąskaita.",
         "onlineAccountHelp": "Mokėjimai, gauti per Stripe, PayPal, Vipps, Paystack ir kitas mokėjimų integracijas, dažnai į tarpinę sąskaitą. Palikite tuščią, kad būtų naudojama aukščiau nurodyta sąskaita.",
         "manualPaidAsPayment": "Registruoti mokėjimą, kai sąskaita ranka pažymima kaip apmokėta",
-        "manualPaidAsPaymentHelp": "Torqvoice be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Zoho Books gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
+        "manualPaidAsPaymentHelp": "abcontrol be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Zoho Books gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
         "pullPayments": "Parsisiųsti Zoho Books užregistruotus mokėjimus",
-        "pullPaymentsHelp": "Zoho Books užregistruotas mokėjimas už Torqvoice sąskaitą per 30 minučių užregistruojamas čia prie sąskaitos, o ten ištrintas mokėjimas čia pašalinamas."
+        "pullPaymentsHelp": "Zoho Books užregistruotas mokėjimas už abcontrol sąskaitą per 30 minučių užregistruojamas čia prie sąskaitos, o ten ištrintas mokėjimas čia pašalinamas."
       }
     },
     "fiken": {
@@ -969,7 +969,7 @@
         "startDate": "Tik sąskaitos, datuotos nuo",
         "startDateHelp": "Palikite tuščią, kad būtų siunčiamos visos išrašytos sąskaitos. Naudokite datą, kada apskaita perkelta į Fiken, kad senesnės sąskaitos nebūtų įvestos dukart.",
         "attachPdf": "Pridėti sąskaitos PDF",
-        "attachPdfHelp": "Sąskaita į Fiken patenka kaip pardavimas (Annet salg) su savo Torqvoice numeriu. Įjungus, kliento gautas PDF pridedamas prie pardavimo kaip pagrindžiantis dokumentas.",
+        "attachPdfHelp": "Sąskaita į Fiken patenka kaip pardavimas (Annet salg) su savo abcontrol numeriu. Įjungus, kliento gautas PDF pridedamas prie pardavimo kaip pagrindžiantis dokumentas.",
         "customerReferenceInText": "Įrašyti kliento nuorodą / užsakymo nr. į pardavimo tekstą",
         "customerReferenceInTextHelp": "Pardavimas Fiken neturi nuorodos lauko, todėl Nuoroda / užsakymo nr. iš darbo užsakymo įrašoma prieš pirmą eilutę kaip Deres ref. Fiken negali pakeisti jau įvesto pardavimo: nuoroda, pridėta po sąskaitos perdavimo, nesiunčiama.",
         "laborAccount": "Pajamų sąskaita darbui",
@@ -989,16 +989,16 @@
         "paymentAccount": "Mokėjimus įnešti į",
         "paymentAccountHelp": "Palikite tuščią, kad būtų naudojama pirmoji įmonės banko sąskaita.",
         "manualPaidAsPayment": "Registruoti mokėjimą, kai sąskaita ranka pažymima kaip apmokėta",
-        "manualPaidAsPaymentHelp": "Torqvoice be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Fiken gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
+        "manualPaidAsPaymentHelp": "abcontrol be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Fiken gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
         "pullPayments": "Parsisiųsti Fiken užregistruotus mokėjimus",
-        "pullPaymentsHelp": "Kas 30 minučių. Fiken gautas mokėjimas už Torqvoice sąskaitą užregistruojamas čia prie sąskaitos."
+        "pullPaymentsHelp": "Kas 30 minučių. Fiken gautas mokėjimas už abcontrol sąskaitą užregistruojamas čia prie sąskaitos."
       }
     },
     "tripletex": {
       "description": "Siųskite išrašytas sąskaitas, jų klientus ir mokėjimus į Tripletex ir parsisiųskite ten užregistruotus mokėjimus.",
       "fields": {
         "apiToken": "Tripletex raktas",
-        "apiTokenHelpEmployee": "Sukurkite naudotojo raktą Tripletex: atidarykite asmenį skiltyje „Lønn > Ansatte“ (arba „Kunde > Kontakter“), eikite į skirtuką „API-tilgang“ ir pasirinkite „Ny nøkkel“. Lauke „Applikasjon“ pasirinkite Torqvoice (arba pasirinkite „Tilpasset oppsett“ ir lauke „Applikasjonsnavn“ įrašykite Torqvoice), užpildykite „Gi nøkkelen et navn“ ir pasirinkite „Opprett nøkkel“. Įklijuokite raktą čia; Tripletex jį rodo tik vieną kartą.",
+        "apiTokenHelpEmployee": "Sukurkite naudotojo raktą Tripletex: atidarykite asmenį skiltyje „Lønn > Ansatte“ (arba „Kunde > Kontakter“), eikite į skirtuką „API-tilgang“ ir pasirinkite „Ny nøkkel“. Lauke „Applikasjon“ pasirinkite abcontrol (arba pasirinkite „Tilpasset oppsett“ ir lauke „Applikasjonsnavn“ įrašykite abcontrol), užpildykite „Gi nøkkelen et navn“ ir pasirinkite „Opprett nøkkel“. Įklijuokite raktą čia; Tripletex jį rodo tik vieną kartą.",
         "apiTokenHelpCompany": "Sukurkite API raktą Tripletex skiltyje „Selskap > API-nøkler“ mygtuku „Opprett nøkkel“ (tai gali padaryti naudotojų administratorius; turi būti įjungtas papildinys „Integrasjoner“). Galiojimo pabaigos datą palikite tuščią, kitaip ryšys tą dieną nutrūks. Įklijuokite raktą čia; Tripletex jį rodo tik vieną kartą."
       },
       "settings": {
@@ -1010,14 +1010,14 @@
         "startDate": "Tik sąskaitos, datuotos nuo",
         "startDateHelp": "Palikite tuščią, kad būtų siunčiamos visos išrašytos sąskaitos. Naudokite datą, kada apskaita perkelta į Tripletex, kad senesnės sąskaitos nebūtų įvestos dukart.",
         "invoiceNumbers": "Sąskaitų numeriai",
-        "invoiceNumbersHelp": "Tripletex priima Torqvoice numerį tik tada, kai jis yra sveikasis skaičius, pavyzdžiui, 20261043. Numeris su raidėmis ar brūkšneliu, kaip 2026-1043, nesiunčiamas: pakeiskite Sąskaitos numerio formatą skiltyje Nustatymai, Sąskaitos ir pasiūlymai, Bendra arba leiskite Tripletex numeruoti sąskaitas ir palikite Torqvoice numerį sąskaitos komentare. Tripletex savo kreditines sąskaitas numeruoja nuo 1, todėl ilgas formatas, pavyzdžiui, '{year}', neleidžia joms sutapti su sąskaitų numeriais.",
-        "invoiceNumbersTorqvoice": "Naudoti Torqvoice numerį",
+        "invoiceNumbersHelp": "Tripletex priima abcontrol numerį tik tada, kai jis yra sveikasis skaičius, pavyzdžiui, 20261043. Numeris su raidėmis ar brūkšneliu, kaip 2026-1043, nesiunčiamas: pakeiskite Sąskaitos numerio formatą skiltyje Nustatymai, Sąskaitos ir pasiūlymai, Bendra arba leiskite Tripletex numeruoti sąskaitas ir palikite abcontrol numerį sąskaitos komentare. Tripletex savo kreditines sąskaitas numeruoja nuo 1, todėl ilgas formatas, pavyzdžiui, '{year}', neleidžia joms sutapti su sąskaitų numeriais.",
+        "invoiceNumbersAbcontrol": "Naudoti abcontrol numerį",
         "invoiceNumbersTripletex": "Leisti numeruoti Tripletex",
         "reference": "Nuoroda",
         "referenceHelp": "Kas įrašoma į užsakymo lauką Nuoroda (Reference) Tripletex sistemoje. Jis rodomas ten sąskaitoje.",
         "referenceVehicle": "Transporto priemonė ir valstybinis numeris",
         "referenceTitle": "Darbo pavadinimas",
-        "referenceInvoiceNumber": "Torqvoice sąskaitos numeris",
+        "referenceInvoiceNumber": "abcontrol sąskaitos numeris",
         "referenceCustomerReference": "Nuoroda / užsakymo nr. iš darbo užsakymo (jei jos nėra, transporto priemonė ir valstybinis numeris)",
         "referenceNone": "Nieko",
         "includeVehicle": "Nurodyti transporto priemonę sąskaitoje",
@@ -1037,14 +1037,14 @@
         "department": "Padalinys",
         "departmentHelp": "Neprivaloma. Kiekviena sąskaita Tripletex apskaitoma šiame padalinyje, kad būtų galima rengti ataskaitas pagal vietą ar komandą.",
         "attachPdf": "Pridėti sąskaitos PDF",
-        "attachPdfHelp": "PDF, kurį klientas gavo iš Torqvoice, Tripletex pridedamas prie sąskaitos apskaitos dokumento.",
+        "attachPdfHelp": "PDF, kurį klientas gavo iš abcontrol, Tripletex pridedamas prie sąskaitos apskaitos dokumento.",
         "updateContacts": "Atnaujinti klientų duomenis Tripletex sistemoje",
         "updateContactsHelp": "Čia pakeisti kliento vardas, el. paštas, telefonas ar įmonės kodas nukopijuojami į Tripletex. Išjungus klientai tik sukuriami ir paliekami tokie, kokius juos tvarko buhalteris.",
         "creditOnDelete": "Kredituoti Tripletex sąskaitą, kai darbas čia ištrinamas",
         "creditOnDeleteHelp": "Sąskaita, kuriai Tripletex sistemoje yra mokėjimų, niekada nekredituojama; žurnale nurodoma, kad ji palikta nepakeista.",
         "pushPayments": "Registruoti mokėjimus Tripletex",
         "paymentType": "Mokėjimo tipas",
-        "paymentTypeHelp": "Torqvoice užregistruoti mokėjimai Tripletex registruojami šiuo mokėjimo tipu, kuris lemia, į kurią sąskaitą patenka pinigai. Palikite tuščią, kad būtų naudojamas pirmasis ten esantis mokėjimo tipas.",
+        "paymentTypeHelp": "abcontrol užregistruoti mokėjimai Tripletex registruojami šiuo mokėjimo tipu, kuris lemia, į kurią sąskaitą patenka pinigai. Palikite tuščią, kad būtų naudojamas pirmasis ten esantis mokėjimo tipas.",
         "cashPaymentType": "Mokėjimo tipas grynaisiais",
         "cardPaymentType": "Mokėjimo tipas kortele",
         "transferPaymentType": "Mokėjimo tipas banko pervedimams",
@@ -1052,13 +1052,13 @@
         "methodPaymentTypeHelp": "Palikite tuščią, kad būtų naudojamas aukščiau nurodytas mokėjimo tipas.",
         "onlinePaymentTypeHelp": "Mokėjimai, gauti per Stripe, PayPal, Vipps ir kitas mokėjimų integracijas, dažnai į tarpinę sąskaitą. Palikite tuščią, kad būtų naudojamas aukščiau nurodytas mokėjimo tipas.",
         "manualPaidAsPayment": "Registruoti mokėjimą, kai sąskaita ranka pažymima kaip apmokėta",
-        "manualPaidAsPaymentHelp": "Torqvoice be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Tripletex gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
+        "manualPaidAsPaymentHelp": "abcontrol be mokėjimo įrašo kaip apmokėta pažymėta sąskaita Tripletex gauna vieną mokėjimą likusiai ten rodomai sumai. Išjungus ji ten lieka atvira, kol užregistruojamas mokėjimas.",
         "pullPayments": "Parsisiųsti Tripletex užregistruotus mokėjimus",
-        "pullPaymentsHelp": "Kas 30 minučių. Tripletex užregistruotas mokėjimas už Torqvoice sąskaitą užregistruojamas čia prie sąskaitos, o ten atšauktas vėl pašalinamas."
+        "pullPaymentsHelp": "Kas 30 minučių. Tripletex užregistruotas mokėjimas už abcontrol sąskaitą užregistruojamas čia prie sąskaitos, o ten atšauktas vėl pašalinamas."
       }
     },
     "billit": {
-      "description": "Siųskite sąskaitas faktūras ir kreditines sąskaitas kaip e. sąskaitas faktūras per Peppol (Norvegijoje EHF) iš savo Billit paskyros. Torqvoice parengia kiekvieną e. sąskaitą faktūrą ir patikrina, ar pirkėjas gali ją gauti, o Billit pristato ją į pirkėjo apskaitos sistemą. Billit prieš siuntimą patikrina kiekvieną dokumentą pagal Peppol taisykles ir išrašo jūsų paskyrai sąskaitą už tai, ką siunčiate.",
+      "description": "Siųskite sąskaitas faktūras ir kreditines sąskaitas kaip e. sąskaitas faktūras per Peppol (Norvegijoje EHF) iš savo Billit paskyros. abcontrol parengia kiekvieną e. sąskaitą faktūrą ir patikrina, ar pirkėjas gali ją gauti, o Billit pristato ją į pirkėjo apskaitos sistemą. Billit prieš siuntimą patikrina kiekvieną dokumentą pagal Peppol taisykles ir išrašo jūsų paskyrai sąskaitą už tai, ką siunčiate.",
       "fields": {
         "apiKey": "API raktas",
         "apiKeyHelp": "Nukopijuokite API raktą iš savo Billit paskyros (my.billit.be). Smėlio dėžės paskyra (my.sandbox.billit.be) turi savo raktą.",
@@ -1124,7 +1124,7 @@
         "apiKey": "API raktas",
         "apiKeyHelp": "OpenAI raktas iš platform.openai.com skilties API keys; OpenAI apmokestina naudojimą pagal minutes. Jūsų serveriui tik tada, jei jis jo reikalauja.",
         "baseUrl": "Serverio adresas",
-        "baseUrlHelp": "Palikite tuščią, jei naudojate OpenAI. Jūsų serveriui (vietiniam Whisper, LocalAI, Groq): kur prasideda jo OpenAI tipo API, įskaitant kelią, pavyzdžiui /v1. Torqvoice prie jo prideda /audio/transcriptions."
+        "baseUrlHelp": "Palikite tuščią, jei naudojate OpenAI. Jūsų serveriui (vietiniam Whisper, LocalAI, Groq): kur prasideda jo OpenAI tipo API, įskaitant kelią, pavyzdžiui /v1. abcontrol prie jo prideda /audio/transcriptions."
       },
       "settings": {
         "model": "Modelis",
@@ -1140,10 +1140,10 @@
       "description": "Šifruotos šios dirbtuvės atsarginės kopijos į jums priklausančią talpyklą (bucket) Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner Object Storage ar bet kurioje kitoje su S3 suderinamoje saugykloje pagal jūsų pasirinktą grafiką. Po pirmojo vykdymo įkeliama tik tai, kas pasikeitė, todėl kas valandą daromos kopijos išlieka pigios.",
       "fields": {
         "accessKeyId": "Prieigos rakto ID",
-        "accessKeyIdHelp": "Jūsų saugyklos teikėjo raktas su leidimu išvardyti, skaityti, rašyti ir trinti objektus talpykloje. Sukurkite atskirą raktą tik „Torqvoice“, kad jį būtų galima atšaukti atskirai.",
+        "accessKeyIdHelp": "Jūsų saugyklos teikėjo raktas su leidimu išvardyti, skaityti, rašyti ir trinti objektus talpykloje. Sukurkite atskirą raktą tik „abcontrol“, kad jį būtų galima atšaukti atskirai.",
         "secretAccessKey": "Slaptasis prieigos raktas",
         "password": "Atsarginių kopijų slaptažodis",
-        "passwordHelp": "Kiekviena atsarginė kopija šifruojama šiuo slaptažodžiu. Sugalvokite jį arba spustelėkite Generuoti ir laikykite kopiją ne šiame serveryje: be jo niekas negali atidaryti šių atsarginių kopijų, net ir „Torqvoice“. Norėdami vėl prijungti saugyklą, kurioje jau yra „Torqvoice“ atsarginių kopijų, įveskite slaptažodį, kuriuo jos buvo sukurtos.",
+        "passwordHelp": "Kiekviena atsarginė kopija šifruojama šiuo slaptažodžiu. Sugalvokite jį arba spustelėkite Generuoti ir laikykite kopiją ne šiame serveryje: be jo niekas negali atidaryti šių atsarginių kopijų, net ir „abcontrol“. Norėdami vėl prijungti saugyklą, kurioje jau yra „abcontrol“ atsarginių kopijų, įveskite slaptažodį, kuriuo jos buvo sukurtos.",
         "endpoint": "Pasirinktinis galinis taškas",
         "endpointHelp": "Tik parinkčiai Kita su S3 suderinama saugykla: jūsų pačių saugyklos S3 adresas, pavyzdžiui, MinIO serverio, kaip pagrindinio kompiuterio vardas, jei reikia, su prievadu."
       },
@@ -1182,7 +1182,7 @@
         "monthDay": "Mėnesio diena",
         "monthDayLast": "Paskutinė diena",
         "contents": "Turinys",
-        "contentsHelp": "Slaptieji raktai yra tie, kuriuos ši dirbtuvė įvedė į „Torqvoice“: mokėjimų, DI ir webhook raktai. Bet kuriuo atveju kiekviena atsarginė kopija šifruojama atsarginių kopijų slaptažodžiu. Atsarginėje kopijoje yra dirbtuvės įrašai ir, jei pasirinkta, jos failai. Naudotojų paskyrų ir slaptažodžių joje nėra: naujame serveryje prisijungiate, pakviečiate komandą ir atkuriate duomenis į tą dirbtuvę.",
+        "contentsHelp": "Slaptieji raktai yra tie, kuriuos ši dirbtuvė įvedė į „abcontrol“: mokėjimų, DI ir webhook raktai. Bet kuriuo atveju kiekviena atsarginė kopija šifruojama atsarginių kopijų slaptažodžiu. Atsarginėje kopijoje yra dirbtuvės įrašai ir, jei pasirinkta, jos failai. Naudotojų paskyrų ir slaptažodžių joje nėra: naujame serveryje prisijungiate, pakviečiate komandą ir atkuriate duomenis į tą dirbtuvę.",
         "contentsData": "Tik duomenys",
         "contentsDataAndSecrets": "Duomenys ir slaptieji raktai",
         "includeFiles": "Įtraukti nuotraukas ir failus",
@@ -1200,7 +1200,7 @@
       "description": "Šifruotos šios dirbtuvės atsarginės kopijos į aplanką šiame serveryje: atsarginių kopijų tomą compose faile arba ten prijungtą tinklo diską. Kopija tame pačiame diske kaip duomenų bazė viena pati nėra saugi; derinkite ją su saugykla kitoje vietoje.",
       "fields": {
         "password": "Atsarginių kopijų slaptažodis",
-        "passwordHelp": "Kiekviena atsarginė kopija šifruojama šiuo slaptažodžiu. Sugalvokite jį arba spustelėkite Generuoti ir laikykite kopiją ne šiame serveryje: be jo niekas negali atidaryti šių atsarginių kopijų, net ir „Torqvoice“. Norėdami vėl prijungti saugyklą, kurioje jau yra „Torqvoice“ atsarginių kopijų, įveskite slaptažodį, kuriuo jos buvo sukurtos."
+        "passwordHelp": "Kiekviena atsarginė kopija šifruojama šiuo slaptažodžiu. Sugalvokite jį arba spustelėkite Generuoti ir laikykite kopiją ne šiame serveryje: be jo niekas negali atidaryti šių atsarginių kopijų, net ir „abcontrol“. Norėdami vėl prijungti saugyklą, kurioje jau yra „abcontrol“ atsarginių kopijų, įveskite slaptažodį, kuriuo jos buvo sukurtos."
       },
       "settings": {
         "folder": "Aplankas",
@@ -1224,7 +1224,7 @@
         "monthDay": "Mėnesio diena",
         "monthDayLast": "Paskutinė diena",
         "contents": "Turinys",
-        "contentsHelp": "Slaptieji raktai yra tie, kuriuos ši dirbtuvė įvedė į „Torqvoice“: mokėjimų, DI ir webhook raktai. Bet kuriuo atveju kiekviena atsarginė kopija šifruojama atsarginių kopijų slaptažodžiu. Atsarginėje kopijoje yra dirbtuvės įrašai ir, jei pasirinkta, jos failai. Naudotojų paskyrų ir slaptažodžių joje nėra: naujame serveryje prisijungiate, pakviečiate komandą ir atkuriate duomenis į tą dirbtuvę.",
+        "contentsHelp": "Slaptieji raktai yra tie, kuriuos ši dirbtuvė įvedė į „abcontrol“: mokėjimų, DI ir webhook raktai. Bet kuriuo atveju kiekviena atsarginė kopija šifruojama atsarginių kopijų slaptažodžiu. Atsarginėje kopijoje yra dirbtuvės įrašai ir, jei pasirinkta, jos failai. Naudotojų paskyrų ir slaptažodžių joje nėra: naujame serveryje prisijungiate, pakviečiate komandą ir atkuriate duomenis į tą dirbtuvę.",
         "contentsData": "Tik duomenys",
         "contentsDataAndSecrets": "Duomenys ir slaptieji raktai",
         "includeFiles": "Įtraukti nuotraukas ir failus",
@@ -1238,10 +1238,10 @@
       }
     },
     "torqvoice-codes": {
-      "description": "Matykite, ką gedimo kodas reiškia prieš jus esančiam automobiliui, jūsų kalba: reikšmę, tikėtinas priežastis ir susijusius kodus. Įveskite arba įklijuokite kodus darbo užsakyme, ir jie taps pastebėjimais su išsaugota reikšme, todėl spaudiniai ir istorija niekada nelaukia ryšio. Teikia Torqvoice, įtraukta į kiekvieną debesies planą. Užklausoje siunčiama tik markė, modelis, metai ir variklis, niekada VIN, numeris ar klientas.",
+      "description": "Matykite, ką gedimo kodas reiškia prieš jus esančiam automobiliui, jūsų kalba: reikšmę, tikėtinas priežastis ir susijusius kodus. Įveskite arba įklijuokite kodus darbo užsakyme, ir jie taps pastebėjimais su išsaugota reikšme, todėl spaudiniai ir istorija niekada nelaukia ryšio. Teikia abcontrol, įtraukta į kiekvieną debesies planą. Užklausoje siunčiama tik markė, modelis, metai ir variklis, niekada VIN, numeris ar klientas.",
       "fields": {
         "apiToken": "Prieigos raktas",
-        "apiTokenHelp": "Raktas, kurį Torqvoice jums suteikė kodų paslaugai."
+        "apiTokenHelp": "Raktas, kurį abcontrol jums suteikė kodų paslaugai."
       },
       "settings": {}
     }
@@ -1286,12 +1286,12 @@
     "overdueNever": "Dar nebaigta nė viena atsarginė kopija į {name}.",
     "overdueSubject": "Atsarginė kopija į {name} vėluoja",
     "openToSee": "Atidarykite Nustatymai, Integracijos, {name}, kad pamatytumėte, kas nepavyko.",
-    "platformName": "Torqvoice atsarginės kopijos",
+    "platformName": "abcontrol atsarginės kopijos",
     "restoredTitle": "Dirbtuvė atkurta",
     "restoredSubject": "Jūsų dirbtuvė atkurta iš atsarginės kopijos",
     "restoredIntro": "{name}: {time} dirbtuvė grąžinta į atkūrimo tašką {snapshot}. Viso, kas įvesta po šio taško, dirbtuvėje nebėra.",
     "restoredByMember": "Šio atkūrimo paprašė jūsų dirbtuvės narys.",
-    "restoredBySupport": "Torqvoice pagalbos komanda tai atliko jūsų prašymu. Nurodyta priežastis: {reason}",
+    "restoredBySupport": "abcontrol pagalbos komanda tai atliko jūsų prašymu. Nurodyta priežastis: {reason}",
     "noReason": "nenurodyta",
     "restoredUndo": "Prieš atkuriant buvo sukurta dirbtuvės apsauginė kopija, kokia ji buvo prieš pat atkūrimą; ji saugoma 90 dienų. Norėdami prie jos grįžti, susisiekite su pagalbos komanda."
   },

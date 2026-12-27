@@ -60,6 +60,7 @@
     "allReminders": "Alle påminnelser",
     "auditLog": "Aktivitetslogg",
     "aiAssistant": "AI-assistent",
+    "inventoryBot": "Lagerbot",
     "observations": "Observasjoner",
     "tireHotel": "Dekkhotell",
     "allTireSets": "Alle dekksett",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Lisensen din utløper i morgen.",
   "licenseExpiresDays": "Lisensen din utløper om {days} dager.",
   "licenseRenew": "Forny",
-  "licenseUnverifiedDays": "Lisensen din kunne ikke bekreftes. Torqvoice-merkingen kommer tilbake om {days} dager med mindre denne serveren når torqvoice.com.",
-  "licenseUnverifiedNow": "Lisensen din kunne ikke bekreftes, og Torqvoice-merkingen er tilbake.",
+  "licenseUnverifiedDays": "Lisensen din kunne ikke bekreftes. abcontrol-merkingen kommer tilbake om {days} dager med mindre denne serveren når torqvoice.com.",
+  "licenseUnverifiedNow": "Lisensen din kunne ikke bekreftes, og abcontrol-merkingen er tilbake.",
   "licenseVerify": "Bekreft",
   "sidebar": {
     "expandMenu": "Vis hele menyen",

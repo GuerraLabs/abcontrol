@@ -2,7 +2,7 @@ import type { KeyObject } from 'node:crypto'
 import { embeddedKeys, signedPayload } from './license/signature'
 
 /**
- * Whether this app is the Torqvoice cloud instance.
+ * Whether this app is the abcontrol cloud instance.
  *
  * `TORQVOICE_MODE=cloud` alone is a line anyone can put in an environment
  * file, and cloud mode changes what a workshop gets: branding comes off on

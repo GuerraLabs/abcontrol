@@ -17,7 +17,7 @@ import { createServer, type IncomingMessage, type ServerResponse } from 'node:ht
  * expiry, not just that a redirect happened. Everything the app sent is
  * kept and handed back over /state; POST /state with {linked:false} makes
  * the stand-in refuse the app, the way the site refuses a wrong secret.
- * Run on its own with `npx tsx e2e/torqvoice-com-standin.ts`.
+ * Run on its own with `npx tsx e2e/abcontrol-com-standin.ts`.
  */
 
 const PORT = Number(process.env.E2E_TORQVOICE_COM_PORT ?? 8028)
@@ -100,7 +100,7 @@ const server = createServer(async (req, res) => {
       const body = JSON.parse((await readBody(req)) || '{}')
       if (typeof body.linked === 'boolean') {
         state.linked = body.linked
-        console.log(`[torqvoice-com-standin] ${Date.now()} linked=${state.linked}`)
+        console.log(`[abcontrol-com-standin] ${Date.now()} linked=${state.linked}`)
       }
       if (body.reset) state.calls = []
       return json(res, 200, state)
@@ -189,5 +189,5 @@ const server = createServer(async (req, res) => {
 })
 
 server.listen(PORT, '127.0.0.1', () => {
-  console.log(`[torqvoice-com-standin] listening on http://127.0.0.1:${PORT}`)
+  console.log(`[abcontrol-com-standin] listening on http://127.0.0.1:${PORT}`)
 })

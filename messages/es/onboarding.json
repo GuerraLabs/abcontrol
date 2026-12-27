@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Esta instalación ya tiene su taller",
-    "description": "Torqvoice aquí gestiona un taller, y ya está configurado. Para trabajar en él, pide a su propietario que invite a {email} desde Configuración, luego Equipo.",
+    "description": "abcontrol aquí gestiona un taller, y ya está configurado. Para trabajar en él, pide a su propietario que invite a {email} desde Configuración, luego Equipo.",
     "signOut": "Cerrar sesión"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Idioma",
       "languageBoth": "Tus pantallas y las facturas, presupuestos y correos de tus clientes lo usan.",
       "languageFromCountry": "Sugerido para {country}. Tus pantallas y las facturas, presupuestos y correos de tus clientes lo usan.",
-      "languageMissing": "Torqvoice todavía no está disponible en {language}, así que se sugiere el inglés para {country}. Elige otro idioma si lo prefieres.",
+      "languageMissing": "abcontrol todavía no está disponible en {language}, así que se sugiere el inglés para {country}. Elige otro idioma si lo prefieres.",
       "languageScreensOnly": "Se usa en tus pantallas.",
       "customerLanguageDifferent": "Usar otro idioma para los clientes",
       "customerLanguageSame": "Igual que el mío ({language})",
@@ -191,7 +191,7 @@
       "yes": "Sí",
       "no": "No",
       "rate": "Tipo general",
-      "rateHint": "Lo escribes tú. Torqvoice nunca adivina un tipo impositivo; compruébalo con tu asesor.",
+      "rateHint": "Lo escribes tú. abcontrol nunca adivina un tipo impositivo; compruébalo con tu asesor.",
       "rateInvalid": "Escribe un tipo entre 0 y 100.",
       "name": "Nombre en las facturas",
       "namePlaceholder": "Impuesto",
@@ -246,7 +246,7 @@
       "customerAddress": "Calle Mayor 12, 28013 Madrid",
       "laborLine": "Cambio de aceite y revisión",
       "partLine": "Filtro de aceite",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Aceite de motor 5W-30",
       "part3": "Filtro de aire",
       "part4": "Escobillas limpiaparabrisas",

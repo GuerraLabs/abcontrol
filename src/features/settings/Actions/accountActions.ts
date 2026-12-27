@@ -65,10 +65,10 @@ export async function requestEmailChange(data: { email: string }) {
         if (user.email && user.email.toLowerCase() !== parsed.email) {
           await sendAccountMail({
             to: user.email,
-            subject: 'Your Torqvoice email was changed',
+            subject: 'Your abcontrol email was changed',
             name: user.name,
             paragraphs: [
-              'Your Torqvoice account has moved to a different email address. This address no longer signs in to it.',
+              'Your abcontrol account has moved to a different email address. This address no longer signs in to it.',
             ],
             notes: [
               'If this was you, there is nothing to do.',
@@ -106,10 +106,10 @@ export async function requestEmailChange(data: { email: string }) {
 
       await sendAccountMail({
         to: parsed.email,
-        subject: 'Confirm your new Torqvoice email',
+        subject: 'Confirm your new abcontrol email',
         name: user.name,
         paragraphs: [
-          'You asked to move your Torqvoice account to this email address. Open the link below to confirm it.',
+          'You asked to move your abcontrol account to this email address. Open the link below to confirm it.',
         ],
         link: { text: 'Confirm your new email', url: confirmUrl },
         notes: [
@@ -124,10 +124,10 @@ export async function requestEmailChange(data: { email: string }) {
       if (user.email && user.email.toLowerCase() !== parsed.email) {
         await sendAccountMail({
           to: user.email,
-          subject: 'A change to your Torqvoice email was requested',
+          subject: 'A change to your abcontrol email was requested',
           name: user.name,
           paragraphs: [
-            'Somebody signed in to your Torqvoice account asked to move it to a different email address. Nothing changes until the link sent to that address is opened.',
+            'Somebody signed in to your abcontrol account asked to move it to a different email address. Nothing changes until the link sent to that address is opened.',
           ],
           notes: [
             'If this was you, there is nothing to do here.',

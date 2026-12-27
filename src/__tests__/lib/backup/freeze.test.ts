@@ -16,7 +16,7 @@ import {
 const HOUR = 60 * 60 * 1000
 
 beforeEach(() => {
-  ;(globalThis as { __torqvoiceRestoring?: Map<string, number> }).__torqvoiceRestoring?.clear()
+  ;(globalThis as { __abcontrolRestoring?: Map<string, number> }).__abcontrolRestoring?.clear()
 })
 
 afterEach(() => {

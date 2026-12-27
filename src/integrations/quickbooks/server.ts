@@ -740,7 +740,7 @@ async function createInvoice(
     }
     await ctx.log(
       'warn',
-      `QuickBooks already has an invoice numbered ${docNumber} that did not come from Torqvoice; invoice ${inv.invoiceNumber} was added beside it`
+      `QuickBooks already has an invoice numbered ${docNumber} that did not come from abcontrol; invoice ${inv.invoiceNumber} was added beside it`
     )
     const res = await api<{ Invoice: QboInvoice }>(ctx, 'invoice', {
       body,
@@ -830,7 +830,7 @@ async function settleByHand(
       amount: balance,
       date: inv.issuedAt ?? new Date(),
       method: 'other',
-      note: 'Marked as paid by hand in Torqvoice',
+      note: 'Marked as paid by hand in abcontrol',
       provider: null,
       externalId: null,
     },
@@ -1068,7 +1068,7 @@ export const connector: ConnectorServer = {
     if (!company.customTxnNumbers) {
       await ctx.log(
         'warn',
-        'Custom transaction numbers are off in this QuickBooks company, so invoices there get QuickBooks numbers instead of the Torqvoice invoice numbers. Turn them on under Account and settings, Sales, Sales form content.'
+        'Custom transaction numbers are off in this QuickBooks company, so invoices there get QuickBooks numbers instead of the abcontrol invoice numbers. Turn them on under Account and settings, Sales, Sales form content.'
       )
     }
     // The realm is customer-identifying, so the row and the browser get a

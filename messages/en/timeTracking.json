@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "No time clocked in this range",
-      "body": "Technicians clock in from the Torqvoice Technicians app or from My Active Jobs on the dashboard. Entries show up here the moment a clock starts.",
+      "body": "Technicians clock in from the abcontrol Technicians app or from My Active Jobs on the dashboard. Entries show up here the moment a clock starts.",
       "noTechnicians": "Nobody on the team is set up as a technician yet. Link team members to technicians under Settings, Team.",
       "teamLink": "Open team settings"
     },

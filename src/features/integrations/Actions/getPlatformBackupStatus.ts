@@ -6,7 +6,7 @@ import { PermissionAction, PermissionSubject } from '@/lib/permissions'
 import { withAuth } from '@/lib/with-auth'
 
 /**
- * The Backups by Torqvoice card's data, for the card to refresh itself while
+ * The Backups by abcontrol card's data, for the card to refresh itself while
  * a run or a restore is in progress. Allowed during a restore: it is how the
  * page learns the restore is done.
  */

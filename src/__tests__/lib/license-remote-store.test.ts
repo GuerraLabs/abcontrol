@@ -27,7 +27,7 @@ vi.mock('@/lib/license/token', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@/lib/license/token')>()
   return { ...actual, verifyLicenseToken: vi.fn() }
 })
-vi.mock('@/lib/torqvoice-com', () => ({ torqvoiceComUrl: () => 'https://torqvoice.test' }))
+vi.mock('@/lib/abcontrol-com', () => ({ abcontrolComUrl: () => 'https://torqvoice.test' }))
 
 import { db } from '@/lib/db'
 import {

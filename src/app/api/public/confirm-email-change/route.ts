@@ -94,10 +94,10 @@ export async function GET(request: NextRequest) {
       const { sendAccountMail } = await import('@/lib/account-mail')
       await sendAccountMail({
         to: before.email,
-        subject: 'Your Torqvoice email was changed',
+        subject: 'Your abcontrol email was changed',
         name: before.name,
         paragraphs: [
-          'Your Torqvoice account has moved to a different email address. This address no longer signs in to it.',
+          'Your abcontrol account has moved to a different email address. This address no longer signs in to it.',
         ],
         notes: [
           'If this was you, there is nothing to do.',

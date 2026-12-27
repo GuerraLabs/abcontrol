@@ -1,8 +1,8 @@
-# Torqvoice, for coding agents
+# abcontrol, for coding agents
 
-Torqvoice is workshop management for automotive (and marine) service businesses: customers,
+abcontrol is workshop management for automotive (and marine) service businesses: customers,
 vehicles, work orders, quotes, invoices, inventory, inspections, messaging, bookkeeping sync.
-One codebase runs both the self-hosted install and Torqvoice Cloud, where each workshop is an
+One codebase runs both the self-hosted install and abcontrol Cloud, where each workshop is an
 organization. Next.js 16 App Router, TypeScript, PostgreSQL, Prisma 7, Better Auth, next-intl,
 Tailwind 4 with shadcn/ui, Biome, Vitest, Playwright. Licensed under the Elastic License 2.0.
 

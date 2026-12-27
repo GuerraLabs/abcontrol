@@ -94,7 +94,7 @@ const ORG_NUMBER_SCHEMES: Record<string, OrgNumberScheme> = {
   },
 }
 
-/** Countries whose business register number Torqvoice can turn into a Peppol address. */
+/** Countries whose business register number abcontrol can turn into a Peppol address. */
 export const PEPPOL_COUNTRIES = Object.keys(ORG_NUMBER_SCHEMES)
 
 /**

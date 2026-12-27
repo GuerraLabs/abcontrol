@@ -10,7 +10,7 @@
     "orgNumberValid": "Geldig. Uw Peppol-ID is {peppolId}.",
     "orgNumberInvalid": "Dit is geen geldig organisatienummer in {country}.",
     "orgNumberShared": "Hetzelfde nummer staat op uw facturen (Instellingen, Bedrijf).",
-    "countryUnsupported": "Vanuit {country} kunnen nog geen e-facturen worden verstuurd. Torqvoice verstuurt vanuit Noorwegen, Zweden, Denemarken, België en Nederland.",
+    "countryUnsupported": "Vanuit {country} kunnen nog geen e-facturen worden verstuurd. abcontrol verstuurt vanuit Noorwegen, Zweden, Denemarken, België en Nederland.",
     "vatNumber": "Btw-nummer",
     "vatNumberDerived": "U rekent btw (Instellingen, Belasting), dus dit nummer staat op elke e-factuur.",
     "vatNumberTyped": "Met landcode ervoor, bijvoorbeeld {example}.",

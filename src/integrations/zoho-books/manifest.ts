@@ -121,7 +121,7 @@ export const manifest: ConnectorManifest = {
       help: 'invoiceNumbersHelp',
       default: 'torqvoice',
       options: [
-        { value: 'torqvoice', label: 'invoiceNumbersTorqvoice' },
+        { value: 'torqvoice', label: 'invoiceNumbersAbcontrol' },
         { value: 'zoho', label: 'invoiceNumbersZoho' },
       ],
       showWhen: { key: 'pushInvoices', equals: true },

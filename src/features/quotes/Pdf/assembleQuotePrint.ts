@@ -32,7 +32,7 @@ import { mergeWithDefaults } from '@/features/settings/Schema/invoiceLayoutSchem
 import { db } from '@/lib/db'
 import { getFeatures } from '@/lib/features'
 import { typedVehicleAsSaved } from '@/features/quotes/Lib/typedVehicle'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { gateTypeKey, typeKeyEnabledIn } from '@/features/vehicles/Lib/typeKeySetting'
 import {
   customerReferenceEnabledIn,
@@ -191,7 +191,7 @@ export async function assembleQuotePrint(
     currencyFormat: resolveCurrencyFormat(settingsMap['workshop.currencyFormat']),
     signer,
     // The mark comes off for the plans that paid to remove it.
-    torqvoiceLogoDataUri: features.brandingRemoved ? undefined : await getTorqvoiceLogoDataUri(),
+    abcontrolLogoDataUri: features.brandingRemoved ? undefined : await getAbcontrolLogoDataUri(),
     dateFormat: settingsMap['workshop.dateFormat'] || undefined,
     timezone: settingsMap['workshop.timezone'] || undefined,
     // The same fallback the invoice prints its distances with.

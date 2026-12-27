@@ -316,7 +316,7 @@ export async function POST(request: NextRequest) {
     // Uploads directory for this org
     const uploadsBase = path.join(uploadsRoot(), organizationId)
 
-    // Maps: IN hashed_id → Torqvoice ID
+    // Maps: IN hashed_id → abcontrol ID
     const clientIdMap = new Map<string, string>()
     const invoiceIdMap = new Map<string, string>()
 

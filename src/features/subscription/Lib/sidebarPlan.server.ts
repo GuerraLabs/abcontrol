@@ -3,7 +3,7 @@ import { isDemoMode } from '@/lib/demo'
 import { PLAN_FEATURES } from '@/lib/features'
 import { getAuthContext } from '@/lib/get-auth-context'
 import { countCustomersTowardLimit } from '@/lib/customer-limit'
-import { isCloudLinked } from '@/lib/torqvoice-com-link'
+import { isCloudLinked } from '@/lib/abcontrol-com-link'
 import { currentPlan } from './currentPlan'
 
 /**

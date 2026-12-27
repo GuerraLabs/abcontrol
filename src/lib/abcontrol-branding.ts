@@ -3,7 +3,7 @@ import { join } from 'path'
 
 let cachedDataUri: string | undefined
 
-export async function getTorqvoiceLogoDataUri(): Promise<string | undefined> {
+export async function getAbcontrolLogoDataUri(): Promise<string | undefined> {
   if (cachedDataUri) return cachedDataUri
 
   try {

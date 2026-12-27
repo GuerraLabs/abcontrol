@@ -55,7 +55,7 @@ async function POST(incoming: Request) {
     return NextResponse.json(
       {
         error:
-          'This action is disabled on the demo. Install Torqvoice on your own server to use it.',
+          'This action is disabled on the demo. Install abcontrol on your own server to use it.',
       },
       { status: 403 }
     )

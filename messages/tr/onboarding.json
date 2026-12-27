@@ -89,7 +89,7 @@
   },
   "singleWorkshop": {
     "title": "Bu kurulumun atölyesi zaten var",
-    "description": "Torqvoice burada tek bir atölye çalıştırıyor ve o kurulmuş durumda. İçinde çalışmak için sahibinden {email} adresini Ayarlar, ardından Ekip bölümünden davet etmesini isteyin.",
+    "description": "abcontrol burada tek bir atölye çalıştırıyor ve o kurulmuş durumda. İçinde çalışmak için sahibinden {email} adresini Ayarlar, ardından Ekip bölümünden davet etmesini isteyin.",
     "signOut": "Çıkış yap"
   },
   "setup": {
@@ -108,7 +108,7 @@
       "language": "Dil",
       "languageBoth": "Ekranlarınız ve müşterilerinize giden faturalar, teklifler ve e-postalar bu dili kullanır.",
       "languageFromCountry": "{country} için önerildi. Ekranlarınız ve müşterilerinize giden faturalar, teklifler ve e-postalar bu dili kullanır.",
-      "languageMissing": "Torqvoice henüz {language} olarak sunulmuyor, bu yüzden {country} için İngilizce önerildi. İsterseniz başka bir dil seçin.",
+      "languageMissing": "abcontrol henüz {language} olarak sunulmuyor, bu yüzden {country} için İngilizce önerildi. İsterseniz başka bir dil seçin.",
       "languageScreensOnly": "Ekranlarınızda kullanılır.",
       "customerLanguageDifferent": "Müşteriler için farklı bir dil kullan",
       "customerLanguageSame": "Benimkiyle aynı ({language})",
@@ -191,7 +191,7 @@
       "yes": "Evet",
       "no": "Hayır",
       "rate": "Standart oran",
-      "rateHint": "Sizin yazdığınız. Torqvoice bir vergi oranını asla tahmin etmez; muhasebecinizle kontrol edin.",
+      "rateHint": "Sizin yazdığınız. abcontrol bir vergi oranını asla tahmin etmez; muhasebecinizle kontrol edin.",
       "rateInvalid": "0 ile 100 arasında bir oran girin.",
       "name": "Faturalardaki adı",
       "namePlaceholder": "Vergi",
@@ -246,7 +246,7 @@
       "customerAddress": "İstasyon Caddesi 12, Kadıköy, İstanbul",
       "laborLine": "Yağ değişimi ve kontrol",
       "partLine": "Yağ filtresi",
-      "workshopName": "Torqvoice Auto",
+      "workshopName": "abcontrol Auto",
       "part2": "Motor yağı 5W-30",
       "part3": "Hava filtresi",
       "part4": "Silecek lastikleri",

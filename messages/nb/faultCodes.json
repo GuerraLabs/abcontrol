@@ -43,7 +43,7 @@
     "inYourWorkshop": "I ditt verksted",
     "noJobs": "Ikke lest ut på noen jobb i verkstedet ditt ennå.",
     "resolved": "Løst",
-    "notConnected": "Koble til Torqvoice Codes for å se hva kodene betyr.",
+    "notConnected": "Koble til abcontrol Codes for å se hva kodene betyr.",
     "connect": "Koble til",
     "serviceDown": "Betydningen er ikke tilgjengelig akkurat nå. Jobbene dine står under.",
     "pendingCheck": "Bare tittelen vises til teksten er sjekket.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Del løsningen din",
-    "description": "Fortell andre verksteder hva som løste {code}. En person hos Torqvoice sjekker hver løsning før andre ser den.",
+    "description": "Fortell andre verksteder hva som løste {code}. En person hos abcontrol sjekker hver løsning før andre ser den.",
     "yourFixes": "Dine løsninger for {code}",
     "whatFixedIt": "Hva løste det",
     "placeholder": "Gnagd ledning ved pluggen til den bakre lambdasonden bak girkassen. Reparert, koden forsvant etter prøvekjøring.",
@@ -130,10 +130,10 @@
       "demo": "Deling av løsninger er slått av i demoen."
     },
     "invite": "Fikset {code}? Fortell andre verksteder hva som virket.",
-    "inviteHint": "Med dine egne ord, gjerne med noen bilder. En person hos Torqvoice sjekker hver løsning før andre verksteder ser den.",
+    "inviteHint": "Med dine egne ord, gjerne med noen bilder. En person hos abcontrol sjekker hver løsning før andre verksteder ser den.",
     "start": "Del løsningen din",
     "dialogTitle": "Del løsningen din for {code}",
-    "dialogDescription": "Andre verksteder ser den når en person hos Torqvoice har sjekket den.",
+    "dialogDescription": "Andre verksteder ser den når en person hos abcontrol har sjekket den.",
     "characters": "{count} / {max}",
     "writingHint": "Hva som var galt, hvordan du fant det og hva som løste det. Delenumre og måleverdier hjelper andre mest.",
     "dropHere": "eller slipp dem her",
@@ -204,7 +204,7 @@
     "lookupLabel": "Kode eller ord",
     "lookupPlaceholder": "P0420 eller mager bank 1",
     "lookup": "Slå opp",
-    "cloudOnly": "Betydningene av feilkodene kommer fra Torqvoice Codes, som er en del av Torqvoice Cloud. Koder verkstedet ditt har lest ut, står her uansett.",
+    "cloudOnly": "Betydningene av feilkodene kommer fra abcontrol Codes, som er en del av abcontrol Cloud. Koder verkstedet ditt har lest ut, står her uansett.",
     "results": "Koder som passer til «{query}»",
     "noResults": "Ingen kode passer til «{query}»",
     "recent": "Lest ut nylig i verkstedet ditt",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Finn en løsning på nett",
-    "invite": "Vi søker etter {code} i produsentdokumentasjon, servicemeldinger og verkstedforum. Bare et konkret svar med kilder lagres, og en person hos Torqvoice sjekker det.",
+    "invite": "Vi søker etter {code} i produsentdokumentasjon, servicemeldinger og verkstedforum. Bare et konkret svar med kilder lagres, og en person hos abcontrol sjekker det.",
     "button": "Finn en løsning",
     "working": "Undersøker {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Sjekk igjen",
     "title": "Funnet løsning",
     "pending": "Venter på at en person sjekker den",
-    "published": "Sjekket av Torqvoice",
+    "published": "Sjekket av abcontrol",
     "pendingHint": "Funnet av KI fra kildene under. Sjekk mot bilen før du bytter deler.",
     "sources": "Kilder",
     "helpfulQuestion": "Løste dette det?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Målekurven kunne ikke trekkes tilbake akkurat nå. Prøv igjen om litt.",
     "shareDialog": {
       "title": "Del en målekurve for {code}",
-      "description": "Andre verksteder ser den når en person i Torqvoice har sjekket den.",
+      "description": "Andre verksteder ser den når en person i abcontrol har sjekket den.",
       "meaningHint": "Denne koden betyr noe annet i andre styreenheter. Målekurven din deles bare for denne betydningen.",
       "kind": "Hva viser den?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Hjelp oss å bli bedre",
     "title": "Hjelp oss å gjøre feilkodene bedre",
-    "description": "Vet du hvor et bilmerke publiserer sine egne koder, har du sett en feil, eller har du en idé? Si fra. Det går rett til Torqvoice-teamet.",
+    "description": "Vet du hvor et bilmerke publiserer sine egne koder, har du sett en feil, eller har du en idé? Si fra. Det går rett til abcontrol-teamet.",
     "topic": "Hva gjelder det? (valgfritt)",
     "topics": {
       "makes": "Koder vi mangler",
@@ -489,7 +489,7 @@
     "replyHint": "Vi svarer til e-posten på kontoen din.",
     "cancel": "Avbryt",
     "send": "Send",
-    "sent": "Takk. Meldingen din er på vei til Torqvoice-teamet.",
+    "sent": "Takk. Meldingen din er på vei til abcontrol-teamet.",
     "errors": {
       "failed": "Meldingen din kunne ikke sendes akkurat nå. Prøv igjen om litt.",
       "limited": "Du har allerede sendt noen meldinger. Prøv igjen om en time."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importer",
     "title": "Importer feilkoder",
-    "description": "Legg til et merkes egne koder, eller mer om koder vi har. En person i Torqvoice sjekker hver kode før noe verksted ser den.",
+    "description": "Legg til et merkes egne koder, eller mer om koder vi har. En person i abcontrol sjekker hver kode før noe verksted ser den.",
     "yours": "Dine importer",
     "codes": "{count, plural, one {# kode} other {# koder}}",
     "status": {

@@ -46,13 +46,13 @@ import './fonts.css'
 import './globals.css'
 
 // What every page says about itself when the install carries no branding of
-// its own. Link previews (openGraph, twitter) stay TorqVoice even when it does.
+// its own. Link previews (openGraph, twitter) stay abcontrol even when it does.
 const defaultMetadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000'),
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'TorqVoice',
+    title: 'abcontrol',
   },
   other: {
     'mobile-web-app-capable': 'yes',
@@ -67,8 +67,8 @@ const defaultMetadata: Metadata = {
     email: false,
   },
   title: {
-    default: 'TorqVoice - Workshop Management Platform',
-    template: '%s | TorqVoice',
+    default: 'abcontrol - Workshop Management Platform',
+    template: '%s | abcontrol',
   },
   description:
     'Self-hosted workshop management platform for automotive service businesses. Manage work orders, invoices, customers, inventory, and vehicle service history.',
@@ -82,13 +82,13 @@ const defaultMetadata: Metadata = {
     'repair shop software',
     'self-hosted',
   ],
-  authors: [{ name: 'TorqVoice' }],
-  creator: 'TorqVoice',
+  authors: [{ name: 'abcontrol' }],
+  creator: 'abcontrol',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    siteName: 'TorqVoice',
-    title: 'TorqVoice - Workshop Management Platform',
+    siteName: 'abcontrol',
+    title: 'abcontrol - Workshop Management Platform',
     description:
       'Self-hosted workshop management platform for automotive service businesses. Manage work orders, invoices, customers, inventory, and vehicle service history.',
     images: [
@@ -96,13 +96,13 @@ const defaultMetadata: Metadata = {
         url: '/images/torqvoice_opengraph.png',
         width: 1200,
         height: 630,
-        alt: 'TorqVoice - Workshop Management Platform',
+        alt: 'abcontrol - Workshop Management Platform',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'TorqVoice - Workshop Management Platform',
+    title: 'abcontrol - Workshop Management Platform',
     description:
       'Self-hosted workshop management platform for automotive service businesses. Manage work orders, invoices, customers, inventory, and vehicle service history.',
     images: ['/images/torqvoice_opengraph.png'],
@@ -143,7 +143,7 @@ export default async function RootLayout({
   // Staff only, deliberately. This layout also wraps the invoice, quote and
   // portal pages a workshop's own customers open, and those carry the
   // workshop's branding, not ours. A white-label licence exists precisely so
-  // Torqvoice does not appear on that paperwork, and a platform notice there
+  // abcontrol does not appear on that paperwork, and a platform notice there
   // would be both off-brand and none of the customer's business.
   const pathname = requestPathname(await headers())
   const broadcast = isCustomerFacingPath(pathname) ? null : await getBroadcast()
@@ -158,11 +158,11 @@ export default async function RootLayout({
     <html lang={locale} dir={dir} translate="no" suppressHydrationWarning>
       <head>
         <meta name="google" content="notranslate" />
-        <meta name="theme-color" content="#09090b" />
+        <meta name="theme-color" content="#021d49" />
         {!branding.iconUrl && <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var c=document.documentElement.classList;var p=location.pathname;if(p.indexOf('/share/')===0||p.indexOf('/portal')===0){c.add('light');return}var M={light:'light',dark:'dark',graphite:'light',ocean:'light',forest:'light',midnight:'dark',carbon:'dark'};var t=localStorage.getItem('torqvoice-theme')||'dark';if(t==='system'){t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'}var m=M[t];if(!m){t='dark';m='dark'}c.add(m);if(t!==m){c.add('theme-'+t)}var f=localStorage.getItem('torqvoice-font');if(f==='workshop'||f==='precise'||f==='legible'){c.add('font-set-'+f)}}catch(e){}})()`,
+            __html: `(function(){try{var c=document.documentElement.classList;var p=location.pathname;if(p.indexOf('/share/')===0||p.indexOf('/portal')===0){c.add('light');return}var M={light:'light',dark:'dark',system:'system',graphite:'light',ocean:'light',forest:'light',midnight:'dark',carbon:'dark'};var t=localStorage.getItem('torqvoice-theme')||'dark';var m=M[t]||'dark';if(m==='system'){m=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'}c.add(m);var f=localStorage.getItem('torqvoice-font');if(f==='workshop'||f==='precise'||f==='legible'){c.add('font-set-'+f)}}catch(e){}})()`,
           }}
         />
       </head>

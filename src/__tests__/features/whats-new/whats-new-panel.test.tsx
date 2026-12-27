@@ -165,7 +165,7 @@ describe("What's new", () => {
 
     const box = await within(first).findByLabelText('What did not work the way you expected?')
     expect(
-      within(first).getByText('Sent to the Torqvoice team without your name or email address.')
+      within(first).getByText('Sent to the abcontrol team without your name or email address.')
     ).toBeInTheDocument()
     await user.type(box, 'The reminder never arrived')
     await user.click(within(first).getByRole('button', { name: 'Send' }))
@@ -186,7 +186,7 @@ describe("What's new", () => {
     await user.click(within(first).getByRole('button', { name: 'No, not what I expected' }))
     expect(
       await within(first).findByText(
-        'Sent to the Torqvoice team with your email address, so we can reply.'
+        'Sent to the abcontrol team with your email address, so we can reply.'
       )
     ).toBeInTheDocument()
   })

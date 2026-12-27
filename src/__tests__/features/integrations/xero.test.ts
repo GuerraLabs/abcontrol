@@ -21,7 +21,7 @@ import {
 import { pickTaxedRate, pickZeroRate, salesRates } from '@/integrations/xero/tax'
 
 /**
- * What a Torqvoice invoice looks like when it reaches Xero. Field names and
+ * What a abcontrol invoice looks like when it reaches Xero. Field names and
  * codes are Xero's own (Accounting API v2, read from its OpenAPI spec and
  * docs on 9 Nov 2026), so a wrong one here is a refused invoice there.
  */
@@ -492,7 +492,7 @@ describe('contacts, payments and references', () => {
       Account: { AccountID: 'acc-1' },
       Date: '2026-11-05',
       Amount: 363,
-      Reference: 'Torqvoice card, via stripe, pi_123',
+      Reference: 'abcontrol card, via stripe, pi_123',
     })
     expect(methodAccountKey(p)).toBe('onlineAccount')
     expect(methodAccountKey({ method: 'cash', provider: null })).toBe('cashAccount')

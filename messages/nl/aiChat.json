@@ -57,5 +57,27 @@
     "questionTooBig": "Deze vraag heeft meer nodig dan er vandaag nog aan AI over is. Stel een kortere vraag of koppel uw eigen AI-aanbieder.",
     "chatTooBigPaused": "Deze chat heeft meer nodig dan er voorlopig van de inbegrepen AI over is. Begin een nieuwe chat of koppel uw eigen AI-aanbieder.",
     "questionTooBigPaused": "Deze vraag heeft meer nodig dan er voorlopig van de inbegrepen AI over is. Stel een kortere vraag of koppel uw eigen AI-aanbieder."
+  },
+  "inventoryBot": {
+    "title": "Voorraadbot",
+    "subtitle": "Testchat, alleen lezen",
+    "typing": "Aan het typen...",
+    "reset": "Chat wissen",
+    "intro": "Vraag naar onderdelen zoals je in WhatsApp zou doen. De bot leest de voorraad van deze werkplaats en verandert niets.",
+    "suggestion1": "Hebben we remblokken?",
+    "suggestion2": "Welke onderdelen raken op?",
+    "suggestion3": "Waar liggen de oliefilters?",
+    "placeholder": "Typ een bericht",
+    "send": "Versturen",
+    "error": "Er ging iets mis. Probeer het opnieuw.",
+    "noAnswer": "De bot gaf geen antwoord. Stel de vraag anders.",
+    "cutShort": "Het antwoord hierboven is afgekapt.",
+    "noSearch": "Beantwoord zonder in de voorraad te zoeken",
+    "allParts": "Alle onderdelen",
+    "lowStock": "lage voorraad",
+    "found": "gevonden: {count}",
+    "usage": "{model} · {seconds} s · {input} tokens in, {output} uit",
+    "notConnected": "Verbind een AI-aanbieder, zoals je eigen Ollama-server of Anthropic, en kies een model om de bot te gebruiken.",
+    "connect": "Integraties openen"
   }
 }

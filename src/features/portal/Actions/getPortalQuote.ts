@@ -36,7 +36,7 @@ import { typedVehicleAsSaved } from '@/features/quotes/Lib/typedVehicle'
 import { PUBLIC_QUOTE_SELECT } from '@/lib/public-payload'
 import { resolveUploadPath } from '@/lib/resolve-upload-path'
 import { resolveWorkshopTimeZone } from '@/lib/timezone'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 
 const LOGO_MIME: Record<string, string> = {
   png: 'image/png',
@@ -137,9 +137,9 @@ export async function getPortalQuote(quoteId: string) {
         logoDataUri(settingsMap),
       ]
     )
-    const torqvoiceLogoDataUri = features.brandingRemoved
+    const abcontrolLogoDataUri = features.brandingRemoved
       ? undefined
-      : await getTorqvoiceLogoDataUri()
+      : await getAbcontrolLogoDataUri()
 
     // The vehicle's photo, as a picture inside the sheet and only where the
     // design prints it: the portal never carries the file's address.
@@ -163,7 +163,7 @@ export async function getPortalQuote(quoteId: string) {
       currencyFormat: resolveCurrencyFormat(settingsMap['workshop.currencyFormat']),
       logoDataUri: logo,
       signer,
-      torqvoiceLogoDataUri,
+      abcontrolLogoDataUri,
       dateFormat: settingsMap['workshop.dateFormat'] || undefined,
       timezone: settingsMap['workshop.timezone'] || undefined,
       unitSystem: settingsMap['workshop.unitSystem'] || 'imperial',

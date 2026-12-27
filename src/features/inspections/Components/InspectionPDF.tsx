@@ -140,7 +140,7 @@ export function InspectionPDF({
   data,
   workshop,
   logoDataUri,
-  torqvoiceLogoDataUri,
+  abcontrolLogoDataUri,
   dateFormat,
   timezone,
   locale,
@@ -155,7 +155,7 @@ export function InspectionPDF({
   data: InspectionData
   workshop?: WorkshopInfo
   logoDataUri?: string
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   dateFormat?: string
   timezone?: string
   /** The report's language, for a date format that spells the month. */
@@ -184,7 +184,7 @@ export function InspectionPDF({
   const df = dateFormat || DEFAULT_DATE_FORMAT
   const tz = timezone || undefined
   const testDate = formatDateForPdf(data.completedAt ?? data.createdAt, df, tz, locale)
-  const shopName = workshop?.name || 'Torqvoice'
+  const shopName = workshop?.name || 'abcontrol'
 
   const label = (key: string) => labels[key] || FALLBACK[key] || key
   const isBasic = (data.severityScale ?? data.template.severityScale) === 'basic'
@@ -352,10 +352,10 @@ export function InspectionPDF({
           )}
           {workshop?.email && <Text style={{ fontSize: 8, color: gray }}>{workshop.email}</Text>}
         </View>
-        {torqvoiceLogoDataUri && (
+        {abcontrolLogoDataUri && (
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 3 }}>
-            <Image src={torqvoiceLogoDataUri} style={{ width: 12, height: 12 }} />
-            <Text style={{ fontSize: 7, fontFamily: fontBold, color: gray }}>Torqvoice</Text>
+            <Image src={abcontrolLogoDataUri} style={{ width: 12, height: 12 }} />
+            <Text style={{ fontSize: 7, fontFamily: fontBold, color: gray }}>abcontrol</Text>
           </View>
         )}
       </View>
@@ -406,7 +406,7 @@ export function InspectionPDF({
             </View>
           </View>
         </View>
-        {torqvoiceLogoDataUri && (
+        {abcontrolLogoDataUri && (
           <View
             style={{
               flexDirection: 'row',
@@ -416,9 +416,9 @@ export function InspectionPDF({
               marginTop: 8,
             }}
           >
-            <Image src={torqvoiceLogoDataUri} style={{ width: 12, height: 12 }} />
+            <Image src={abcontrolLogoDataUri} style={{ width: 12, height: 12 }} />
             <Text style={{ fontSize: 7, fontFamily: fontBold, color: 'rgba(255,255,255,0.7)' }}>
-              Torqvoice
+              abcontrol
             </Text>
           </View>
         )}
@@ -461,7 +461,7 @@ export function InspectionPDF({
         {workshop?.email && <Text style={styles.brandContact}>{workshop.email}</Text>}
       </View>
       <View>
-        {torqvoiceLogoDataUri && (
+        {abcontrolLogoDataUri && (
           <View
             style={{
               flexDirection: 'row',
@@ -471,8 +471,8 @@ export function InspectionPDF({
               marginBottom: 6,
             }}
           >
-            <Image src={torqvoiceLogoDataUri} style={{ width: 16, height: 16 }} />
-            <Text style={{ fontSize: 9, fontFamily: fontBold, color: gray }}>Torqvoice</Text>
+            <Image src={abcontrolLogoDataUri} style={{ width: 16, height: 16 }} />
+            <Text style={{ fontSize: 9, fontFamily: fontBold, color: gray }}>abcontrol</Text>
           </View>
         )}
         <Text style={{ ...styles.invoiceTitle, color: primaryColor }}>
@@ -815,7 +815,7 @@ export function InspectionPDF({
           </View>
         )}
 
-        {torqvoiceLogoDataUri ? (
+        {abcontrolLogoDataUri ? (
           <View
             style={{
               ...styles.footer,
@@ -832,8 +832,8 @@ export function InspectionPDF({
               ·{' '}
             </Text>
             <Text style={{ fontSize: 7, color: gray }}>{labels.poweredBy || 'Powered by'}</Text>
-            <Image src={torqvoiceLogoDataUri} style={{ width: 14, height: 14 }} />
-            <Text style={{ fontSize: 7, color: gray, fontFamily: fontBold }}>Torqvoice</Text>
+            <Image src={abcontrolLogoDataUri} style={{ width: 14, height: 14 }} />
+            <Text style={{ fontSize: 7, color: gray, fontFamily: fontBold }}>abcontrol</Text>
           </View>
         ) : (
           <Text style={styles.footer}>

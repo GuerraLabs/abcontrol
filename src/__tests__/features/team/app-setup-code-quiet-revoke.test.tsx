@@ -2,7 +2,7 @@
  * Closing the setup code dialog revokes the code in the background. Nobody
  * asked for that, and the code expires on its own, so a revoke that cannot
  * reach the server must not be left unhandled: an unhandled network failure
- * right after a click is what raises the "Couldn't reach Torqvoice" notice,
+ * right after a click is what raises the "Couldn't reach abcontrol" notice,
  * which would then claim the person's own change was lost.
  */
 import { act, fireEvent, render, screen } from '@testing-library/react'

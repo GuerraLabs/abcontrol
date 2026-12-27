@@ -33,7 +33,7 @@ export function InvoicePDF({
   logoDataUri,
   signer,
   template,
-  torqvoiceLogoDataUri,
+  abcontrolLogoDataUri,
   portalUrl,
   telegramQrDataUri,
   telegramLabel,
@@ -52,7 +52,7 @@ export function InvoicePDF({
   logoDataUri?: string
   signer?: { name: string; dataUri?: string }
   template?: TemplateConfig
-  torqvoiceLogoDataUri?: string
+  abcontrolLogoDataUri?: string
   portalUrl?: string
   telegramQrDataUri?: string
   telegramLabel?: string
@@ -72,7 +72,7 @@ export function InvoicePDF({
     logoDataUri,
     signer,
     template,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     portalUrl,
     telegramQrDataUri,
     telegramLabel,

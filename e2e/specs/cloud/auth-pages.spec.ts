@@ -67,7 +67,7 @@ test.describe('the sign-in page', () => {
     await page.goto('/auth/sign-in')
     await settle(page)
 
-    await expect(page.getByText('New to Torqvoice?')).toBeVisible()
+    await expect(page.getByText('New to abcontrol?')).toBeVisible()
     const link = page.getByRole('link', { name: 'Create a free account' })
     await expect(link).toHaveAttribute('href', /\/auth\/sign-up/)
 

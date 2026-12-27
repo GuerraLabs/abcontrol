@@ -12,14 +12,14 @@ vi.mock('@/lib/db', () => ({
   },
 }))
 
-vi.mock('@/lib/torqvoice-com', async () => {
-  const actual = await vi.importActual<typeof import('@/lib/torqvoice-com')>('@/lib/torqvoice-com')
+vi.mock('@/lib/abcontrol-com', async () => {
+  const actual = await vi.importActual<typeof import('@/lib/abcontrol-com')>('@/lib/abcontrol-com')
   return { ...actual, billingRequest: vi.fn() }
 })
 
 import { getAuthContext } from '@/lib/get-auth-context'
 import { db } from '@/lib/db'
-import { billingRequest, TorqvoiceComError } from '@/lib/torqvoice-com'
+import { billingRequest, AbcontrolComError } from '@/lib/abcontrol-com'
 import { POST } from '@/app/api/protected/subscription/upgrade/route'
 
 const mockGetAuthContext = vi.mocked(getAuthContext)
@@ -122,7 +122,7 @@ describe('POST /api/protected/subscription/upgrade', () => {
     setupAuth()
     mockFindSubscription.mockResolvedValue(activeSubscription())
     mockBillingRequest.mockRejectedValue(
-      new TorqvoiceComError('Already on the Enterprise plan', 400)
+      new AbcontrolComError('Already on the Enterprise plan', 400)
     )
 
     const res = await POST(makeRequest({ plan: 'enterprise' }))

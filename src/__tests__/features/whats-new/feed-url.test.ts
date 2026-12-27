@@ -22,7 +22,7 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllEnvs())
 
 describe('asking for the highlights', () => {
-  it('names the deployment on Torqvoice Cloud, by origin only', () => {
+  it('names the deployment on abcontrol Cloud, by origin only', () => {
     cloud = true
     const url = new URL(whatsNewFeedUrl('pt-BR'))
     expect(`${url.origin}${url.pathname}`).toBe('https://site.test/api/app/whats-new')

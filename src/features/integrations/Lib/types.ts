@@ -82,7 +82,7 @@ export interface CredentialField {
   deferrable?: boolean
   /**
    * The name of an environment variable that can hold a key the server uses
-   * for every workshop, for a service Torqvoice pays for on the workshop's
+   * for every workshop, for a service abcontrol pays for on the workshop's
    * behalf. While it is set, the registry makes the field optional and
    * swaps in `serverKeyHelp`: a workshop that leaves the field empty uses
    * the server's key, one that fills it in uses its own.
@@ -94,7 +94,7 @@ export interface CredentialField {
    * While the server holds the key (`serverKeyEnv` set), the field is left
    * out of the manifest rather than made optional: the server's key is the
    * only one used, so there is nothing for the workshop to type and no way
-   * to put a key of its own in its place. For a service Torqvoice runs and
+   * to put a key of its own in its place. For a service abcontrol runs and
    * includes in the plan. Where the variable is not set, the field is drawn
    * and required as written.
    */
@@ -282,10 +282,10 @@ export interface ConnectorManifest {
    */
   selfHostedOnly?: boolean
   /**
-   * Only offered on the Torqvoice cloud instance, the mirror of
+   * Only offered on the abcontrol cloud instance, the mirror of
    * `selfHostedOnly`. The registry leaves the connector out entirely on a
    * self-hosted install, so it is neither listed nor loadable there. For a
-   * service Torqvoice runs itself, reached over its own network. Lifting the
+   * service abcontrol runs itself, reached over its own network. Lifting the
    * flag later is how a self-hosted install gets it with a key of its own.
    */
   cloudOnly?: boolean

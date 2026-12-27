@@ -58,7 +58,7 @@ describe('error page', () => {
   it('shows the 500 page for a real error that mentions the network', () => {
     render(<ErrorPage error={new TypeError('Network error while saving the invoice')} />)
     expect(screen.getByText('500')).toBeInTheDocument()
-    expect(screen.queryByText("Couldn't reach Torqvoice")).not.toBeInTheDocument()
+    expect(screen.queryByText("Couldn't reach abcontrol")).not.toBeInTheDocument()
     expect(reportError).toHaveBeenCalledTimes(1)
   })
 })
@@ -69,7 +69,7 @@ describe('error page for a lost connection', () => {
 
   it('says the connection was lost instead of showing the 500 page', () => {
     render(<ErrorPage error={cut()} reset={vi.fn()} />)
-    expect(screen.getByRole('heading', { name: "Couldn't reach Torqvoice" })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: "Couldn't reach abcontrol" })).toBeInTheDocument()
     expect(
       screen.getByText(
         'Your last change may not have been saved. Check your connection and try again.'

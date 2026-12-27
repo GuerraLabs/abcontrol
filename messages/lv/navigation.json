@@ -60,6 +60,7 @@
     "allReminders": "Visi atgādinājumi",
     "auditLog": "Auditu žurnāls",
     "aiAssistant": "AI palīgs",
+    "inventoryBot": "Noliktavas bots",
     "observations": "Novērojumi",
     "tireHotel": "Riepu glabātava",
     "allTireSets": "Visi riepu komplekti",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Jūsu licences derīgums beidzas rīt.",
   "licenseExpiresDays": "Jūsu licences derīgums beidzas pēc {days} dienām.",
   "licenseRenew": "Atjaunot",
-  "licenseUnverifiedDays": "Jūsu licenci nevarēja pārbaudīt. Torqvoice zīmols atgriezīsies pēc {days} dienām, ja šis serveris nevar sasniegt torqvoice.com.",
-  "licenseUnverifiedNow": "Jūsu licenci nevarēja pārbaudīt, un Torqvoice zīmols ir atgriezies.",
+  "licenseUnverifiedDays": "Jūsu licenci nevarēja pārbaudīt. abcontrol zīmols atgriezīsies pēc {days} dienām, ja šis serveris nevar sasniegt torqvoice.com.",
+  "licenseUnverifiedNow": "Jūsu licenci nevarēja pārbaudīt, un abcontrol zīmols ir atgriezies.",
   "licenseVerify": "Pārbaudīt",
   "sidebar": {
     "expandMenu": "Izvērst izvēlni",

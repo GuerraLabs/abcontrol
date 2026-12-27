@@ -1,7 +1,7 @@
 import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
 
 /**
- * The fields Torqvoice ships ready-made, each behind its own switch on the
+ * The fields abcontrol ships ready-made, each behind its own switch on the
  * Custom Fields tab: the customer's Reference / PO and the vehicle's Fleet /
  * unit number. Off until a workshop turns them on.
  */

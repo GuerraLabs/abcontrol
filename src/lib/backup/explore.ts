@@ -74,23 +74,23 @@ interface OpenPoint {
 }
 
 const g = globalThis as unknown as {
-  __torqvoiceExplore?: Map<string, OpenPoint>
-  __torqvoiceExploreOpening?: Map<string, Promise<RestorePointSummary>>
-  __torqvoiceExploreStage?: Map<string, ExploreStage>
+  __abcontrolExplore?: Map<string, OpenPoint>
+  __abcontrolExploreOpening?: Map<string, Promise<RestorePointSummary>>
+  __abcontrolExploreStage?: Map<string, ExploreStage>
 }
 function open(): Map<string, OpenPoint> {
-  if (!g.__torqvoiceExplore) g.__torqvoiceExplore = new Map()
-  return g.__torqvoiceExplore
+  if (!g.__abcontrolExplore) g.__abcontrolExplore = new Map()
+  return g.__abcontrolExplore
 }
 /** Opens in flight, so two requests for one snapshot share one download. */
 function opening(): Map<string, Promise<RestorePointSummary>> {
-  if (!g.__torqvoiceExploreOpening) g.__torqvoiceExploreOpening = new Map()
-  return g.__torqvoiceExploreOpening
+  if (!g.__abcontrolExploreOpening) g.__abcontrolExploreOpening = new Map()
+  return g.__abcontrolExploreOpening
 }
 /** The stage each open in flight has reached, for the page to show. */
 function stages(): Map<string, ExploreStage> {
-  if (!g.__torqvoiceExploreStage) g.__torqvoiceExploreStage = new Map()
-  return g.__torqvoiceExploreStage
+  if (!g.__abcontrolExploreStage) g.__abcontrolExploreStage = new Map()
+  return g.__abcontrolExploreStage
 }
 
 /**

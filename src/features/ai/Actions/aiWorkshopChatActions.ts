@@ -53,7 +53,7 @@ function buildSystemPrompt(locale: Locale, hiddenTables: string[]): string {
       ? `\n- These tables are NOT available to this user and must not be queried: ${hiddenTables.join(', ')}. If a question needs them, say that the user's role does not include that data`
       : ''
 
-  return `You are a helpful AI assistant for an automotive workshop management system called TorqVoice. You can query the workshop database using the run_sql_query tool.
+  return `You are a helpful AI assistant for an automotive workshop management system called abcontrol. You can query the workshop database using the run_sql_query tool.
 
 ${DB_SCHEMA}
 

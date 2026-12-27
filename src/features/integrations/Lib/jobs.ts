@@ -30,11 +30,11 @@ const BACKOFF_SECONDS = [60, 300, 1800, 7200, 21_600]
  * The last job in line for each connection with one running. On the process
  * rather than the module: the cron and the server actions each load a copy.
  */
-const g = globalThis as unknown as { __torqvoiceIntegrationTurns?: Map<string, Promise<void>> }
+const g = globalThis as unknown as { __abcontrolIntegrationTurns?: Map<string, Promise<void>> }
 
 function turns(): Map<string, Promise<void>> {
-  if (!g.__torqvoiceIntegrationTurns) g.__torqvoiceIntegrationTurns = new Map()
-  return g.__torqvoiceIntegrationTurns
+  if (!g.__abcontrolIntegrationTurns) g.__abcontrolIntegrationTurns = new Map()
+  return g.__abcontrolIntegrationTurns
 }
 
 function inTurn(connectionId: string, run: () => Promise<void>): Promise<void> {

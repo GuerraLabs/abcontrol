@@ -4,7 +4,7 @@ import { TENANCY_SCHEMA } from './tenancy-schema'
 /**
  * What keeps a restore inside its own workshop.
  *
- * A backup file is data a person uploaded, and on Torqvoice Cloud hundreds
+ * A backup file is data a person uploaded, and on abcontrol Cloud hundreds
  * of workshops share one database. The rows it carries are written with the
  * ids they had, and the foreign keys inside them are read from the file. So
  * before anything is written, two things are checked: no id in the file may
@@ -257,18 +257,18 @@ export async function lookupOwnIds(
 }
 
 /** The server-wide restore lock: one restore at a time, whichever way it was started. */
-const g = globalThis as unknown as { __torqvoiceRestoreLock?: string | null }
+const g = globalThis as unknown as { __abcontrolRestoreLock?: string | null }
 
 export function restoreLockHolder(): string | null {
-  return g.__torqvoiceRestoreLock ?? null
+  return g.__abcontrolRestoreLock ?? null
 }
 
 export function acquireRestoreLock(token: string): boolean {
-  if (g.__torqvoiceRestoreLock) return false
-  g.__torqvoiceRestoreLock = token
+  if (g.__abcontrolRestoreLock) return false
+  g.__abcontrolRestoreLock = token
   return true
 }
 
 export function releaseRestoreLock(token: string): void {
-  if (g.__torqvoiceRestoreLock === token) g.__torqvoiceRestoreLock = null
+  if (g.__abcontrolRestoreLock === token) g.__abcontrolRestoreLock = null
 }

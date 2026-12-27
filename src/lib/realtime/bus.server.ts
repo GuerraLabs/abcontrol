@@ -56,12 +56,12 @@ export type BusMessage =
 type Envelope = BusMessage & { from: string }
 
 const globalForBus = globalThis as unknown as {
-  torqvoiceRealtimeBus?: EventEmitter
-  torqvoiceRealtimeBridge?: Bridge
+  abcontrolRealtimeBus?: EventEmitter
+  abcontrolRealtimeBridge?: Bridge
 }
 
 /** Survives hot reload in development, like the Prisma client does. */
-const emitter = (globalForBus.torqvoiceRealtimeBus ??= new EventEmitter().setMaxListeners(0))
+const emitter = (globalForBus.abcontrolRealtimeBus ??= new EventEmitter().setMaxListeners(0))
 
 /** Runs `handler` for every message, this instance's own included. */
 export function onBusMessage(handler: (message: BusMessage) => void): () => void {
@@ -111,13 +111,13 @@ interface Bridge {
  * same connection sends, so one socket per instance carries both directions.
  */
 function ensureBridge(): Bridge | null {
-  if (globalForBus.torqvoiceRealtimeBridge) return globalForBus.torqvoiceRealtimeBridge
+  if (globalForBus.abcontrolRealtimeBridge) return globalForBus.abcontrolRealtimeBridge
   const url = process.env.DATABASE_URL
   if (!url) return null
   if (process.env.REALTIME_BRIDGE === 'off') return null
 
   const bridge = createBridge(url)
-  globalForBus.torqvoiceRealtimeBridge = bridge
+  globalForBus.abcontrolRealtimeBridge = bridge
   return bridge
 }
 

@@ -98,7 +98,7 @@
     },
     "empty": {
       "title": "Brak zarejestrowanego czasu w tym zakresie",
-      "body": "Technicy rozpoczynają pracę w aplikacji Torqvoice Technicians lub w sekcji Moje aktywne zlecenia na pulpicie. Wpisy pojawiają się tutaj, gdy tylko zegar wystartuje.",
+      "body": "Technicy rozpoczynają pracę w aplikacji abcontrol Technicians lub w sekcji Moje aktywne zlecenia na pulpicie. Wpisy pojawiają się tutaj, gdy tylko zegar wystartuje.",
       "noTechnicians": "Nikt w zespole nie jest jeszcze ustawiony jako technik. Powiąż członków zespołu z technikami w Ustawienia, Zespół.",
       "teamLink": "Otwórz ustawienia zespołu"
     },

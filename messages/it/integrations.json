@@ -14,7 +14,7 @@
     "availableDescription": "Servizi che puoi aggiungere. Ognuno si configura una volta e lavora in background.",
     "allConnected": "Tutti i servizi disponibili sono collegati.",
     "cloudOnly": "Solo cloud",
-    "cloudOnlyHint": "Disponibile su Torqvoice Cloud",
+    "cloudOnlyHint": "Disponibile su abcontrol Cloud",
     "comingSoon": "Prossimamente",
     "comingSoonHint": "Non ancora disponibile",
     "searchPlaceholder": "Cerca integrazioni",
@@ -113,13 +113,13 @@
     "reconnect": "Ricollega",
     "disconnect": "Scollega",
     "disconnectTitle": "Scollegare {name}?",
-    "disconnectDescription": "Torqvoice dimentica l'account e smette di usarlo. Nulla di già inviato a {name} o salvato lì viene toccato.",
-    "disconnectDescriptionCalendar": "Torqvoice dimentica l'account e smette di sincronizzare. Gli ordini di lavoro già inseriti in {name} restano lì. Il tempo occupato mostrato da quel calendario viene rimosso dal calendario di Torqvoice.",
-    "disconnectDescriptionConferencing": "Torqvoice dimentica l'account e smette di creare riunioni. Le riunioni già create restano in {name} e i link sugli ordini di lavoro vengono conservati.",
-    "disconnectDescriptionAccounting": "Torqvoice dimentica l'account e smette di inviare e leggere. Fatture, clienti e pagamenti già in {name} restano lì.",
+    "disconnectDescription": "abcontrol dimentica l'account e smette di usarlo. Nulla di già inviato a {name} o salvato lì viene toccato.",
+    "disconnectDescriptionCalendar": "abcontrol dimentica l'account e smette di sincronizzare. Gli ordini di lavoro già inseriti in {name} restano lì. Il tempo occupato mostrato da quel calendario viene rimosso dal calendario di abcontrol.",
+    "disconnectDescriptionConferencing": "abcontrol dimentica l'account e smette di creare riunioni. Le riunioni già create restano in {name} e i link sugli ordini di lavoro vengono conservati.",
+    "disconnectDescriptionAccounting": "abcontrol dimentica l'account e smette di inviare e leggere. Fatture, clienti e pagamenti già in {name} restano lì.",
     "removeSetup": "Rimuovi",
     "removeSetupTitle": "Rimuovere {name}?",
-    "removeSetupDescription": "Non c'è ancora nulla di collegato. Torqvoice dimentica quanto inserito e {name} torna nell'elenco dei servizi disponibili.",
+    "removeSetupDescription": "Non c'è ancora nulla di collegato. abcontrol dimentica quanto inserito e {name} torna nell'elenco dei servizi disponibili.",
     "removeSetupDone": "{name} rimosso",
     "removeSetupHint": "Non vuoi procedere? Rimuovilo e il servizio torna nell'elenco qui sotto.",
     "disconnected": "Scollegato",
@@ -157,7 +157,7 @@
     "inboundUrl": "URL del webhook in entrata",
     "inboundHintSecret": "Incolla questo URL nelle impostazioni dei messaggi in entrata del provider. Contiene un segreto che identifica la tua officina, quindi tienilo riservato.",
     "inboundHintMeta": "Incolla questo URL come URL di callback nella tua app Meta, con il token di verifica inserito sopra, e iscriviti ai messaggi.",
-    "inboundHintStripe": "Aggiungi questo URL nella dashboard di Stripe: apri Workbench, poi Webhooks, scegli Create an event destination e iscrivilo a checkout.session.completed. Stripe mostra quindi un segreto di firma per l'endpoint; incollalo qui nel campo del segreto di firma, così ogni notifica viene controllata tramite la sua firma. Fino ad allora, Torqvoice conferma ogni notifica chiedendo il checkout a Stripe.",
+    "inboundHintStripe": "Aggiungi questo URL nella dashboard di Stripe: apri Workbench, poi Webhooks, scegli Create an event destination e iscrivilo a checkout.session.completed. Stripe mostra quindi un segreto di firma per l'endpoint; incollalo qui nel campo del segreto di firma, così ogni notifica viene controllata tramite la sua firma. Fino ad allora, abcontrol conferma ogni notifica chiedendo il checkout a Stripe.",
     "inboundHintVipps": "Inserisci questo URL come URL di callback nel portale Vipps MobilePay. Vipps richiede anche condizioni di vendita pubblicate, impostate in Impostazioni, Pagamento.",
     "inboundHintPaypal": "Aggiungi questo URL nella dashboard sviluppatori di PayPal sotto Webhooks, iscritto a PAYMENT.CAPTURE.COMPLETED.",
     "inboundHintPaystack": "Incolla questo URL come Webhook URL nella dashboard di Paystack, in Settings, API Keys & Webhooks. Paystack ne tiene uno per la modalità test e uno per la modalità live, quindi impostalo nella modalità a cui appartiene la tua chiave.",
@@ -186,14 +186,14 @@
     },
     "supersedes": "Collegare {next} scollega {current}. Solo uno può essere attivo alla volta, quindi {current} smette di essere usato appena {next} entra in servizio.",
     "platformHandlesBackupsTitle": "I backup sono già inclusi",
-    "platformHandlesBackups": "Torqvoice esegue già un backup di questa officina ogni ora e conserva i punti di ripristino per 30 giorni. Collega un bucket se vuoi anche una copia tua, leggibile senza Torqvoice.",
+    "platformHandlesBackups": "abcontrol esegue già un backup di questa officina ogni ora e conserva i punti di ripristino per 30 giorni. Collega un bucket se vuoi anche una copia tua, leggibile senza abcontrol.",
     "platformHandlesBackupsLink": "Vedi i tuoi punti di ripristino",
     "batchRetried": "{count, plural, =0 {Niente da riprovare} one {# attività rimessa in coda} other {# attività rimesse in coda}}",
     "advanced": "Avanzate",
     "generate": "Genera",
     "show": "Mostra",
     "hide": "Nascondi",
-    "generatedPasswordWarning": "Conserva una copia di questa password in un posto sicuro, lontano da questo server. Senza di essa nessuno può aprire questi backup, nemmeno Torqvoice.",
+    "generatedPasswordWarning": "Conserva una copia di questa password in un posto sicuro, lontano da questo server. Senza di essa nessuno può aprire questi backup, nemmeno abcontrol.",
     "backup": {
       "title": "Backup",
       "description": "Quando questa destinazione ha ricevuto l'ultimo backup riuscito, quando parte il prossimo e le esecuzioni più recenti.",
@@ -314,7 +314,7 @@
     "exchange": "Il provider ha rifiutato l'accesso. Controlla le credenziali dell'app e riprova.",
     "identify": "Collegato, ma non è stato possibile leggere l'account. Prova a ricollegarlo.",
     "backupRunning": "È già in corso un backup.",
-    "restoreOwnerOnly": "Su Torqvoice Cloud solo il proprietario dell'officina può ripristinare un backup.",
+    "restoreOwnerOnly": "Su abcontrol Cloud solo il proprietario dell'officina può ripristinare un backup.",
     "restoreBusy": "Su questo server è già in corso un backup o un ripristino. Riprova quando è terminato."
   },
   "meeting": {
@@ -329,7 +329,7 @@
   },
   "connectors": {
     "google-calendar": {
-      "description": "Inserisci gli ordini di lavoro pianificati in un Google Calendar, aggiungi un link Google Meet e vedi gli impegni del calendario in Torqvoice.",
+      "description": "Inserisci gli ordini di lavoro pianificati in un Google Calendar, aggiungi un link Google Meet e vedi gli impegni del calendario in abcontrol.",
       "tenantHelp": "Crea un client OAuth in Google Cloud Console (API e servizi → Credenziali), abilita l'API Google Calendar, aggiungi l'URI di reindirizzamento qui sotto e incolla qui l'ID client e il segreto.",
       "fields": {
         "clientId": "ID client",
@@ -341,13 +341,13 @@
         "includeCustomer": "Includi nome e telefono del cliente nell'evento",
         "addConference": "Aggiungi una riunione Google Meet a ogni ordine di lavoro pianificato",
         "addConferenceHelp": "Attivo: ogni ordine di lavoro inviato al calendario riceve una riunione Google Meet, e il link compare sull'ordine. Spento: aggiungi una riunione Google Meet a un singolo ordine dalla sua pagina. In entrambi i casi il cliente riceve il link solo quando lo invii.",
-        "pullEnabled": "Mostra gli impegni di questo calendario nel calendario di Torqvoice",
+        "pullEnabled": "Mostra gli impegni di questo calendario nel calendario di abcontrol",
         "pullEnabledHelp": "Sola lettura. Aggiornato ogni 15 minuti, da una settimana indietro a due mesi avanti."
       }
     },
     "microsoft-365": {
       "name": "Calendario Microsoft 365",
-      "description": "Inserisci gli ordini di lavoro pianificati in un calendario Outlook, aggiungi un link Microsoft Teams e vedi gli impegni del calendario in Torqvoice.",
+      "description": "Inserisci gli ordini di lavoro pianificati in un calendario Outlook, aggiungi un link Microsoft Teams e vedi gli impegni del calendario in abcontrol.",
       "tenantHelp": "Registra un'applicazione in Microsoft Entra (Registrazioni app), consenti gli account personali e aziendali, aggiungi l'URI di reindirizzamento qui sotto come piattaforma Web, crea un segreto client e incolla entrambi qui.",
       "fields": {
         "clientId": "ID applicazione (client)",
@@ -359,7 +359,7 @@
         "includeCustomer": "Includi nome e telefono del cliente nell'evento",
         "addConference": "Aggiungi una riunione Microsoft Teams a ogni ordine di lavoro pianificato",
         "addConferenceHelp": "Attivo: ogni ordine di lavoro inviato al calendario riceve una riunione Microsoft Teams, e il link compare sull'ordine. Spento: aggiungi una riunione Microsoft Teams a un singolo ordine dalla sua pagina. In entrambi i casi il cliente riceve il link solo quando lo invii.",
-        "pullEnabled": "Mostra gli impegni di questo calendario nel calendario di Torqvoice",
+        "pullEnabled": "Mostra gli impegni di questo calendario nel calendario di abcontrol",
         "pullEnabledHelp": "Sola lettura. Aggiornato ogni 15 minuti, da una settimana indietro a due mesi avanti."
       }
     },
@@ -659,7 +659,7 @@
       "description": "Descrizioni di servizio, riepiloghi dello storico, lettura di documenti e assistente, forniti da qualsiasi server che parli l'API chat di OpenAI: Ollama, Open WebUI, LocalAI, vLLM, LM Studio, LiteLLM e simili. I tuoi dati restano sul tuo hardware.",
       "fields": {
         "baseUrl": "URL di base",
-        "baseUrlHelp": "Dove inizia l'API in stile OpenAI del server, percorso incluso: /v1 per Ollama, vLLM, LocalAI e LM Studio, /api per Open WebUI. Torqvoice vi aggiunge /models e /chat/completions.",
+        "baseUrlHelp": "Dove inizia l'API in stile OpenAI del server, percorso incluso: /v1 per Ollama, vLLM, LocalAI e LM Studio, /api per Open WebUI. abcontrol vi aggiunge /models e /chat/completions.",
         "apiKey": "Chiave API",
         "apiKeyHelp": "Solo se il server la richiede. Ollama e vLLM di solito funzionano senza chiave; Open WebUI ne rilascia una in Impostazioni, Account."
       },
@@ -669,13 +669,13 @@
       }
     },
     "stripe": {
-      "description": "Pagamenti con carta dal link della fattura, sul tuo account Stripe. Il cliente paga, Stripe avvisa Torqvoice e la fattura si segna pagata da sola.",
+      "description": "Pagamenti con carta dal link della fattura, sul tuo account Stripe. Il cliente paga, Stripe avvisa abcontrol e la fattura si segna pagata da sola.",
       "fields": {
         "secretKey": "Chiave segreta",
         "secretKeyHelp": "Dalla dashboard di Stripe sotto Developers, API keys. Le chiavi di test non elaborano nulla di reale, quindi prova prima un pagamento con quelle e passa poi alle chiavi live.",
         "publishableKey": "Chiave pubblicabile",
         "webhookSecret": "Segreto di firma del webhook",
-        "webhookSecretHelp": "Facoltativo, e si può aggiungere dopo la connessione. Stripe lo mostra sotto Reveal secret una volta aggiunto l'URL di notifica di questa pagina come endpoint. Con esso, ogni notifica viene verificata tramite la firma; senza, Torqvoice chiede il checkout a Stripe prima di registrare un pagamento."
+        "webhookSecretHelp": "Facoltativo, e si può aggiungere dopo la connessione. Stripe lo mostra sotto Reveal secret una volta aggiunto l'URL di notifica di questa pagina come endpoint. Con esso, ogni notifica viene verificata tramite la firma; senza, abcontrol chiede il checkout a Stripe prima di registrare un pagamento."
       },
       "settings": {
         "enabled": "Offri nei link delle fatture",
@@ -750,24 +750,24 @@
         "partsItemIdHelp": "Lascia vuoto e la prima volta verrà creato un articolo chiamato Parts sotto il tuo conto ricavi.",
         "taxAmounts": "Importi delle imposte",
         "taxAmountsHelp": "Come fatturato invia l'imposta esattamente come compare sulla fattura ricevuta dal cliente, così i due sistemi coincidono al centesimo. Calcolato da QuickBooks lascia che QuickBooks applichi l'aliquota del codice imposta, o l'indirizzo del cliente negli USA, e il registro segnala i totali diversi.",
-        "taxAmountsBilled": "Come fatturato in Torqvoice",
+        "taxAmountsBilled": "Come fatturato in abcontrol",
         "taxAmountsQuickbooks": "Calcolato da QuickBooks",
         "taxCodeId": "Codice imposta per le fatture imponibili",
-        "taxCodeIdHelp": "QuickBooks registra l'imposta sotto un codice imposta. Torqvoice sceglie il codice con l'aliquota di ogni fattura; questo viene usato quando nessuno corrisponde. Un'azienda statunitense usa TAX se non scegli un altro codice.",
+        "taxCodeIdHelp": "QuickBooks registra l'imposta sotto un codice imposta. abcontrol sceglie il codice con l'aliquota di ogni fattura; questo viene usato quando nessuno corrisponde. Un'azienda statunitense usa TAX se non scegli un altro codice.",
         "zeroTaxCodeId": "Codice imposta per le fatture senza imposta",
         "zeroTaxCodeIdHelp": "Usato quando la fattura non ha imposta o il cliente è esente. Un'azienda statunitense usa NON se non scegli un altro codice.",
         "pushPayments": "Registra i pagamenti in QuickBooks",
         "depositAccountId": "Deposita i pagamenti su",
         "depositAccountIdHelp": "Lascia vuoto per usare Undeposited Funds.",
         "manualPaidAsPayment": "Registrare un pagamento quando una fattura viene segnata come pagata a mano",
-        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in Torqvoice senza registrazione di pagamento riceve in QuickBooks un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
+        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in abcontrol senza registrazione di pagamento riceve in QuickBooks un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
         "pullPayments": "Riporta i pagamenti registrati in QuickBooks",
-        "pullPaymentsHelp": "Ogni 30 minuti. Un pagamento ricevuto in QuickBooks su una fattura di Torqvoice viene registrato qui sulla fattura."
+        "pullPaymentsHelp": "Ogni 30 minuti. Un pagamento ricevuto in QuickBooks su una fattura di abcontrol viene registrato qui sulla fattura."
       }
     },
     "xero": {
       "description": "Invia le fatture emesse, i loro clienti e i loro pagamenti a Xero e riporta i pagamenti registrati lì.",
-      "tenantHelp": "Crea una Web app su developer.xero.com in My Apps. Nella sua pagina Configuration copia l'ID client, genera un segreto client e aggiungi l'URI di reindirizzamento qui sotto. Perché i pagamenti registrati in Xero arrivino subito, apri la pagina Webhooks dell'app, inserisci come URL il tuo indirizzo Torqvoice seguito da /api/webhooks/xero, spunta Invoices e Payments e inserisci la chiave del webhook qui sotto.",
+      "tenantHelp": "Crea una Web app su developer.xero.com in My Apps. Nella sua pagina Configuration copia l'ID client, genera un segreto client e aggiungi l'URI di reindirizzamento qui sotto. Perché i pagamenti registrati in Xero arrivino subito, apri la pagina Webhooks dell'app, inserisci come URL il tuo indirizzo abcontrol seguito da /api/webhooks/xero, spunta Invoices e Payments e inserisci la chiave del webhook qui sotto.",
       "fields": {
         "clientId": "ID client",
         "clientSecret": "Segreto client",
@@ -788,14 +788,14 @@
         "invoiceStatusSubmitted": "In attesa di approvazione",
         "invoiceStatusDraft": "Bozza",
         "invoiceNumbers": "Numeri di fattura",
-        "invoiceNumbersHelp": "Mantieni il numero Torqvoice così i due sistemi coincidono, oppure lascia che Xero numeri la fattura con la propria sequenza. Con la numerazione di Xero, scegli il numero di fattura Torqvoice come riferimento per ritrovare ogni fattura.",
-        "invoiceNumbersTorqvoice": "Usa il numero Torqvoice",
+        "invoiceNumbersHelp": "Mantieni il numero abcontrol così i due sistemi coincidono, oppure lascia che Xero numeri la fattura con la propria sequenza. Con la numerazione di Xero, scegli il numero di fattura abcontrol come riferimento per ritrovare ogni fattura.",
+        "invoiceNumbersAbcontrol": "Usa il numero abcontrol",
         "invoiceNumbersXero": "Lascia la numerazione a Xero",
         "reference": "Riferimento",
         "referenceHelp": "Cosa va nel campo Riferimento (Reference) della fattura in Xero, che compare sulla fattura e negli elenchi e nelle ricerche di Xero.",
         "referenceVehicle": "Veicolo e targa",
         "referenceTitle": "Titolo del lavoro",
-        "referenceInvoiceNumber": "Numero di fattura Torqvoice",
+        "referenceInvoiceNumber": "Numero di fattura abcontrol",
         "referenceCustomerReference": "Riferimento / n. ordine dall'ordine di lavoro (veicolo e targa se manca)",
         "referenceNone": "Niente",
         "includeVehicle": "Indicare il veicolo sulla fattura",
@@ -824,10 +824,10 @@
         "matchItemsByPartNumberHelp": "Un ricambio il cui numero è anche il codice di un articolo in Xero viene venduto come quell'articolo, così la giacenza gestita in Xero diminuisce. Xero rifiuta la fattura quando un articolo a magazzino non ha giacenza sufficiente.",
         "taxAmounts": "Importi delle imposte",
         "taxAmountsHelp": "Come fatturato invia l'imposta di ogni riga esattamente come compare sulla fattura ricevuta dal cliente, così i due sistemi coincidono al centesimo. Calcolato da Xero lascia che Xero applichi la percentuale dell'aliquota di ogni riga, e il registro segnala i totali diversi.",
-        "taxAmountsBilled": "Come fatturato in Torqvoice",
+        "taxAmountsBilled": "Come fatturato in abcontrol",
         "taxAmountsXero": "Calcolato da Xero",
         "taxType": "Aliquota per le righe imponibili",
-        "taxTypeHelp": "Torqvoice sceglie l'aliquota Xero la cui percentuale corrisponde a ogni fattura, come GST on Income. Scegline una qui per usare sempre quella.",
+        "taxTypeHelp": "abcontrol sceglie l'aliquota Xero la cui percentuale corrisponde a ogni fattura, come GST on Income. Scegline una qui per usare sempre quella.",
         "zeroTaxType": "Aliquota per le righe senza imposta",
         "zeroTaxTypeHelp": "Usata per le righe senza imposta e per i clienti esenti. Lascia vuoto per usare GST Free Income, Zero Rated o No GST, a seconda di quale ha l'organizzazione.",
         "tracking1": "Opzione di tracking",
@@ -835,11 +835,11 @@
         "tracking2": "Seconda opzione di tracking",
         "tracking2Help": "Un'opzione dell'altra categoria di tracking, se l'organizzazione ne ha due.",
         "sendFromXero": "Invia la fattura al cliente via email da Xero",
-        "sendFromXeroHelp": "Xero invia la propria copia della fattura all'email del cliente, con le opzioni di pagamento online configurate in Xero. Disattiva questa opzione se Torqvoice invia già la fattura, così il cliente non la riceve due volte.",
+        "sendFromXeroHelp": "Xero invia la propria copia della fattura all'email del cliente, con le opzioni di pagamento online configurate in Xero. Disattiva questa opzione se abcontrol invia già la fattura, così il cliente non la riceve due volte.",
         "markAsSent": "Segna le fatture come inviate in Xero",
-        "markAsSentHelp": "Torqvoice consegna la fattura, quindi Xero la mostra come inviata invece di attendere che qualcuno la invii da lì. Vale per le fatture approvate.",
+        "markAsSentHelp": "abcontrol consegna la fattura, quindi Xero la mostra come inviata invece di attendere che qualcuno la invii da lì. Vale per le fatture approvate.",
         "attachPdf": "Allega il PDF della fattura",
-        "attachPdfHelp": "La fattura che il cliente ha ricevuto da Torqvoice viene allegata alla fattura in Xero.",
+        "attachPdfHelp": "La fattura che il cliente ha ricevuto da abcontrol viene allegata alla fattura in Xero.",
         "updateContacts": "Mantieni aggiornati i dati dei clienti in Xero",
         "updateContactsHelp": "Una modifica qui a nome, email, telefono, indirizzo o partita IVA di un cliente viene copiata nel suo contatto in Xero. Disattivato, i contatti vengono solo creati e poi lasciati come li tiene il contabile.",
         "sameEmail": "Clienti con la stessa email",
@@ -850,7 +850,7 @@
         "voidOnDeleteHelp": "Una fattura con pagamenti in Xero non viene mai annullata; il registro indica che è stata lasciata invariata.",
         "pushPayments": "Registra i pagamenti in Xero",
         "paymentAccount": "Deposita i pagamenti su",
-        "paymentAccountHelp": "Il conto bancario in Xero su cui finiscono i pagamenti registrati in Torqvoice. Lascia vuoto per usare il primo conto bancario.",
+        "paymentAccountHelp": "Il conto bancario in Xero su cui finiscono i pagamenti registrati in abcontrol. Lascia vuoto per usare il primo conto bancario.",
         "cashAccount": "Pagamenti in contanti su",
         "cardAccount": "Pagamenti con carta su",
         "transferAccount": "Bonifici su",
@@ -858,9 +858,9 @@
         "methodAccountHelp": "Lascia vuoto per usare il conto qui sopra.",
         "onlineAccountHelp": "Pagamenti incassati tramite Stripe, PayPal, Vipps e le altre integrazioni di pagamento, spesso su un conto transitorio. Lascia vuoto per usare il conto qui sopra.",
         "manualPaidAsPayment": "Registrare un pagamento quando una fattura viene segnata come pagata a mano",
-        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in Torqvoice senza registrazione di pagamento riceve in Xero un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
+        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in abcontrol senza registrazione di pagamento riceve in Xero un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
         "pullPayments": "Riporta i pagamenti registrati in Xero",
-        "pullPaymentsHelp": "Un pagamento registrato in Xero su una fattura di Torqvoice viene registrato qui sulla fattura: subito se il webhook è configurato, altrimenti entro 30 minuti."
+        "pullPaymentsHelp": "Un pagamento registrato in Xero su una fattura di abcontrol viene registrato qui sulla fattura: subito se il webhook è configurato, altrimenti entro 30 minuti."
       }
     },
     "zoho-books": {
@@ -883,14 +883,14 @@
         "invoiceStatusSent": "Inviata",
         "invoiceStatusDraft": "Bozza",
         "invoiceNumbers": "Numeri di fattura",
-        "invoiceNumbersHelp": "Mantieni il numero Torqvoice così i due sistemi coincidono, oppure lascia che Zoho Books numeri la fattura con la propria sequenza. Con la numerazione di Zoho, scegli il numero di fattura Torqvoice come riferimento per ritrovare ogni fattura.",
-        "invoiceNumbersTorqvoice": "Usa il numero Torqvoice",
+        "invoiceNumbersHelp": "Mantieni il numero abcontrol così i due sistemi coincidono, oppure lascia che Zoho Books numeri la fattura con la propria sequenza. Con la numerazione di Zoho, scegli il numero di fattura abcontrol come riferimento per ritrovare ogni fattura.",
+        "invoiceNumbersAbcontrol": "Usa il numero abcontrol",
         "invoiceNumbersZoho": "Lascia la numerazione a Zoho Books",
         "reference": "Riferimento",
         "referenceHelp": "Cosa va nel campo Reference# della fattura in Zoho Books, che compare sulla fattura e negli elenchi e nelle ricerche di Zoho.",
         "referenceVehicle": "Veicolo e targa",
         "referenceTitle": "Titolo del lavoro",
-        "referenceInvoiceNumber": "Numero di fattura Torqvoice",
+        "referenceInvoiceNumber": "Numero di fattura abcontrol",
         "referenceCustomerReference": "Riferimento / n. ordine dall'ordine di lavoro (veicolo e targa se manca)",
         "referenceNone": "Niente",
         "includeVehicle": "Indicare il veicolo sulla fattura",
@@ -921,15 +921,15 @@
         "matchItemsByPartNumber": "Abbina i ricambi agli articoli Zoho tramite numero ricambio",
         "matchItemsByPartNumberHelp": "Un ricambio il cui numero è anche lo SKU di un articolo in Zoho Books viene venduto come quell'articolo, così la giacenza gestita in Zoho diminuisce. Perché trovi qualcosa, attiva gli SKU in Settings, Items in Zoho Books.",
         "taxId": "Imposta per le righe imponibili",
-        "taxIdHelp": "Torqvoice sceglie l'imposta di Zoho Books la cui percentuale corrisponde a ogni fattura. Scegline una qui per quando più imposte hanno la stessa percentuale, o nessuna corrisponde.",
+        "taxIdHelp": "abcontrol sceglie l'imposta di Zoho Books la cui percentuale corrisponde a ogni fattura. Scegline una qui per quando più imposte hanno la stessa percentuale, o nessuna corrisponde.",
         "zeroTaxId": "Imposta per le righe senza imposta",
         "zeroTaxIdHelp": "Usata per le righe senza imposta e per i clienti esenti, quando l'organizzazione ha un'imposta allo 0% per loro. Lascia vuoto per inviare quelle righe senza imposta.",
         "roundingAdjustment": "Fai coincidere il totale al centesimo",
         "roundingAdjustmentHelp": "Zoho Books calcola l'imposta da solo. Quando il suo totale si scosta di un centesimo o due dalla fattura ricevuta dal cliente, la differenza viene inserita come arrotondamento di Zoho, così i due sistemi coincidono. Disattivato, il registro segnala quando differiscono.",
         "sendFromZoho": "Invia la fattura al cliente via email da Zoho Books",
-        "sendFromZohoHelp": "Zoho Books invia la propria copia della fattura all'email del cliente, con le opzioni di pagamento online configurate in Zoho. Disattiva questa opzione se Torqvoice invia già la fattura, così il cliente non la riceve due volte.",
+        "sendFromZohoHelp": "Zoho Books invia la propria copia della fattura all'email del cliente, con le opzioni di pagamento online configurate in Zoho. Disattiva questa opzione se abcontrol invia già la fattura, così il cliente non la riceve due volte.",
         "attachPdf": "Allega il PDF della fattura",
-        "attachPdfHelp": "La fattura che il cliente ha ricevuto da Torqvoice viene allegata alla fattura in Zoho Books e sostituita quando cambia.",
+        "attachPdfHelp": "La fattura che il cliente ha ricevuto da abcontrol viene allegata alla fattura in Zoho Books e sostituita quando cambia.",
         "updateContacts": "Mantieni aggiornati i dati dei clienti in Zoho Books",
         "updateContactsHelp": "Una modifica qui a nome, email, telefono o indirizzo di un cliente viene copiata nel suo contatto in Zoho Books. Disattivato, i contatti vengono solo creati e poi lasciati come li tiene il contabile.",
         "sameEmail": "Clienti con la stessa email",
@@ -940,7 +940,7 @@
         "voidOnDeleteHelp": "Una bozza viene eliminata e una fattura inviata viene annullata. Una fattura con pagamenti in Zoho Books non viene mai toccata; il registro indica che è stata lasciata invariata.",
         "pushPayments": "Registra i pagamenti in Zoho Books",
         "paymentAccount": "Deposita su",
-        "paymentAccountHelp": "Il conto in Zoho Books su cui vengono depositati i pagamenti registrati in Torqvoice. Lascia vuoto per usare Undeposited Funds.",
+        "paymentAccountHelp": "Il conto in Zoho Books su cui vengono depositati i pagamenti registrati in abcontrol. Lascia vuoto per usare Undeposited Funds.",
         "cashAccount": "Pagamenti in contanti su",
         "cardAccount": "Pagamenti con carta su",
         "transferAccount": "Bonifici su",
@@ -948,9 +948,9 @@
         "methodAccountHelp": "Lascia vuoto per usare il conto qui sopra.",
         "onlineAccountHelp": "Pagamenti incassati tramite Stripe, PayPal, Vipps, Paystack e le altre integrazioni di pagamento, spesso su un conto transitorio. Lascia vuoto per usare il conto qui sopra.",
         "manualPaidAsPayment": "Registrare un pagamento quando una fattura viene segnata come pagata a mano",
-        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in Torqvoice senza registrazione di pagamento riceve in Zoho Books un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
+        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in abcontrol senza registrazione di pagamento riceve in Zoho Books un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
         "pullPayments": "Riporta i pagamenti registrati in Zoho Books",
-        "pullPaymentsHelp": "Un pagamento registrato in Zoho Books su una fattura di Torqvoice viene registrato qui sulla fattura entro 30 minuti, e uno eliminato lì viene rimosso qui."
+        "pullPaymentsHelp": "Un pagamento registrato in Zoho Books su una fattura di abcontrol viene registrato qui sulla fattura entro 30 minuti, e uno eliminato lì viene rimosso qui."
       }
     },
     "fiken": {
@@ -969,7 +969,7 @@
         "startDate": "Solo fatture con data a partire dal",
         "startDateHelp": "Lascia vuoto per inviare ogni fattura emessa. Usa la data in cui la contabilità è passata a Fiken, così le fatture più vecchie non vengono registrate due volte.",
         "attachPdf": "Allega il PDF della fattura",
-        "attachPdfHelp": "Una fattura entra in Fiken come vendita (Annet salg) con il suo numero Torqvoice. Con questa opzione attiva, il PDF ricevuto dal cliente viene archiviato sulla vendita come giustificativo.",
+        "attachPdfHelp": "Una fattura entra in Fiken come vendita (Annet salg) con il suo numero abcontrol. Con questa opzione attiva, il PDF ricevuto dal cliente viene archiviato sulla vendita come giustificativo.",
         "customerReferenceInText": "Inserisci il riferimento cliente / n. ordine nel testo della vendita",
         "customerReferenceInTextHelp": "Una vendita in Fiken non ha un campo per il riferimento, quindi il Riferimento / n. ordine dell'ordine di lavoro viene messo davanti alla prima riga come Deres ref. Fiken non può modificare una vendita già registrata: un riferimento aggiunto dopo la trasmissione della fattura non viene inviato.",
         "laborAccount": "Conto ricavi per la manodopera",
@@ -989,16 +989,16 @@
         "paymentAccount": "Deposita i pagamenti su",
         "paymentAccountHelp": "Lascia vuoto per usare il primo conto bancario dell'azienda.",
         "manualPaidAsPayment": "Registrare un pagamento quando una fattura viene segnata come pagata a mano",
-        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in Torqvoice senza registrazione di pagamento riceve in Fiken un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
+        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in abcontrol senza registrazione di pagamento riceve in Fiken un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
         "pullPayments": "Riporta i pagamenti registrati in Fiken",
-        "pullPaymentsHelp": "Ogni 30 minuti. Un pagamento ricevuto in Fiken su una fattura di Torqvoice viene registrato qui sulla fattura."
+        "pullPaymentsHelp": "Ogni 30 minuti. Un pagamento ricevuto in Fiken su una fattura di abcontrol viene registrato qui sulla fattura."
       }
     },
     "tripletex": {
       "description": "Invia le fatture emesse, i loro clienti e i loro pagamenti a Tripletex e riporta i pagamenti registrati lì.",
       "fields": {
         "apiToken": "Chiave Tripletex",
-        "apiTokenHelpEmployee": "Crea una chiave utente in Tripletex: apri la persona in «Lønn > Ansatte» (oppure «Kunde > Kontakter»), vai alla scheda «API-tilgang» e scegli «Ny nøkkel». Seleziona Torqvoice in «Applikasjon» (oppure scegli «Tilpasset oppsett» e scrivi Torqvoice come «Applikasjonsnavn»), compila «Gi nøkkelen et navn» e scegli «Opprett nøkkel». Incolla qui la chiave; Tripletex la mostra una sola volta.",
+        "apiTokenHelpEmployee": "Crea una chiave utente in Tripletex: apri la persona in «Lønn > Ansatte» (oppure «Kunde > Kontakter»), vai alla scheda «API-tilgang» e scegli «Ny nøkkel». Seleziona abcontrol in «Applikasjon» (oppure scegli «Tilpasset oppsett» e scrivi abcontrol come «Applikasjonsnavn»), compila «Gi nøkkelen et navn» e scegli «Opprett nøkkel». Incolla qui la chiave; Tripletex la mostra una sola volta.",
         "apiTokenHelpCompany": "Crea una chiave API in Tripletex in «Selskap > API-nøkler» con «Opprett nøkkel» (può farlo un amministratore utenti; il modulo aggiuntivo «Integrasjoner» deve essere attivo). Lascia vuota la data di scadenza, altrimenti il collegamento si interrompe quel giorno. Incolla qui la chiave; Tripletex la mostra una sola volta."
       },
       "settings": {
@@ -1010,14 +1010,14 @@
         "startDate": "Solo fatture con data a partire dal",
         "startDateHelp": "Lascia vuoto per inviare ogni fattura emessa. Usa la data in cui la contabilità è passata a Tripletex, così le fatture più vecchie non vengono registrate due volte.",
         "invoiceNumbers": "Numeri di fattura",
-        "invoiceNumbersHelp": "Tripletex accetta il numero Torqvoice solo se è un numero intero, come 20261043. Un numero con lettere o un trattino, come 2026-1043, non viene inviato: cambia il Formato numero fattura in Impostazioni, Layout fattura, Generale, oppure lascia la numerazione a Tripletex e tieni il numero Torqvoice nel commento della fattura. Tripletex numera le proprie note di credito a partire da 1, quindi un formato lungo come '{year}' le tiene distinte dai numeri di fattura.",
-        "invoiceNumbersTorqvoice": "Usa il numero Torqvoice",
+        "invoiceNumbersHelp": "Tripletex accetta il numero abcontrol solo se è un numero intero, come 20261043. Un numero con lettere o un trattino, come 2026-1043, non viene inviato: cambia il Formato numero fattura in Impostazioni, Layout fattura, Generale, oppure lascia la numerazione a Tripletex e tieni il numero abcontrol nel commento della fattura. Tripletex numera le proprie note di credito a partire da 1, quindi un formato lungo come '{year}' le tiene distinte dai numeri di fattura.",
+        "invoiceNumbersAbcontrol": "Usa il numero abcontrol",
         "invoiceNumbersTripletex": "Lascia la numerazione a Tripletex",
         "reference": "Riferimento",
         "referenceHelp": "Cosa va nel campo Riferimento (Reference) dell'ordine in Tripletex, che compare sulla fattura lì.",
         "referenceVehicle": "Veicolo e targa",
         "referenceTitle": "Titolo del lavoro",
-        "referenceInvoiceNumber": "Numero di fattura Torqvoice",
+        "referenceInvoiceNumber": "Numero di fattura abcontrol",
         "referenceCustomerReference": "Riferimento / n. ordine dall'ordine di lavoro (veicolo e targa se manca)",
         "referenceNone": "Niente",
         "includeVehicle": "Indicare il veicolo sulla fattura",
@@ -1037,14 +1037,14 @@
         "department": "Reparto",
         "departmentHelp": "Facoltativo. Ogni fattura viene registrata su questo reparto in Tripletex, per report per sede o team.",
         "attachPdf": "Allega il PDF della fattura",
-        "attachPdfHelp": "Il PDF ricevuto dal cliente da Torqvoice viene archiviato sul giustificativo della fattura in Tripletex.",
+        "attachPdfHelp": "Il PDF ricevuto dal cliente da abcontrol viene archiviato sul giustificativo della fattura in Tripletex.",
         "updateContacts": "Mantieni aggiornati i dati dei clienti in Tripletex",
         "updateContactsHelp": "Una modifica qui a nome, email, telefono o numero di organizzazione di un cliente viene copiata in Tripletex. Disattivato, i clienti vengono solo creati e poi lasciati come li tiene il contabile.",
         "creditOnDelete": "Emetti una nota di credito sulla fattura Tripletex quando il lavoro viene eliminato qui",
         "creditOnDeleteHelp": "Una fattura con pagamenti in Tripletex non riceve mai una nota di credito; il registro indica che è stata lasciata invariata.",
         "pushPayments": "Registra i pagamenti in Tripletex",
         "paymentType": "Tipo di pagamento",
-        "paymentTypeHelp": "I pagamenti registrati in Torqvoice vengono registrati in Tripletex con questo tipo di pagamento, che decide il conto su cui vanno i soldi. Lascia vuoto per usare il primo tipo di pagamento lì.",
+        "paymentTypeHelp": "I pagamenti registrati in abcontrol vengono registrati in Tripletex con questo tipo di pagamento, che decide il conto su cui vanno i soldi. Lascia vuoto per usare il primo tipo di pagamento lì.",
         "cashPaymentType": "Tipo di pagamento per i contanti",
         "cardPaymentType": "Tipo di pagamento per le carte",
         "transferPaymentType": "Tipo di pagamento per i bonifici",
@@ -1052,13 +1052,13 @@
         "methodPaymentTypeHelp": "Lascia vuoto per usare il tipo di pagamento qui sopra.",
         "onlinePaymentTypeHelp": "Pagamenti incassati tramite Stripe, PayPal, Vipps e le altre integrazioni di pagamento, spesso su un conto transitorio. Lascia vuoto per usare il tipo di pagamento qui sopra.",
         "manualPaidAsPayment": "Registrare un pagamento quando una fattura viene segnata come pagata a mano",
-        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in Torqvoice senza registrazione di pagamento riceve in Tripletex un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
+        "manualPaidAsPaymentHelp": "Una fattura segnata come pagata in abcontrol senza registrazione di pagamento riceve in Tripletex un pagamento per quanto risulta ancora dovuto lì. Disattivato, resta aperta lì finché non viene registrato un pagamento.",
         "pullPayments": "Riporta i pagamenti registrati in Tripletex",
-        "pullPaymentsHelp": "Ogni 30 minuti. Un pagamento registrato in Tripletex su una fattura di Torqvoice viene registrato qui sulla fattura, e uno stornato lì viene di nuovo rimosso."
+        "pullPaymentsHelp": "Ogni 30 minuti. Un pagamento registrato in Tripletex su una fattura di abcontrol viene registrato qui sulla fattura, e uno stornato lì viene di nuovo rimosso."
       }
     },
     "billit": {
-      "description": "Invia fatture e note di credito come fatture elettroniche tramite Peppol (EHF in Norvegia) con il tuo account Billit. Torqvoice crea ogni fattura elettronica e verifica che l'acquirente possa riceverla, e Billit la consegna nel sistema contabile dell'acquirente. Billit controlla ogni documento secondo le regole Peppol prima dell'invio e addebita al tuo account ciò che invii.",
+      "description": "Invia fatture e note di credito come fatture elettroniche tramite Peppol (EHF in Norvegia) con il tuo account Billit. abcontrol crea ogni fattura elettronica e verifica che l'acquirente possa riceverla, e Billit la consegna nel sistema contabile dell'acquirente. Billit controlla ogni documento secondo le regole Peppol prima dell'invio e addebita al tuo account ciò che invii.",
       "fields": {
         "apiKey": "Chiave API",
         "apiKeyHelp": "Copia la chiave API dal tuo account Billit (my.billit.be). Un account sandbox (my.sandbox.billit.be) ha una chiave propria.",
@@ -1124,7 +1124,7 @@
         "apiKey": "Chiave API",
         "apiKeyHelp": "Una chiave OpenAI da platform.openai.com, in API keys; OpenAI fattura l'uso al minuto. Per un tuo server, solo se la richiede.",
         "baseUrl": "Indirizzo del server",
-        "baseUrlHelp": "Lascia vuoto per usare OpenAI. Per un tuo server (un Whisper locale, LocalAI, Groq), il punto in cui inizia la sua API in stile OpenAI, percorso incluso, ad esempio /v1. Torqvoice vi aggiunge /audio/transcriptions."
+        "baseUrlHelp": "Lascia vuoto per usare OpenAI. Per un tuo server (un Whisper locale, LocalAI, Groq), il punto in cui inizia la sua API in stile OpenAI, percorso incluso, ad esempio /v1. abcontrol vi aggiunge /audio/transcriptions."
       },
       "settings": {
         "model": "Modello",
@@ -1140,10 +1140,10 @@
       "description": "Backup cifrati di questa officina in un bucket di tua proprietà su Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Hetzner Object Storage o qualsiasi altro storage compatibile S3, con la frequenza che scegli. Dopo la prima esecuzione viene caricato solo ciò che è cambiato, quindi i backup orari restano economici.",
       "fields": {
         "accessKeyId": "ID chiave di accesso",
-        "accessKeyIdHelp": "Una chiave del tuo fornitore di archiviazione con il permesso di elencare, leggere, scrivere ed eliminare gli oggetti nel bucket. Crea una chiave solo per Torqvoice, così puoi revocarla separatamente.",
+        "accessKeyIdHelp": "Una chiave del tuo fornitore di archiviazione con il permesso di elencare, leggere, scrivere ed eliminare gli oggetti nel bucket. Crea una chiave solo per abcontrol, così puoi revocarla separatamente.",
         "secretAccessKey": "Chiave di accesso segreta",
         "password": "Password dei backup",
-        "passwordHelp": "Ogni backup è cifrato con questa password. Inventane una o premi Genera, e conservane una copia lontano da questo server: senza di essa nessuno può aprire questi backup, nemmeno Torqvoice. Per ricollegare uno spazio che contiene già backup di Torqvoice, inserisci la password con cui sono stati creati.",
+        "passwordHelp": "Ogni backup è cifrato con questa password. Inventane una o premi Genera, e conservane una copia lontano da questo server: senza di essa nessuno può aprire questi backup, nemmeno abcontrol. Per ricollegare uno spazio che contiene già backup di abcontrol, inserisci la password con cui sono stati creati.",
         "endpoint": "Endpoint personalizzato",
         "endpointHelp": "Solo per l'opzione Altro storage compatibile S3: l'indirizzo S3 del tuo storage, ad esempio un server MinIO, come nome host con la porta se serve."
       },
@@ -1182,7 +1182,7 @@
         "monthDay": "Giorno del mese",
         "monthDayLast": "Ultimo giorno",
         "contents": "Contenuto",
-        "contentsHelp": "Le chiavi segrete sono quelle che questa officina ha inserito in Torqvoice: chiavi di pagamento, IA e webhook. In ogni caso, ogni backup è cifrato con la password dei backup. Un backup contiene i dati dell'officina e, se lo scegli, i suoi file. Account utente e password non ne fanno parte: su un nuovo server accedi, inviti il team e ripristini i dati in quell'officina.",
+        "contentsHelp": "Le chiavi segrete sono quelle che questa officina ha inserito in abcontrol: chiavi di pagamento, IA e webhook. In ogni caso, ogni backup è cifrato con la password dei backup. Un backup contiene i dati dell'officina e, se lo scegli, i suoi file. Account utente e password non ne fanno parte: su un nuovo server accedi, inviti il team e ripristini i dati in quell'officina.",
         "contentsData": "Solo dati",
         "contentsDataAndSecrets": "Dati e chiavi segrete",
         "includeFiles": "Includi foto e file",
@@ -1200,7 +1200,7 @@
       "description": "Backup cifrati di questa officina in una cartella su questo server: il volume dei backup nel file compose, o un'unità di rete montata lì. Una copia sullo stesso disco del database non è sicura da sola; abbinala a uno spazio di archiviazione altrove.",
       "fields": {
         "password": "Password dei backup",
-        "passwordHelp": "Ogni backup è cifrato con questa password. Inventane una o premi Genera, e conservane una copia lontano da questo server: senza di essa nessuno può aprire questi backup, nemmeno Torqvoice. Per ricollegare uno spazio che contiene già backup di Torqvoice, inserisci la password con cui sono stati creati."
+        "passwordHelp": "Ogni backup è cifrato con questa password. Inventane una o premi Genera, e conservane una copia lontano da questo server: senza di essa nessuno può aprire questi backup, nemmeno abcontrol. Per ricollegare uno spazio che contiene già backup di abcontrol, inserisci la password con cui sono stati creati."
       },
       "settings": {
         "folder": "Cartella",
@@ -1224,7 +1224,7 @@
         "monthDay": "Giorno del mese",
         "monthDayLast": "Ultimo giorno",
         "contents": "Contenuto",
-        "contentsHelp": "Le chiavi segrete sono quelle che questa officina ha inserito in Torqvoice: chiavi di pagamento, IA e webhook. In ogni caso, ogni backup è cifrato con la password dei backup. Un backup contiene i dati dell'officina e, se lo scegli, i suoi file. Account utente e password non ne fanno parte: su un nuovo server accedi, inviti il team e ripristini i dati in quell'officina.",
+        "contentsHelp": "Le chiavi segrete sono quelle che questa officina ha inserito in abcontrol: chiavi di pagamento, IA e webhook. In ogni caso, ogni backup è cifrato con la password dei backup. Un backup contiene i dati dell'officina e, se lo scegli, i suoi file. Account utente e password non ne fanno parte: su un nuovo server accedi, inviti il team e ripristini i dati in quell'officina.",
         "contentsData": "Solo dati",
         "contentsDataAndSecrets": "Dati e chiavi segrete",
         "includeFiles": "Includi foto e file",
@@ -1238,10 +1238,10 @@
       }
     },
     "torqvoice-codes": {
-      "description": "Scopri cosa significa un codice di errore sul veicolo che hai davanti, nella tua lingua: il significato, le cause probabili e i codici correlati. Digita o incolla i codici in un ordine di lavoro e diventano osservazioni con il significato salvato, così stampe e storico non aspettano mai una connessione. Gestito da Torqvoice e incluso in ogni piano cloud. Una ricerca invia solo marca, modello, anno e motore, mai un VIN, una targa o un cliente.",
+      "description": "Scopri cosa significa un codice di errore sul veicolo che hai davanti, nella tua lingua: il significato, le cause probabili e i codici correlati. Digita o incolla i codici in un ordine di lavoro e diventano osservazioni con il significato salvato, così stampe e storico non aspettano mai una connessione. Gestito da abcontrol e incluso in ogni piano cloud. Una ricerca invia solo marca, modello, anno e motore, mai un VIN, una targa o un cliente.",
       "fields": {
         "apiToken": "Chiave di accesso",
-        "apiTokenHelp": "La chiave che Torqvoice ti ha dato per il servizio dei codici."
+        "apiTokenHelp": "La chiave che abcontrol ti ha dato per il servizio dei codici."
       },
       "settings": {}
     }
@@ -1286,12 +1286,12 @@
     "overdueNever": "Nessun backup su {name} è stato ancora completato.",
     "overdueSubject": "Il backup su {name} è in ritardo",
     "openToSee": "Apri Impostazioni, Integrazioni, {name} per vedere cosa è andato storto.",
-    "platformName": "Backup di Torqvoice",
+    "platformName": "Backup di abcontrol",
     "restoredTitle": "Officina ripristinata",
     "restoredSubject": "La tua officina è stata ripristinata da un backup",
     "restoredIntro": "{name}: l'officina è stata riportata al punto di ripristino {snapshot} il {time}. Tutto ciò che è stato inserito dopo quel punto non è più presente nell'officina.",
     "restoredByMember": "Un membro della tua officina ha richiesto questo ripristino.",
-    "restoredBySupport": "L'assistenza Torqvoice lo ha fatto su tua richiesta. Motivo indicato: {reason}",
+    "restoredBySupport": "L'assistenza abcontrol lo ha fatto su tua richiesta. Motivo indicato: {reason}",
     "noReason": "nessuno",
     "restoredUndo": "Prima è stata creata una copia di sicurezza dell'officina com'era subito prima del ripristino, che viene conservata per 90 giorni. Contatta l'assistenza per tornarci."
   },

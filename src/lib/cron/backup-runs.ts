@@ -37,7 +37,7 @@ import { workshopTimeZone } from '@/lib/workshop-timezone'
 /**
  * Scheduled backups, every five minutes: queue the runs that are due, for
  * the destinations workshops connected and for the platform repositories
- * Torqvoice keeps on the cloud instance, then work through the queue one
+ * abcontrol keeps on the cloud instance, then work through the queue one
  * run at a time. Also says so when a repository has had no good backup for
  * too long.
  *

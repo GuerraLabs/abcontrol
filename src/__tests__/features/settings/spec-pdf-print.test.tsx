@@ -104,7 +104,7 @@ function withoutSection(id: string) {
 
 const MARK = 'data:image/png;base64,AAAA'
 
-/** The blocks of a printed sheet that carry the Torqvoice mark, and how often. */
+/** The blocks of a printed sheet that carry the abcontrol mark, and how often. */
 function blocksWithMark(spec: { blocks: { id: string }[] }) {
   return spec.blocks
     .filter((b) => JSON.stringify(b).includes(MARK))
@@ -248,9 +248,9 @@ describe('the printed invoice follows the designed layout', () => {
     }
   })
 
-  it('prints the Torqvoice mark once, in the footer that repeats on every page', () => {
+  it('prints the abcontrol mark once, in the footer that repeats on every page', () => {
     // The header, the totals and the footer each printed it, so page one of
-    // an invoice said "Powered by Torqvoice" three times.
+    // an invoice said "Powered by abcontrol" three times.
     for (const designer of [false, true]) {
       for (const headerStyle of ['standard', 'compact', 'modern', 'framed']) {
         const layout = getDefaultInvoiceLayout()
@@ -262,7 +262,7 @@ describe('the printed invoice follows the designed layout', () => {
             headerStyle,
             layoutConfig: designer ? { ...layout, version: DESIGNER_LAYOUT_VERSION } : layout,
           },
-          torqvoiceLogoDataUri: MARK,
+          abcontrolLogoDataUri: MARK,
         })
         expect(blocksWithMark(spec)).toEqual([{ id: 'footer', count: 1 }])
         expect(spec.blocks.find((b) => b.id === 'footer')?.placement.mode).toBe('pinned')
@@ -282,7 +282,7 @@ describe('the printed invoice follows the designed layout', () => {
         workshop,
         invoiceSettings: settings,
         template: { layoutConfig: { ...layoutConfig, version: DESIGNER_LAYOUT_VERSION } },
-        torqvoiceLogoDataUri: MARK,
+        abcontrolLogoDataUri: MARK,
       })
       expect(blocksWithMark(spec)).toEqual([{ id: 'branding', count: 1 }])
       expect(spec.blocks.find((b) => b.id === 'branding')?.placement.mode).toBe('pinned')
@@ -318,7 +318,7 @@ describe('the printed invoice follows the designed layout', () => {
             data={long}
             workshop={workshop}
             invoiceSettings={settings}
-            torqvoiceLogoDataUri={pixel}
+            abcontrolLogoDataUri={pixel}
             template={{ layoutConfig: { ...layout, version: DESIGNER_LAYOUT_VERSION } }}
             imageAttachments={[{ dataUri: pixel, fileName: 'disc.png' }]}
           />
@@ -353,7 +353,7 @@ describe('the printed invoice follows the designed layout', () => {
             data={invoice}
             workshop={workshop}
             invoiceSettings={settings}
-            torqvoiceLogoDataUri={pixel}
+            abcontrolLogoDataUri={pixel}
             imageAttachments={imageAttachments}
           />
         ) as React.ReactElement<DocumentProps>
@@ -381,10 +381,10 @@ describe('the printed invoice follows the designed layout', () => {
     const bare = framed({})
     const loaded = framed({
       logoDataUri: 'data:image/png;base64,AAAA',
-      torqvoiceLogoDataUri: 'data:image/png;base64,AAAA',
+      abcontrolLogoDataUri: 'data:image/png;base64,AAAA',
     })
 
-    // A logo and a Torqvoice mark need more band than a bare letterhead.
+    // A logo and a abcontrol mark need more band than a bare letterhead.
     expect(loaded.frame?.bandHeight).toBeGreaterThan(bare.frame?.bandHeight ?? 0)
     // And the flow still starts below whatever the band grew to, or the first
     // row would print on top of the letterhead.

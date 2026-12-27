@@ -1,7 +1,7 @@
 {
   "Servers": {
     "1": {
-      "Name": "Torqvoice DB",
+      "Name": "abcontrol DB",
       "Group": "Servers",
       "Host": "db",
       "Port": 5432,

@@ -1,5 +1,5 @@
 /**
- * Torqvoice records as QuickBooks Online entities, and back.
+ * abcontrol records as QuickBooks Online entities, and back.
  *
  * Pure functions so the shape the API receives can be tested without a
  * company. QuickBooks recalculates tax from the tax code on each line, so a
@@ -30,7 +30,7 @@ export const REVOKE_URL = 'https://developer.api.intuit.com/v2/oauth2/tokens/rev
 export const WALK_IN_NAME = 'Walk-in customer'
 export const DEFAULT_ITEM_NAMES = { labor: 'Labour', part: 'Parts' } as const
 /** Opens every private note this app writes, which is how its own records are recognised later. */
-export const NOTE_MARK = 'Torqvoice'
+export const NOTE_MARK = 'abcontrol'
 /** Customer notes stop here. */
 export const NOTES_MAX = 2000
 
@@ -234,7 +234,7 @@ export function buildCustomer(
     .filter(Boolean)
     .slice(0, 5)
   const notes = [
-    c.customerNumber ? `Torqvoice customer ${c.customerNumber}` : null,
+    c.customerNumber ? `abcontrol customer ${c.customerNumber}` : null,
     c.taxId ? `Tax id ${c.taxId}` : null,
   ]
     .filter(Boolean)
@@ -429,7 +429,7 @@ export function buildInvoice(inv: AccountingInvoice, o: InvoiceOptions): Record<
     PrivateNote: `${NOTE_MARK} ${o.url}`.slice(0, 4000),
     ...(o.customerEmail && { BillEmail: { Address: o.customerEmail.slice(0, 100) } }),
     ...(o.currency && { CurrencyRef: { value: o.currency } }),
-    // Torqvoice taxes the amount after the discount, so the ledger must too.
+    // abcontrol taxes the amount after the discount, so the ledger must too.
     ...(inv.discountAmount > 0 && { ApplyTaxAfterDiscount: true }),
     ...(o.txnTaxDetail && { TxnTaxDetail: o.txnTaxDetail }),
   }

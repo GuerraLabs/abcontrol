@@ -57,5 +57,27 @@
     "questionTooBig": "Esta pregunta necesita más de lo que queda de la IA de hoy. Haga una pregunta más corta o conecte su propio proveedor de IA.",
     "chatTooBigPaused": "Este chat necesita más de lo que queda de la IA incluida por ahora. Empiece un chat nuevo o conecte su propio proveedor de IA.",
     "questionTooBigPaused": "Esta pregunta necesita más de lo que queda de la IA incluida por ahora. Haga una pregunta más corta o conecte su propio proveedor de IA."
+  },
+  "inventoryBot": {
+    "title": "Bot de inventario",
+    "subtitle": "Chat de prueba, solo consulta",
+    "typing": "Escribiendo...",
+    "reset": "Vaciar el chat",
+    "intro": "Pregunta por repuestos como lo harías en WhatsApp. El bot lee el inventario de este taller y no cambia nada.",
+    "suggestion1": "¿Tenemos pastillas de freno?",
+    "suggestion2": "¿Qué repuestos se están agotando?",
+    "suggestion3": "¿Dónde están los filtros de aceite?",
+    "placeholder": "Escribe un mensaje",
+    "send": "Enviar",
+    "error": "Algo ha fallado. Inténtalo de nuevo.",
+    "noAnswer": "El bot no ha respondido. Prueba a preguntarlo de otra forma.",
+    "cutShort": "La respuesta anterior quedó incompleta.",
+    "noSearch": "Respondió sin buscar en el inventario",
+    "allParts": "Todos los repuestos",
+    "lowStock": "stock bajo",
+    "found": "resultados: {count}",
+    "usage": "{model} · {seconds} s · {input} tokens de entrada, {output} de salida",
+    "notConnected": "Conecta un proveedor de IA, como tu propio servidor Ollama o Anthropic, y elige un modelo para usar el bot.",
+    "connect": "Abrir integraciones"
   }
 }

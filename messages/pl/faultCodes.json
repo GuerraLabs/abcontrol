@@ -43,7 +43,7 @@
     "inYourWorkshop": "W twoim warsztacie",
     "noJobs": "W twoim warsztacie nie odczytano go jeszcze przy żadnym zleceniu.",
     "resolved": "Rozwiązane",
-    "notConnected": "Połącz Torqvoice Codes, aby widzieć, co oznaczają kody.",
+    "notConnected": "Połącz abcontrol Codes, aby widzieć, co oznaczają kody.",
     "connect": "Połącz",
     "serviceDown": "Znaczenie jest obecnie niedostępne. Twoje zlecenia są poniżej.",
     "pendingCheck": "Do czasu sprawdzenia tekstu wyświetlany jest tylko tytuł.",
@@ -81,7 +81,7 @@
   },
   "share": {
     "title": "Podziel się rozwiązaniem",
-    "description": "Napisz innym warsztatom, co usunęło {code}. Każde rozwiązanie sprawdza osoba z Torqvoice, zanim zobaczą je inni.",
+    "description": "Napisz innym warsztatom, co usunęło {code}. Każde rozwiązanie sprawdza osoba z abcontrol, zanim zobaczą je inni.",
     "yourFixes": "Twoje rozwiązania dla {code}",
     "whatFixedIt": "Co pomogło",
     "placeholder": "Przetarty przewód przy wtyczce tylnej sondy lambda za skrzynią biegów. Naprawiony, kod zniknął po jeździe próbnej.",
@@ -130,10 +130,10 @@
       "demo": "Udostępnianie rozwiązań jest wyłączone w wersji demo."
     },
     "invite": "Usunięto {code}? Napisz innym warsztatom, co pomogło.",
-    "inviteHint": "Własnymi słowami, a jeśli są, z kilkoma zdjęciami. Osoba z Torqvoice sprawdza każde rozwiązanie, zanim zobaczą je inne warsztaty.",
+    "inviteHint": "Własnymi słowami, a jeśli są, z kilkoma zdjęciami. Osoba z abcontrol sprawdza każde rozwiązanie, zanim zobaczą je inne warsztaty.",
     "start": "Udostępnij rozwiązanie",
     "dialogTitle": "Udostępnij rozwiązanie dla {code}",
-    "dialogDescription": "Inne warsztaty zobaczą je, gdy sprawdzi je osoba z Torqvoice.",
+    "dialogDescription": "Inne warsztaty zobaczą je, gdy sprawdzi je osoba z abcontrol.",
     "characters": "{count} / {max}",
     "writingHint": "Co było nie tak, jak to znaleziono i co pomogło. Numery części i wyniki pomiarów najbardziej pomagają innym.",
     "dropHere": "albo upuść je tutaj",
@@ -204,7 +204,7 @@
     "lookupLabel": "Kod lub słowa",
     "lookupPlaceholder": "P0420 lub uboga bank 1",
     "lookup": "Sprawdź",
-    "cloudOnly": "Znaczenia kodów usterek pochodzą z Torqvoice Codes, części Torqvoice Cloud. Kody odczytane przez twój warsztat są tu widoczne niezależnie od tego.",
+    "cloudOnly": "Znaczenia kodów usterek pochodzą z abcontrol Codes, części abcontrol Cloud. Kody odczytane przez twój warsztat są tu widoczne niezależnie od tego.",
     "results": "Kody dla „{query}”",
     "noResults": "Żaden kod nie pasuje do „{query}”",
     "recent": "Ostatnio odczytane w twoim warsztacie",
@@ -290,7 +290,7 @@
   },
   "research": {
     "inviteTitle": "Wyszukaj rozwiązanie w sieci",
-    "invite": "Szukamy {code} w dokumentacji producenta, biuletynach serwisowych i forach warsztatów. Zapisujemy tylko konkretną odpowiedź ze źródłami, a osoba z Torqvoice ją sprawdza.",
+    "invite": "Szukamy {code} w dokumentacji producenta, biuletynach serwisowych i forach warsztatów. Zapisujemy tylko konkretną odpowiedź ze źródłami, a osoba z abcontrol ją sprawdza.",
     "button": "Wyszukaj rozwiązanie",
     "working": "Wyszukiwanie dla {code}",
     "steps": {
@@ -305,7 +305,7 @@
     "checkAgain": "Sprawdź ponownie",
     "title": "Znalezione rozwiązanie",
     "pending": "Czeka na sprawdzenie przez osobę",
-    "published": "Sprawdzone przez Torqvoice",
+    "published": "Sprawdzone przez abcontrol",
     "pendingHint": "Znalezione przez AI w źródłach poniżej. Sprawdź na pojeździe, zanim wymienisz części.",
     "sources": "Źródła",
     "helpfulQuestion": "Czy to pomogło?",
@@ -394,7 +394,7 @@
     "withdrawFailed": "Nie udało się teraz wycofać przebiegu. Spróbuj ponownie za chwilę.",
     "shareDialog": {
       "title": "Udostępnij przebieg dla {code}",
-      "description": "Inne warsztaty zobaczą go, gdy sprawdzi go osoba z Torqvoice.",
+      "description": "Inne warsztaty zobaczą go, gdy sprawdzi go osoba z abcontrol.",
       "meaningHint": "W innych sterownikach ten kod oznacza coś innego. Twój przebieg jest udostępniany tylko dla tego znaczenia.",
       "kind": "Co pokazuje?",
       "kindHint": {
@@ -468,7 +468,7 @@
   "improve": {
     "button": "Pomóż nam się poprawić",
     "title": "Pomóż nam ulepszyć kody usterek",
-    "description": "Wiesz, gdzie marka publikuje swoje kody, zauważyłeś błąd albo masz pomysł? Napisz do nas. Wiadomość trafia prosto do zespołu Torqvoice.",
+    "description": "Wiesz, gdzie marka publikuje swoje kody, zauważyłeś błąd albo masz pomysł? Napisz do nas. Wiadomość trafia prosto do zespołu abcontrol.",
     "topic": "Czego to dotyczy? (opcjonalnie)",
     "topics": {
       "makes": "Brakujące kody",
@@ -489,7 +489,7 @@
     "replyHint": "Odpowiemy na adres e-mail Twojego konta.",
     "cancel": "Anuluj",
     "send": "Wyślij",
-    "sent": "Dziękujemy. Twoja wiadomość jest w drodze do zespołu Torqvoice.",
+    "sent": "Dziękujemy. Twoja wiadomość jest w drodze do zespołu abcontrol.",
     "errors": {
       "failed": "Nie udało się teraz wysłać wiadomości. Spróbuj ponownie za chwilę.",
       "limited": "Wysłałeś już kilka wiadomości. Spróbuj ponownie za godzinę."
@@ -498,7 +498,7 @@
   "import": {
     "button": "Importuj",
     "title": "Importuj kody usterek",
-    "description": "Dodaj własne kody marki albo więcej o kodach, które mamy. Osoba z Torqvoice sprawdza każdy kod, zanim zobaczy go jakikolwiek warsztat.",
+    "description": "Dodaj własne kody marki albo więcej o kodach, które mamy. Osoba z abcontrol sprawdza każdy kod, zanim zobaczy go jakikolwiek warsztat.",
     "yours": "Twoje importy",
     "codes": "{count, plural, one {# kod} few {# kody} many {# kodów} other {# kodu}}",
     "status": {

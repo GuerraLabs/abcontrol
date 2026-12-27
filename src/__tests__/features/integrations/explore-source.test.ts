@@ -91,7 +91,7 @@ describe('resolveExploreTarget: platform', () => {
   it('refuses when platform backups are not set up here', async () => {
     h.config = null
     await expect(resolveExploreTarget(ORG, { kind: 'platform' })).rejects.toThrow(
-      'Backups by Torqvoice are not available here'
+      'Backups by abcontrol are not available here'
     )
   })
 

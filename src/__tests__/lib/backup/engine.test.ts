@@ -180,7 +180,7 @@ vi.mock('@/lib/notify', () => ({ notify: vi.fn(async () => undefined) }))
 vi.mock('@/lib/email', () => ({
   getOrgFromAddress: vi.fn(async () => 'Workshop <post@workshop.test>'),
   sendOrgMail: vi.fn(async () => undefined),
-  getFromAddress: vi.fn(async () => 'Torqvoice <noreply@torqvoice.test>'),
+  getFromAddress: vi.fn(async () => 'abcontrol <noreply@torqvoice.test>'),
   sendMail: vi.fn(async () => undefined),
 }))
 
@@ -446,8 +446,8 @@ beforeEach(() => {
   process.env.DATA_ROOT = dataDir
   process.env.RESTIC_BIN = fake
   delete process.env.BACKUP_LOCAL_ROOT
-  ;(globalThis as Row).__torqvoiceBackupLock = null
-  ;(globalThis as Row).__torqvoiceBackupDraining = false
+  ;(globalThis as Row).__abcontrolBackupLock = null
+  ;(globalThis as Row).__abcontrolBackupDraining = false
 })
 
 afterEach(() => {
@@ -1039,7 +1039,7 @@ describe('runBackup, lock', () => {
 
   it("a run that finds another holder's lock stays queued and the holder keeps the lock", async () => {
     addConnection()
-    ;(globalThis as Row).__torqvoiceBackupLock = { runId: 'other', since: Date.now() }
+    ;(globalThis as Row).__abcontrolBackupLock = { runId: 'other', since: Date.now() }
     const runId = addRun()
     const view = await runBackup(runId)
     expect(view.status).toBe('queued')
@@ -1069,8 +1069,8 @@ describe('mailAdmins', () => {
         .mock.calls.map((c) => [c[0].to, c[0].from])
         .sort()
     ).toEqual([
-      ['admin@workshop.test', 'Torqvoice <noreply@torqvoice.test>'],
-      ['owner@workshop.test', 'Torqvoice <noreply@torqvoice.test>'],
+      ['admin@workshop.test', 'abcontrol <noreply@torqvoice.test>'],
+      ['owner@workshop.test', 'abcontrol <noreply@torqvoice.test>'],
     ])
   })
 
@@ -1156,7 +1156,7 @@ describe('drainBackupQueue', () => {
 
   it('returns 0 and starts nothing while another run holds the lock', async () => {
     addConnection()
-    ;(globalThis as Row).__torqvoiceBackupLock = { runId: 'other', since: Date.now() }
+    ;(globalThis as Row).__abcontrolBackupLock = { runId: 'other', since: Date.now() }
     const runId = addRun()
     expect(await drainBackupQueue()).toBe(0)
     expect(h.runs.get(runId)?.status).toBe('queued')

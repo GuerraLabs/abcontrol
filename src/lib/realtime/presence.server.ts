@@ -245,19 +245,19 @@ function sameUsers(a: PresenceUser[], b: PresenceUser[]): boolean {
 const REPEAT_MS = Math.floor(PRESENCE_TTL_MS / 2)
 
 const globalForPresence = globalThis as unknown as {
-  torqvoicePresenceTimer?: ReturnType<typeof setInterval>
-  torqvoicePresenceBridge?: () => void
+  abcontrolPresenceTimer?: ReturnType<typeof setInterval>
+  abcontrolPresenceBridge?: () => void
 }
 
 export function startPresence(): void {
   // Whoever calls this last owns the bridge and the timer: the previous ones
   // are taken down first, so a reloaded module never leaves its predecessor's
   // code running on a timer beside it, and there is only ever one of each.
-  globalForPresence.torqvoicePresenceBridge?.()
-  if (globalForPresence.torqvoicePresenceTimer) {
-    clearInterval(globalForPresence.torqvoicePresenceTimer)
+  globalForPresence.abcontrolPresenceBridge?.()
+  if (globalForPresence.abcontrolPresenceTimer) {
+    clearInterval(globalForPresence.abcontrolPresenceTimer)
   }
-  globalForPresence.torqvoicePresenceBridge = onBusMessage((message) => {
+  globalForPresence.abcontrolPresenceBridge = onBusMessage((message) => {
     if (message.t !== 'presence') return
     // Our own snapshot comes back through the local emitter; it is already
     // in `local`, and counting it again would double every chip.
@@ -277,7 +277,7 @@ export function startPresence(): void {
     sweep()
   }, REPEAT_MS)
   timer.unref?.()
-  globalForPresence.torqvoicePresenceTimer = timer
+  globalForPresence.abcontrolPresenceTimer = timer
 }
 
 /** Drops expired remote entries and any room that is now empty. */

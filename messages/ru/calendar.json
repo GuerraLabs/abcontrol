@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Скоро: {title}",
     "emailSubject": "Скоро: {title}, {when}",
-    "emailFooter": "Вы настроили это уведомление в календаре мастерской в Torqvoice.",
+    "emailFooter": "Вы настроили это уведомление в календаре мастерской в abcontrol.",
     "customerSubject": "Ваша запись в {workshop}",
     "customerBody": "Здравствуйте, {name}! Напоминаем о вашей записи в {workshop} на {when}. Ждём вас!"
   }

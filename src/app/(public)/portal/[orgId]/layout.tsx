@@ -18,7 +18,7 @@ import '@fontsource-variable/plus-jakarta-sans/wght.css'
 import '@/features/portal/portal-themes.css'
 
 // A customer's tab reads the workshop's name. The portal is the workshop's own
-// page, so neither TorqVoice nor an install's white-label name is appended,
+// page, so neither abcontrol nor an install's white-label name is appended,
 // and like every other customer page it stays out of search engines.
 export async function generateMetadata({
   params,

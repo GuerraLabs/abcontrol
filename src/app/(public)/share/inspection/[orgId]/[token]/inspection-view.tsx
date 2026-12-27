@@ -53,7 +53,7 @@ export function InspectionView({
   workshop,
   logoUrl,
   primaryColor,
-  showTorqvoiceBranding,
+  showAbcontrolBranding,
   expiryNote,
   dateFormat,
   timezone,
@@ -69,7 +69,7 @@ export function InspectionView({
   workshop: { name: string; address: string; phone: string; email: string }
   logoUrl: string
   primaryColor: string
-  showTorqvoiceBranding: boolean
+  showAbcontrolBranding: boolean
   /** The line saying when this link closes. Page chrome, never part of the sheet. */
   expiryNote?: React.ReactNode
   dateFormat?: string
@@ -668,7 +668,7 @@ export function InspectionView({
           </p>
         )}
 
-        {showTorqvoiceBranding && (
+        {showAbcontrolBranding && (
           <p className="flex items-center justify-center gap-1.5">
             <span className="text-xs text-gray-400">{tc('poweredBy')}</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -679,7 +679,7 @@ export function InspectionView({
               rel="noopener noreferrer"
               className="text-xs font-semibold text-gray-500 hover:text-gray-700"
             >
-              Torqvoice
+              abcontrol
             </a>
           </p>
         )}

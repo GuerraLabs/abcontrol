@@ -31,7 +31,7 @@ const STEP_MS = 7000
 
 /**
  * "Research a fix" on a code's page: AI searches manufacturer documents, bulletins and
- * workshop forums, and only a specific answer with sources is kept, for a person at Torqvoice
+ * workshop forums, and only a specific answer with sources is kept, for a person at abcontrol
  * to check. What one workshop researched every workshop sees, so a code is researched once.
  * A search that found nothing says so plainly, and nothing is saved.
  */

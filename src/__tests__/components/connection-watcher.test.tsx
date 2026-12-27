@@ -58,7 +58,7 @@ describe('ConnectionWatcher', () => {
     const [notice] = toast.mock.calls[0]
     expect(notice).toMatchObject({
       id: 'connection-lost',
-      title: "Couldn't reach Torqvoice",
+      title: "Couldn't reach abcontrol",
       description: 'Your last change may not have been saved. Check your connection and try again.',
       dismissLabel: 'Dismiss',
     })

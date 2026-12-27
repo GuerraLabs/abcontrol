@@ -10,7 +10,7 @@ Guides: [Development Setup](https://torqvoice.com/docs/contributing/development)
 
 ## Contributor License Agreement
 
-Torqvoice is source-available under the [Elastic License 2.0](LICENSE). Every contributor accepts the [CLA](.github/CLA.md) once: read it, then write `I agree to the CLA` in the description of your first pull request. You keep copyright; the CLA lets Torqvoice license your code on the same terms as the rest of the project. Pull requests from contributors who have not agreed are not merged.
+abcontrol is source-available under the [Elastic License 2.0](LICENSE). Every contributor accepts the [CLA](.github/CLA.md) once: read it, then write `I agree to the CLA` in the description of your first pull request. You keep copyright; the CLA lets abcontrol license your code on the same terms as the rest of the project. Pull requests from contributors who have not agreed are not merged.
 
 Contributing for an employer or a client who owns the work? They sign the [Corporate CLA](.github/CLA-CORPORATE.md) as well and send it to post@torqvoice.com before the pull request.
 

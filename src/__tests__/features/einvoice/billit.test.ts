@@ -1,5 +1,5 @@
 /**
- * What Billit's answers become in Torqvoice: its refusal in its own words,
+ * What Billit's answers become in abcontrol: its refusal in its own words,
  * the id a send comes back with, and where a sent document stands. Shapes
  * from docs.billit.be; the exact 200 body has not been seen live yet, so
  * the id is read from each shape it could plausibly take.
@@ -20,7 +20,7 @@ describe('a refusal', () => {
     expect(refusalText(JSON.stringify({ errors: [{ Code: 'SomethingNew' }] }))).toBe('SomethingNew')
   })
 
-  it("stores a refused key as Torqvoice's own reason, worded on screen", () => {
+  it("stores a refused key as abcontrol's own reason, worded on screen", () => {
     expect(refusalText(JSON.stringify({ errors: [{ Code: 'ApiKeyNotValid' }] }))).toBe(
       'code:accessPointKey'
     )

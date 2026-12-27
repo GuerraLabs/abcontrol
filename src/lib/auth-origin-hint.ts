@@ -41,12 +41,12 @@ export function configuredOrigin(): string | null {
 
 export function invalidOriginMessage(origin: string | null, configured: string | null): string {
   const fix =
-    'Set NEXT_PUBLIC_APP_URL to the exact address you use in the browser, then restart Torqvoice.'
+    'Set NEXT_PUBLIC_APP_URL to the exact address you use in the browser, then restart abcontrol.'
   if (origin && configured)
-    return `You opened Torqvoice at ${origin}, but it is configured for ${configured}. ${fix}`
+    return `You opened abcontrol at ${origin}, but it is configured for ${configured}. ${fix}`
   if (origin)
-    return `You opened Torqvoice at ${origin}, which is not the address it is configured for. ${fix}`
-  return `The address you opened Torqvoice at is not the one it is configured for. ${fix}`
+    return `You opened abcontrol at ${origin}, which is not the address it is configured for. ${fix}`
+  return `The address you opened abcontrol at is not the one it is configured for. ${fix}`
 }
 
 interface RefusalBody {

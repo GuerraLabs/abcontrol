@@ -60,6 +60,7 @@
     "allReminders": "Всички напомняния",
     "auditLog": "Одитен журнал",
     "aiAssistant": "AI асистент",
+    "inventoryBot": "Складов бот",
     "observations": "Наблюдения",
     "tireHotel": "Хотел за гуми",
     "allTireSets": "Всички комплекти гуми",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "Лицензът Ви изтича утре.",
   "licenseExpiresDays": "Лицензът Ви изтича след {days} дни.",
   "licenseRenew": "Поднови",
-  "licenseUnverifiedDays": "Лицензът Ви не можа да бъде потвърден. Брандирането на Torqvoice ще бъде възстановено след {days} дни, освен ако този сървър не успее да се свърже с torqvoice.com.",
-  "licenseUnverifiedNow": "Лицензът Ви не можа да бъде потвърден и брандирането на Torqvoice е възстановено.",
+  "licenseUnverifiedDays": "Лицензът Ви не можа да бъде потвърден. Брандирането на abcontrol ще бъде възстановено след {days} дни, освен ако този сървър не успее да се свърже с torqvoice.com.",
+  "licenseUnverifiedNow": "Лицензът Ви не можа да бъде потвърден и брандирането на abcontrol е възстановено.",
   "licenseVerify": "Потвърди",
   "sidebar": {
     "expandMenu": "Разгъване на менюто",

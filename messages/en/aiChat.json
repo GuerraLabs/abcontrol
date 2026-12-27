@@ -57,5 +57,27 @@
     "questionTooBig": "This question needs more than is left of today's AI. Ask a shorter question, or connect your own AI provider.",
     "chatTooBigPaused": "This chat needs more than is left of the included AI for now. Start a new chat, or connect your own AI provider.",
     "questionTooBigPaused": "This question needs more than is left of the included AI for now. Ask a shorter question, or connect your own AI provider."
+  },
+  "inventoryBot": {
+    "title": "Inventory bot",
+    "subtitle": "Test chat, read only",
+    "typing": "Typing...",
+    "reset": "Clear the chat",
+    "intro": "Ask about parts the way you would in WhatsApp. The bot reads this workshop's inventory and changes nothing.",
+    "suggestion1": "Do we have brake pads?",
+    "suggestion2": "Which parts are running low?",
+    "suggestion3": "Where are the oil filters?",
+    "placeholder": "Type a message",
+    "send": "Send",
+    "error": "Something went wrong. Please try again.",
+    "noAnswer": "The bot gave no answer. Try asking in another way.",
+    "cutShort": "The answer above was cut short.",
+    "noSearch": "Answered without searching the inventory",
+    "allParts": "All parts",
+    "lowStock": "low stock",
+    "found": "found: {count}",
+    "usage": "{model} · {seconds} s · {input} tokens in, {output} out",
+    "notConnected": "Connect an AI provider, such as your own Ollama server or Anthropic, and choose a model to use the bot.",
+    "connect": "Open integrations"
   }
 }

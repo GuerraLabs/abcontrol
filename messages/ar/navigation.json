@@ -60,6 +60,7 @@
     "allReminders": "كل التذكيرات",
     "auditLog": "سجل التدقيق",
     "aiAssistant": "المساعد الذكي",
+    "inventoryBot": "بوت المخزون",
     "observations": "الملاحظات",
     "tireHotel": "فندق الإطارات",
     "allTireSets": "كل مجموعات الإطارات",
@@ -95,8 +96,8 @@
   "licenseExpiresTomorrow": "ينتهي ترخيصك غداً.",
   "licenseExpiresDays": "ينتهي ترخيصك خلال {days} يوماً.",
   "licenseRenew": "تجديد",
-  "licenseUnverifiedDays": "تعذّر التحقق من ترخيصك. ستعود علامة Torqvoice خلال {days} يوماً ما لم يتمكن هذا الخادم من الوصول إلى torqvoice.com.",
-  "licenseUnverifiedNow": "تعذّر التحقق من ترخيصك، وعادت علامة Torqvoice.",
+  "licenseUnverifiedDays": "تعذّر التحقق من ترخيصك. ستعود علامة abcontrol خلال {days} يوماً ما لم يتمكن هذا الخادم من الوصول إلى torqvoice.com.",
+  "licenseUnverifiedNow": "تعذّر التحقق من ترخيصك، وعادت علامة abcontrol.",
   "licenseVerify": "تحقق",
   "sidebar": {
     "expandMenu": "توسيع القائمة",

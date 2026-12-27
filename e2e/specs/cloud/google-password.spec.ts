@@ -98,7 +98,7 @@ test.describe('someone who signed up with Google', () => {
 
     // And the address is told, in case it was not them.
     const notice = await waitForMail(PERSON, { subject: /password was added/i })
-    expect(notice.text).toContain('A password was just set on your Torqvoice account')
+    expect(notice.text).toContain('A password was just set on your abcontrol account')
   })
 
   test('signs in with the email address and that password, and can change it', async ({ page }) => {

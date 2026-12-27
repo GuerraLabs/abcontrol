@@ -64,7 +64,7 @@ export function SignUpForm({
   }, [])
 
   // The pitch sits beside the form for a fresh cloud sign-up. An invited
-  // colleague is joining a workshop that already chose Torqvoice, so they
+  // colleague is joining a workshop that already chose abcontrol, so they
   // get the plain card and a title that says what is happening.
   const pitch = cloudMode && !inviteToken
 

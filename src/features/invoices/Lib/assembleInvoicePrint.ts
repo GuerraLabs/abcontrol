@@ -15,7 +15,7 @@
  *
  * The result is the print builders' input, with the design as a source the
  * issue step can freeze. What a caller adds on top is whatever is not part
- * of the document: portal links, the Telegram code, Torqvoice branding, and
+ * of the document: portal links, the Telegram code, abcontrol branding, and
  * the reader's translations.
  */
 

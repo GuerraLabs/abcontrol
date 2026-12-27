@@ -5,7 +5,7 @@ import { getLocale } from 'next-intl/server'
 import { db } from '@/lib/db'
 import { demoGuard } from '@/lib/demo'
 import { isCloudMode } from '@/lib/features'
-import { torqvoiceComUrl } from '@/lib/torqvoice-com'
+import { abcontrolComUrl } from '@/lib/abcontrol-com'
 import { withAuth } from '@/lib/with-auth'
 import { whatsNewFeedbackSchema } from '../Schema/whatsNewSchema'
 
@@ -26,7 +26,7 @@ function voterKey(userId: string): string {
  * people who wrote it.
  *
  * What leaves the building: the vote, the comment, the app version and the
- * language. A thumb on its own names nobody. A comment written on Torqvoice
+ * language. A thumb on its own names nobody. A comment written on abcontrol
  * Cloud takes the workshop's name and the sender's email along, so a "this
  * did not work" can be answered; the line under the comment box says so
  * before Send is pressed. A self-hosted install never sends either.
@@ -46,7 +46,7 @@ export async function sendWhatsNewFeedback(input: unknown) {
             ])
           : null
 
-      const response = await fetch(`${torqvoiceComUrl()}/api/app/whats-new/feedback`, {
+      const response = await fetch(`${abcontrolComUrl()}/api/app/whats-new/feedback`, {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         signal: AbortSignal.timeout(8000),

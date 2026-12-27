@@ -158,7 +158,7 @@ describe('an account that signed up with Google', () => {
     expect(sendAccountMail).toHaveBeenCalledWith(
       expect.objectContaining({
         to: EMAIL,
-        subject: 'A password was added to your Torqvoice account',
+        subject: 'A password was added to your abcontrol account',
       })
     )
     // The action writes it without waiting, so look until it is there.

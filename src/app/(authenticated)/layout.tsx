@@ -53,7 +53,7 @@ import { getIncludedAiStatus } from '@/features/ai/Actions/getIncludedAiStatus'
 import { IncludedAiProvider } from '@/features/ai/Components/IncludedAi'
 import { WORKSHOP_CHAT_ENABLED } from '@/features/ai/constants'
 import { getManifest, listManifests } from '@/integrations/registry'
-import { isCloudLinked } from '@/lib/torqvoice-com-link'
+import { isCloudLinked } from '@/lib/abcontrol-com-link'
 import { getSidebarPlan } from '@/features/subscription/Lib/sidebarPlan.server'
 import { PlateLookupProvider } from '@/components/plate-lookup-context'
 import { PlateLookupCommand } from '@/features/vehicles/Components/PlateLookupCommand'
@@ -214,7 +214,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
   }
 
   // The highlights written on torqvoice.com, narrowed to what this person can
-  // actually open. Torqvoice Cloud only: a self-hosted install is the
+  // actually open. abcontrol Cloud only: a self-hosted install is the
   // workshop's own, and news from us has no place appearing inside it.
   const appVersion = process.env.APP_VERSION || 'development'
   const releaseNotesUrl =

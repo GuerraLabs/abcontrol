@@ -11,7 +11,7 @@ import { roundMoney } from '@/lib/money'
  * The fixtures prove a handful of cases against the official validator. This
  * sweep proves the arithmetic on thousands of random invoices: every
  * equation the Peppol rules check exactly holds, and the total and VAT are
- * the ones Torqvoice prints. A seeded generator keeps failures repeatable.
+ * the ones abcontrol prints. A seeded generator keeps failures repeatable.
  */
 
 function random(seed: number) {

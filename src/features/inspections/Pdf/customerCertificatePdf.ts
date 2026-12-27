@@ -16,7 +16,7 @@ import {
 } from '@/features/inspections/Lib/certificateDocuments'
 import { inspectionPrintLabels } from '@/features/inspections/Lib/inspectionLabels'
 import { getFeatures } from '@/lib/features'
-import { getTorqvoiceLogoDataUri } from '@/lib/torqvoice-branding'
+import { getAbcontrolLogoDataUri } from '@/lib/abcontrol-branding'
 import { getAppBaseUrl } from '@/lib/app-url'
 import { gateTypeKey, typeKeyEnabledIn } from '@/features/vehicles/Lib/typeKeySetting'
 import { fleetNumberEnabledIn, gateFleetNumber } from '@/features/vehicles/Lib/fleetNumberSetting'
@@ -133,9 +133,9 @@ export async function buildCustomerCertificatePdf({
   }
 
   const features = await getFeatures(orgId)
-  let torqvoiceLogoDataUri: string | undefined
+  let abcontrolLogoDataUri: string | undefined
   if (!features.brandingRemoved) {
-    torqvoiceLogoDataUri = await getTorqvoiceLogoDataUri()
+    abcontrolLogoDataUri = await getAbcontrolLogoDataUri()
   }
 
   const template = {
@@ -190,7 +190,7 @@ export async function buildCustomerCertificatePdf({
       email: settingsMap['workshop.email'] || '',
     },
     logoDataUri,
-    torqvoiceLogoDataUri,
+    abcontrolLogoDataUri,
     dateFormat: settingsMap['workshop.dateFormat'] || undefined,
     timezone: settingsMap['workshop.timezone'] || undefined,
     locale,

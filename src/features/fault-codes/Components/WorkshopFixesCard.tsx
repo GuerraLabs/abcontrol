@@ -21,7 +21,7 @@ function languageName(lang: string, locale: string): string | null {
 
 /**
  * "Fixes from other workshops": what fixed this code elsewhere, as a person
- * at Torqvoice published it, newest first. Each shows the vehicle, the text,
+ * at abcontrol published it, newest first. Each shows the vehicle, the text,
  * the photos and when it was shared, and never which workshop sent it.
  */
 export function WorkshopFixesCard({

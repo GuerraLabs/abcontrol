@@ -1,7 +1,7 @@
 {
   "page": {
     "featureName": "SMS-meldinger",
-    "featureDescription": "Send og motta SMS-meldinger med kundene dine direkte fra Torqvoice.",
+    "featureDescription": "Send og motta SMS-meldinger med kundene dine direkte fra abcontrol.",
     "tabs": {
       "inbox": "Innboks",
       "scheduled": "Planlagt",
@@ -48,7 +48,7 @@
     "deleteError": "Kunne ikke slette meldingen",
     "sendError": "Kunne ikke sende SMS",
     "sendMessage": "Send melding",
-    "sharedNumber": "Sendt fra et delt Torqvoice-nummer, opptil {limit} SMS om dagen. En lang SMS teller som flere. Svar til dette nummeret når ikke frem til deg. Koble til din egen SMS-leverandør under Innstillinger for å både sende og motta meldinger."
+    "sharedNumber": "Sendt fra et delt abcontrol-nummer, opptil {limit} SMS om dagen. En lang SMS teller som flere. Svar til dette nummeret når ikke frem til deg. Koble til din egen SMS-leverandør under Innstillinger for å både sende og motta meldinger."
   },
   "sendDialog": {
     "send": "Send {label}",
@@ -78,7 +78,7 @@
     "templates": "Maler"
   },
   "errors": {
-    "countryNotAvailable": "SMS til dette landet er ikke tilgjengelig fra Torqvoice-nummeret. Koble til din egen SMS-leverandør under Innstillinger for å sende SMS til denne kunden.",
+    "countryNotAvailable": "SMS til dette landet er ikke tilgjengelig fra abcontrol-nummeret. Koble til din egen SMS-leverandør under Innstillinger for å sende SMS til denne kunden.",
     "countryNotAllowedOwn": "Twilio-kontoen din tillater ikke SMS til dette landet. Slå på landet under Geo permissions i Twilio, og send på nytt."
   }
 }

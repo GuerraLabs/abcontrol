@@ -50,10 +50,10 @@ export async function setAccountPassword(input: { newPassword: string }) {
         const { sendAccountMail } = await import('@/lib/account-mail')
         await sendAccountMail({
           to: user.email,
-          subject: 'A password was added to your Torqvoice account',
+          subject: 'A password was added to your abcontrol account',
           name: user.name,
           paragraphs: [
-            'A password was just set on your Torqvoice account. You can now sign in with this email address and that password, as well as the way you signed in before.',
+            'A password was just set on your abcontrol account. You can now sign in with this email address and that password, as well as the way you signed in before.',
           ],
           notes: [
             'If this was you, there is nothing to do.',

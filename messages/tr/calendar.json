@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Yaklaşıyor: {title}",
     "emailSubject": "Yaklaşıyor: {title}, {when}",
-    "emailFooter": "Bu bildirimi Torqvoice atölye takviminde ayarladınız.",
+    "emailFooter": "Bu bildirimi abcontrol atölye takviminde ayarladınız.",
     "customerSubject": "{workshop} ile randevunuz",
     "customerBody": "Merhaba {name}, {workshop} ile olan randevunuzu hatırlatmak isteriz: {when}. Görüşmek üzere!"
   }

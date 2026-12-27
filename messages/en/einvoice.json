@@ -10,7 +10,7 @@
     "orgNumberValid": "Valid. Your Peppol ID is {peppolId}.",
     "orgNumberInvalid": "This is not a valid organisation number in {country}.",
     "orgNumberShared": "The same number prints on your invoices (Settings, Company).",
-    "countryUnsupported": "E-invoices cannot be sent from {country} yet. Torqvoice sends from Norway, Sweden, Denmark, Belgium and the Netherlands.",
+    "countryUnsupported": "E-invoices cannot be sent from {country} yet. abcontrol sends from Norway, Sweden, Denmark, Belgium and the Netherlands.",
     "vatNumber": "VAT number",
     "vatNumberDerived": "You charge VAT (Settings, Tax), so this goes on every e-invoice.",
     "vatNumberTyped": "With its country prefix, for example {example}.",

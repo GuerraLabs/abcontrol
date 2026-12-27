@@ -9,11 +9,11 @@
  * do the actions. A restart clears both together.
  */
 
-const g = globalThis as unknown as { __torqvoiceRestoring?: Map<string, number> }
+const g = globalThis as unknown as { __abcontrolRestoring?: Map<string, number> }
 
 function map(): Map<string, number> {
-  if (!g.__torqvoiceRestoring) g.__torqvoiceRestoring = new Map()
-  return g.__torqvoiceRestoring
+  if (!g.__abcontrolRestoring) g.__abcontrolRestoring = new Map()
+  return g.__abcontrolRestoring
 }
 
 /**

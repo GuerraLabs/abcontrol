@@ -42,7 +42,7 @@ beforeEach(() => {
 })
 
 describe('getAppBranding', () => {
-  it('is TorqVoice in cloud mode, whatever is stored', async () => {
+  it('is abcontrol in cloud mode, whatever is stored', async () => {
     mockCloud.mockReturnValue(true)
     settings({ 'branding.appName': 'Garage One' })
 
@@ -50,7 +50,7 @@ describe('getAppBranding', () => {
     expect(mockFindMany).not.toHaveBeenCalled()
   })
 
-  it('is TorqVoice without a licence and does not read the branding settings', async () => {
+  it('is abcontrol without a licence and does not read the branding settings', async () => {
     mockLicensed.mockResolvedValue(false)
     settings({ 'branding.appName': 'Garage One', 'branding.appIcon': 'a.png' })
 
@@ -58,7 +58,7 @@ describe('getAppBranding', () => {
     expect(mockFindMany).not.toHaveBeenCalled()
   })
 
-  it('is TorqVoice on a licensed install with nothing set', async () => {
+  it('is abcontrol on a licensed install with nothing set', async () => {
     expect(await getAppBranding()).toEqual(DEFAULT)
   })
 

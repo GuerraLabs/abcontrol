@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Pieteikties",
     "save": "Saglabāt",
@@ -57,7 +57,7 @@
     "backToDashboard": "Atpakaļ uz sākumlapu"
   },
   "updateBanner": {
-    "updated": "Torqvoice ir atjaunināts uz versiju {version}",
+    "updated": "abcontrol ir atjaunināts uz versiju {version}",
     "whatsNew": "Skatīt, kas jauns",
     "dismiss": "Aizvērt"
   },
@@ -83,8 +83,8 @@
       "down": "Nē, nebija tā, kā gaidīju",
       "askUp": "Kas jums patīk? (neobligāti)",
       "askDown": "Kas nedarbojās tā, kā gaidījāt?",
-      "privacyIdentified": "Nosūtīts Torqvoice komandai ar jūsu e-pasta adresi, lai mēs varētu atbildēt.",
-      "privacyAnonymous": "Nosūtīts Torqvoice komandai bez jūsu vārda un e-pasta adreses.",
+      "privacyIdentified": "Nosūtīts abcontrol komandai ar jūsu e-pasta adresi, lai mēs varētu atbildēt.",
+      "privacyAnonymous": "Nosūtīts abcontrol komandai bez jūsu vārda un e-pasta adreses.",
       "skip": "Izlaist",
       "send": "Nosūtīt",
       "thanks": "Paldies, jūsu komentārs ir nosūtīts.",
@@ -114,7 +114,7 @@
     "installOwn": "Instalēt savu",
     "install": "Instalēt",
     "installApp": "Instalēt lietotni",
-    "installTorqvoice": "Instalēt Torqvoice",
+    "installAbcontrol": "Instalēt abcontrol",
     "dismiss": "Aizvērt",
     "useCamera": "Izmantot kameru",
     "enterManually": "Ievadīt manuāli",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "Kamerai nepieciešams HTTPS",
-        "body": "Pārlūkprogrammas kameru atļauj tikai drošā savienojumā, un šī lapa ir HTTP ({host}). Atveriet Torqvoice caur HTTPS, lai skenētu, vai ierakstiet tālāk redzamo kodu."
+        "body": "Pārlūkprogrammas kameru atļauj tikai drošā savienojumā, un šī lapa ir HTTP ({host}). Atveriet abcontrol caur HTTPS, lai skenētu, vai ierakstiet tālāk redzamo kodu."
       },
       "notFound": {
         "title": "Kamera nav atrasta",
@@ -149,8 +149,8 @@
     "title": "Jauniniet, lai turpinātu",
     "maxCustomers": "Jūsu plānā ir iekļauti līdz {limit} klientiem, un šis skaits ir sasniegts. Jauniniet, lai pievienotu, cik vajag.",
     "maxUsers": "Jūsu plānā ir iekļauts {limit, plural, one {viens komandas dalībnieks} other {# komandas dalībnieki}}. Jauniniet, lai uzaicinātu vairāk cilvēku.",
-    "maxPlatformMail": "Jūsu plāns sūta līdz {limit} e-pastiem dienā no Torqvoice adreses, un šodienas limits ir izmantots. Jauniniet, lai sūtītu, cik vajag, vai nosūtiet pārējos rīt.",
-    "maxPlatformSms": "Jūsu plāns sūta līdz {limit} īsziņām dienā no Torqvoice numura, un šodienas limits ir izmantots. Jauniniet augstāka limita dēļ, pieslēdziet savu SMS pakalpojumu, lai sūtītu bez limita, vai nosūtiet pārējās rīt.",
+    "maxPlatformMail": "Jūsu plāns sūta līdz {limit} e-pastiem dienā no abcontrol adreses, un šodienas limits ir izmantots. Jauniniet, lai sūtītu, cik vajag, vai nosūtiet pārējos rīt.",
+    "maxPlatformSms": "Jūsu plāns sūta līdz {limit} īsziņām dienā no abcontrol numura, un šodienas limits ir izmantots. Jauniniet augstāka limita dēļ, pieslēdziet savu SMS pakalpojumu, lai sūtītu bez limita, vai nosūtiet pārējās rīt.",
     "generic": "Šī funkcija nav iekļauta jūsu pašreizējā plānā.",
     "featureNotIncluded": "{feature} nav iekļauts jūsu pašreizējā plānā.",
     "notNow": "Ne tagad"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "Kamerai nepieciešams HTTPS",
-      "body": "Pārlūkprogrammas kameru atļauj tikai drošā savienojumā, un šī lapa ir HTTP ({host}). Atveriet Torqvoice caur HTTPS vai augšupielādējiet failu."
+      "body": "Pārlūkprogrammas kameru atļauj tikai drošā savienojumā, un šī lapa ir HTTP ({host}). Atveriet abcontrol caur HTTPS vai augšupielādējiet failu."
     },
     "notFound": {
       "title": "Kamera nav atrasta",
@@ -248,7 +248,7 @@
     "signIn": "Pieteikties"
   },
   "connectionLost": {
-    "title": "Nevarēja sazināties ar Torqvoice",
+    "title": "Nevarēja sazināties ar abcontrol",
     "description": "Jūsu pēdējā izmaiņa, iespējams, nav saglabāta. Pārbaudiet savienojumu un mēģiniet vēlreiz."
   },
   "sendDocument": {

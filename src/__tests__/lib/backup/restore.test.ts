@@ -175,7 +175,7 @@ vi.mock('@/lib/notify', () => ({ notify: vi.fn(async () => undefined) }))
 vi.mock('@/lib/email', () => ({
   getOrgFromAddress: vi.fn(async () => 'Workshop <post@workshop.test>'),
   sendOrgMail: vi.fn(async () => undefined),
-  getFromAddress: vi.fn(async () => 'Torqvoice <noreply@torqvoice.test>'),
+  getFromAddress: vi.fn(async () => 'abcontrol <noreply@torqvoice.test>'),
   sendMail: vi.fn(async () => undefined),
 }))
 
@@ -339,9 +339,9 @@ beforeEach(() => {
   rmSync(dataDir, { recursive: true, force: true })
   mkdirSync(dataDir, { recursive: true })
   process.env.DATA_ROOT = dataDir
-  ;(globalThis as Row).__torqvoiceBackupLock = null
-  ;(globalThis as Row).__torqvoiceBackupDraining = false
-  ;(globalThis as Row).__torqvoiceRestoring?.clear()
+  ;(globalThis as Row).__abcontrolBackupLock = null
+  ;(globalThis as Row).__abcontrolBackupDraining = false
+  ;(globalThis as Row).__abcontrolRestoring?.clear()
   addConnection()
 })
 
@@ -468,7 +468,7 @@ describe('sweepAbandonedRestoreDirs', () => {
     const dead = restoreDirFor(ORG, 'rundead')
     const stranger = path.join(dataDir, 'restore-tmp', 'not a run')
     for (const dir of [live, dead, stranger]) mkdirSync(dir, { recursive: true })
-    ;(globalThis as Row).__torqvoiceBackupLock = { runId: 'runlive', since: Date.now() }
+    ;(globalThis as Row).__abcontrolBackupLock = { runId: 'runlive', since: Date.now() }
 
     await expect(sweepAbandonedRestoreDirs()).resolves.toBe(1)
 
@@ -518,7 +518,7 @@ describe('runRestore', () => {
 
     // Gone afterwards, and the lock is free again.
     expect(existsSync(target)).toBe(false)
-    expect((globalThis as Row).__torqvoiceBackupLock).toBeNull()
+    expect((globalThis as Row).__abcontrolBackupLock).toBeNull()
 
     // The audit row is written after the import, which replaced the old log.
     expect(logAudit).toHaveBeenCalledTimes(1)
@@ -556,7 +556,7 @@ describe('runRestore', () => {
       `Could not restore customers: boom The safety copy taken first (${SAFETY.slice(0, 8)}) is among the restore points; restore it to undo.`
     )
     expect(existsSync(h.restoreTarget as string)).toBe(false)
-    expect((globalThis as Row).__torqvoiceBackupLock).toBeNull()
+    expect((globalThis as Row).__abcontrolBackupLock).toBeNull()
     expect(logAudit).not.toHaveBeenCalled()
   })
 
@@ -623,7 +623,7 @@ describe('runRestore', () => {
   })
 
   it('stays queued while a backup holds the lock', async () => {
-    ;(globalThis as Row).__torqvoiceBackupLock = { runId: 'other', since: Date.now() }
+    ;(globalThis as Row).__abcontrolBackupLock = { runId: 'other', since: Date.now() }
     const runId = addRun()
 
     const view = await runRestore(runId)
@@ -635,7 +635,7 @@ describe('runRestore', () => {
     expect(resticRestore).not.toHaveBeenCalled()
     expect(isRestoring(ORG)).toBe(false)
     // Somebody else's lock is left alone.
-    expect((globalThis as Row).__torqvoiceBackupLock).toEqual({
+    expect((globalThis as Row).__abcontrolBackupLock).toEqual({
       runId: 'other',
       since: expect.any(Number),
     })
@@ -686,7 +686,7 @@ describe('runRestore', () => {
     expect(logAudit).not.toHaveBeenCalled()
     expect(notify).not.toHaveBeenCalled()
     expect(isRestoring(ORG)).toBe(false)
-    expect((globalThis as Row).__torqvoiceBackupLock).toBeNull()
+    expect((globalThis as Row).__abcontrolBackupLock).toBeNull()
   })
 
   it('freezes the workshop while the restore runs and unfreezes it after', async () => {

@@ -37,13 +37,13 @@ export type PlanFeatures = {
   /** Scheduled backups to the workshop's own storage. */
   backups: boolean
   /**
-   * Backups Torqvoice runs for the workshop on the cloud instance, with
+   * Backups abcontrol runs for the workshop on the cloud instance, with
    * restore points the owner can go back to. Off on self-hosted by the
    * missing configuration, whatever this says.
    */
   platformBackups: boolean
   /**
-   * Fault code meanings from Torqvoice Codes, the code service Torqvoice runs.
+   * Fault code meanings from abcontrol Codes, the code service abcontrol runs.
    * Its own flag rather than `integrations`, so the free cloud plan can have
    * it: free workshops reading codes is what makes the service worth having.
    * Only checked on the cloud; the connector does not exist on a self-hosted
@@ -194,7 +194,7 @@ export function isCloudMode(): boolean {
 }
 
 /**
- * Torqvoice branding on invoices, quotes, inspections and share pages is a
+ * abcontrol branding on invoices, quotes, inspections and share pages is a
  * self-hosted matter: the free install carries the mark, the white-label
  * licence removes it. On the cloud instance nobody gets the mark, whatever
  * the plan. A new workshop downloading its first invoice from our own

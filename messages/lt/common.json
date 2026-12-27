@@ -1,5 +1,5 @@
 {
-  "brandName": "Torqvoice",
+  "brandName": "abcontrol",
   "buttons": {
     "signIn": "Prisijungti",
     "save": "Išsaugoti",
@@ -57,7 +57,7 @@
     "backToDashboard": "Grįžti į valdymo skydelį"
   },
   "updateBanner": {
-    "updated": "Torqvoice atnaujinta į {version}",
+    "updated": "abcontrol atnaujinta į {version}",
     "whatsNew": "Žiūrėti naujienas",
     "dismiss": "Uždaryti"
   },
@@ -83,8 +83,8 @@
       "down": "Ne, ne to tikėjausi",
       "askUp": "Kas jums patinka? (neprivaloma)",
       "askDown": "Kas veikė ne taip, kaip tikėjotės?",
-      "privacyIdentified": "Siunčiama Torqvoice komandai su jūsų el. pašto adresu, kad galėtume atsakyti.",
-      "privacyAnonymous": "Siunčiama Torqvoice komandai be jūsų vardo ir el. pašto adreso.",
+      "privacyIdentified": "Siunčiama abcontrol komandai su jūsų el. pašto adresu, kad galėtume atsakyti.",
+      "privacyAnonymous": "Siunčiama abcontrol komandai be jūsų vardo ir el. pašto adreso.",
       "skip": "Praleisti",
       "send": "Siųsti",
       "thanks": "Ačiū, jūsų komentaras išsiųstas.",
@@ -114,7 +114,7 @@
     "installOwn": "Įdiekite savo",
     "install": "Įdiegti",
     "installApp": "Įdiegti programą",
-    "installTorqvoice": "Įdiegti Torqvoice",
+    "installAbcontrol": "Įdiegti abcontrol",
     "dismiss": "Atmesti",
     "useCamera": "Naudoti kamerą",
     "enterManually": "Įvesti ranka",
@@ -129,7 +129,7 @@
       },
       "insecure": {
         "title": "Kamerai reikia HTTPS",
-        "body": "Naršyklės leidžia naudoti kamerą tik saugiu ryšiu, o šis puslapis atidarytas per HTTP ({host}). Atidarykite Torqvoice per HTTPS, kad galėtumėte skenuoti, arba įveskite kodą žemiau."
+        "body": "Naršyklės leidžia naudoti kamerą tik saugiu ryšiu, o šis puslapis atidarytas per HTTP ({host}). Atidarykite abcontrol per HTTPS, kad galėtumėte skenuoti, arba įveskite kodą žemiau."
       },
       "notFound": {
         "title": "Kamera nerasta",
@@ -149,8 +149,8 @@
     "title": "Atnaujinkite planą, kad tęstumėte",
     "maxCustomers": "Jūsų planas apima iki {limit} klientų, ir šis skaičius pasiektas. Atnaujinkite planą, kad pridėtumėte tiek, kiek reikia.",
     "maxUsers": "Jūsų planas apima {limit, plural, one {# komandos narį} few {# komandos narius} many {# komandos nario} other {# komandos narių}}. Atnaujinkite planą, kad pakviestumėte daugiau žmonių.",
-    "maxPlatformMail": "Jūsų planas leidžia išsiųsti iki {limit} el. laiškų per dieną iš Torqvoice adreso, o šiandienos limitas išnaudotas. Atnaujinkite planą, kad galėtumėte siųsti kiek reikia, arba išsiųskite likusius rytoj.",
-    "maxPlatformSms": "Jūsų planas leidžia išsiųsti iki {limit} SMS žinučių per dieną iš Torqvoice numerio, o šiandienos limitas išnaudotas. Atnaujinkite planą, kad gautumėte didesnį limitą, prijunkite savo SMS tiekėją, kad siųstumėte be limito, arba išsiųskite likusias rytoj.",
+    "maxPlatformMail": "Jūsų planas leidžia išsiųsti iki {limit} el. laiškų per dieną iš abcontrol adreso, o šiandienos limitas išnaudotas. Atnaujinkite planą, kad galėtumėte siųsti kiek reikia, arba išsiųskite likusius rytoj.",
+    "maxPlatformSms": "Jūsų planas leidžia išsiųsti iki {limit} SMS žinučių per dieną iš abcontrol numerio, o šiandienos limitas išnaudotas. Atnaujinkite planą, kad gautumėte didesnį limitą, prijunkite savo SMS tiekėją, kad siųstumėte be limito, arba išsiųskite likusias rytoj.",
     "generic": "Ši funkcija neįtraukta į jūsų dabartinį planą.",
     "featureNotIncluded": "{feature} neįtraukta į jūsų dabartinį planą.",
     "notNow": "Ne dabar"
@@ -214,7 +214,7 @@
     },
     "insecure": {
       "title": "Kamerai reikia HTTPS",
-      "body": "Naršyklės leidžia naudoti kamerą tik saugiu ryšiu, o šis puslapis atidarytas per HTTP ({host}). Atidarykite Torqvoice per HTTPS arba įkelkite failą."
+      "body": "Naršyklės leidžia naudoti kamerą tik saugiu ryšiu, o šis puslapis atidarytas per HTTP ({host}). Atidarykite abcontrol per HTTPS arba įkelkite failą."
     },
     "notFound": {
       "title": "Kamera nerasta",
@@ -248,7 +248,7 @@
     "signIn": "Prisijungti"
   },
   "connectionLost": {
-    "title": "Nepavyko pasiekti Torqvoice",
+    "title": "Nepavyko pasiekti abcontrol",
     "description": "Paskutinis pakeitimas galėjo būti neišsaugotas. Patikrinkite ryšį ir bandykite dar kartą."
   },
   "sendDocument": {

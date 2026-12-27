@@ -22,7 +22,7 @@ RUN npx prisma generate
 
 ENV NEXT_TELEMETRY_DISABLED=1
 
-# Browser source maps for PostHog error tracking, so an exception on Torqvoice
+# Browser source maps for PostHog error tracking, so an exception on abcontrol
 # Cloud names the file and line it came from instead of a minified chunk. The
 # image workflows set this to "on" only when they hold the upload key; any other
 # build (a fork, a self-hosted build, a plain docker build) leaves it off and

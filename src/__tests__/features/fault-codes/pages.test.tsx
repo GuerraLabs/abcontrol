@@ -658,7 +658,7 @@ describe('researching a fix online', () => {
         layout="page"
       />
     )
-    expect(screen.getByText('Checked by Torqvoice')).toBeInTheDocument()
+    expect(screen.getByText('Checked by abcontrol')).toBeInTheDocument()
     expect(screen.queryByText(/Check it against the car/)).not.toBeInTheDocument()
     unmount()
     h.research.mockResolvedValueOnce({ success: true, data: { outcome: 'busy' } })

@@ -284,7 +284,7 @@
   "notify": {
     "inAppTitle": "Drīz: {title}",
     "emailSubject": "Drīz: {title}, {when}",
-    "emailFooter": "Jūs iestatījāt šo paziņojumu darbnīcas kalendārā Torqvoice.",
+    "emailFooter": "Jūs iestatījāt šo paziņojumu darbnīcas kalendārā abcontrol.",
     "customerSubject": "Jūsu pieraksts darbnīcā {workshop}",
     "customerBody": "Labdien, {name}! Atgādinām par jūsu pierakstu darbnīcā {workshop} {when}. Uz redzēšanos."
   }

@@ -26,7 +26,7 @@ const nb = (await import('../../../../messages/nb/messages.json')).default as {
 }
 
 describe('the refusal a person reads', () => {
-  it('tells a workshop on the Torqvoice account to connect its own provider', async () => {
+  it('tells a workshop on the abcontrol account to connect its own provider', async () => {
     const refused = new SmsCountryRefusedError()
     refused.platform = true
 

@@ -279,7 +279,7 @@ export async function POST(request: NextRequest) {
     const invoicePrefix = sequence.prefix
     let nextInvoiceNum = sequence.first
 
-    // Map LubeLog vehicle IDs → Torqvoice vehicle IDs
+    // Map LubeLog vehicle IDs → abcontrol vehicle IDs
     const vehicleIdMap = new Map<number, string>()
 
     // Compute highest mileage per vehicle from service records

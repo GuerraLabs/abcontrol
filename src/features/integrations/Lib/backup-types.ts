@@ -33,7 +33,7 @@ export type BackupRunStatus = 'queued' | 'running' | 'done' | 'failed' | 'skippe
 export type BackupTrigger = 'scheduled' | 'manual' | 'restore'
 /**
  * Which repository: a destination the workshop connected, or the one
- * Torqvoice keeps for it on the cloud instance.
+ * abcontrol keeps for it on the cloud instance.
  */
 export type BackupKind = 'destination' | 'platform'
 

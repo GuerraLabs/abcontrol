@@ -19,12 +19,12 @@ export async function GET(request: NextRequest) {
     return new NextResponse(exampleJson(), {
       headers: {
         'Content-Type': 'application/json; charset=utf-8',
-        'Content-Disposition': 'attachment; filename="torqvoice-fault-codes-example.json"',
+        'Content-Disposition': 'attachment; filename="abcontrol-fault-codes-example.json"',
       },
     })
   }
   return spreadsheetTemplateResponse({
-    fileBase: 'torqvoice-fault-codes-example',
+    fileBase: 'abcontrol-fault-codes-example',
     sheetName: 'Fault codes',
     headers: EXAMPLE_HEADERS,
     rows: exampleSheetRows(),

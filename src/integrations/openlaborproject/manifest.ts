@@ -4,7 +4,7 @@ import type { ConnectorManifest } from '@/features/integrations/Lib/types'
 
 /**
  * The variable that holds a key the server uses for every workshop, for
- * when Torqvoice pays for Open Labor Project on the workshops' behalf.
+ * when abcontrol pays for Open Labor Project on the workshops' behalf.
  * Unset, every workshop brings its own key. Set, a workshop that leaves its
  * key empty uses this one, and answers fetched with it serve every workshop.
  */
