@@ -168,8 +168,8 @@ const SortablePartRow = memo(function SortablePartRow({
       className={cn(
         // Stacked card while the editor is narrow, one table row once its
         // container is wide enough to hold every column at a usable size
-        'grid grid-cols-[auto_1fr] gap-2 rounded-lg border p-2',
-        '@2xl:grid-cols-[auto_1fr_2fr_0.6fr_0.9fr_0.9fr_0.9fr_0.9fr_auto] @2xl:rounded-none @2xl:border-0 @2xl:p-0',
+        'grid grid-cols-[auto_minmax(0,1fr)] gap-2 rounded-lg border p-2',
+        '@2xl:grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)_minmax(0,0.8fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_auto] @2xl:rounded-none @2xl:border-0 @2xl:p-0',
         isDragging && dragEnabled && 'z-10 opacity-75'
       )}
     >
@@ -239,13 +239,17 @@ const SortablePartRow = memo(function SortablePartRow({
                 step="any"
                 value={part.quantity}
                 onChange={(e) => updatePart(index, 'quantity', e.target.value)}
-                className={cn(part.unit && 'pr-9')}
+                // No spinner beside a unit: the two together hid the figure.
+                className={cn(
+                  part.unit &&
+                    'pl-2 pr-7 [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none'
+                )}
                 {...lineFieldInvalidProps(errorId('quantity'), issues.quantity)}
                 // A line total past the limit has no box of its own to put the cursor in.
                 data-line-total-error={issues.total ? '' : undefined}
               />
               {part.unit && (
-                <span className="pointer-events-none absolute right-2 top-1/2 max-w-8 -translate-y-1/2 truncate text-xs text-muted-foreground">
+                <span className="pointer-events-none absolute right-2 top-1/2 max-w-5 -translate-y-1/2 truncate text-xs text-muted-foreground">
                   {part.unit}
                 </span>
               )}
@@ -564,7 +568,7 @@ export function PartsEditor({
               <option key={category} value={category} />
             ))}
           </datalist>
-          <div className="hidden grid-cols-[auto_1fr_2fr_0.6fr_0.9fr_0.9fr_0.9fr_0.9fr_auto] gap-2 text-xs font-medium text-muted-foreground @2xl:grid">
+          <div className="hidden grid-cols-[auto_minmax(0,1fr)_minmax(0,2fr)_minmax(0,0.8fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_auto] gap-2 text-xs font-medium text-muted-foreground @2xl:grid">
             <span className="w-6" />
             <span>{t('partNumber')}</span>
             <span>{t('name')}</span>

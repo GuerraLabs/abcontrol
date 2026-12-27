@@ -457,7 +457,7 @@ export function LaborPresetForm({
           <DialogBody className="space-y-4">
             {mode === 'single' ? (
               <div className="space-y-2">
-                <div className="hidden grid-cols-[2fr_1fr_1fr_auto] gap-2 text-xs font-medium text-muted-foreground sm:grid">
+                <div className="hidden grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2 text-xs font-medium text-muted-foreground sm:grid">
                   <span>{t('form.singleNameLabel')}</span>
                   <span>{t('form.itemQtyOrHours')}</span>
                   <span>{t('form.itemRate')}</span>
@@ -466,7 +466,7 @@ export function LaborPresetForm({
 
                 {singleItems.map((item, i) => (
                   <div key={i} className="space-y-2">
-                    <div className="grid grid-cols-2 gap-2 sm:grid-cols-[2fr_1fr_1fr_auto]">
+                    <div className="grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto]">
                       <div className="col-span-2 flex gap-2 sm:col-span-1">
                         <Input
                           id={nameFieldId(i)}
@@ -573,7 +573,7 @@ export function LaborPresetForm({
                     </Button>
                   </div>
 
-                  <div className="hidden grid-cols-[2fr_1fr_1fr_auto] gap-2 text-xs font-medium text-muted-foreground sm:grid">
+                  <div className="hidden grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2 text-xs font-medium text-muted-foreground sm:grid">
                     <span>{t('form.itemDescription')}</span>
                     <span>{t('form.itemQtyOrHours')}</span>
                     <span>{t('form.itemRate')}</span>
@@ -581,7 +581,10 @@ export function LaborPresetForm({
                   </div>
 
                   {items.map((item, i) => (
-                    <div key={i} className="grid grid-cols-2 gap-2 sm:grid-cols-[2fr_1fr_1fr_auto]">
+                    <div
+                      key={i}
+                      className="grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_auto]"
+                    >
                       <div className="col-span-2 flex gap-2 sm:col-span-1">
                         <Input
                           id={nameFieldId(i)}
