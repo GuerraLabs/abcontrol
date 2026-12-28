@@ -54,6 +54,7 @@ import { useRememberedSort } from '@/hooks/use-remembered-sort'
 import { LIST_STATUS_TABS, type ListStatus, rememberListStatus } from '@/lib/list-status-preference'
 import { rememberCompletedOnly } from '@/lib/completed-only-preference'
 import { ListEmpty } from '@/components/list-empty'
+import { buyerName } from '@/lib/buyer-tax-id'
 import { vehicleName } from '@/lib/vehicle-name'
 import { BillingDateRange, type DayRange } from '@/features/billing/Components/BillingDateRange'
 import {
@@ -101,6 +102,7 @@ interface BillingRecord {
     id: string
     name: string
   } | null
+  buyerTaxId?: string | null
 }
 
 interface GroupTotals {
@@ -722,7 +724,7 @@ export default function BillingClient({
                           ? record.title
                           : show.has('invoice')
                             ? record.invoiceNumber || '\u2014'
-                            : (record.customer?.name ?? '\u2014')}
+                            : (buyerName(record) ?? '\u2014')}
                       </span>
                       {show.has('total') && (
                         <span className="shrink-0 font-semibold">{fmt(record.totalAmount)}</span>
@@ -741,7 +743,7 @@ export default function BillingClient({
                       )}
                       {show.has('customer') &&
                         (show.has('title') || show.has('invoice')) &&
-                        record.customer && <p className="truncate">{record.customer.name}</p>}
+                        buyerName(record) && <p className="truncate">{buyerName(record)}</p>}
                     </div>
                     <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
                       {show.has('status') && getStatusBadge(record.status)}
@@ -951,14 +953,14 @@ export default function BillingClient({
                       {show.has('title') && (
                         <TableCell>
                           <p className="truncate">{record.title}</p>
-                          {show.has('customer') && record.customer && (
+                          {show.has('customer') && buyerName(record) && (
                             <p
                               className={cn(
                                 'truncate text-xs text-muted-foreground',
                                 customerUnderTitle
                               )}
                             >
-                              {record.customer.name}
+                              {buyerName(record)}
                             </p>
                           )}
                           {show.has('vehicle') && record.vehicle && (
@@ -996,7 +998,7 @@ export default function BillingClient({
                               {record.customer.name}
                             </TableCellLink>
                           ) : (
-                            '\u2014'
+                            (buyerName(record) ?? '\u2014')
                           )}
                         </TableCell>
                       )}

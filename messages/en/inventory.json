@@ -45,20 +45,26 @@
     "selectLoaded": "Select all {count, number} shown"
   },
   "markup": {
-    "title": "Apply Markup to All Parts",
-    "intro": "Sets the sell price of your parts to their cost plus a percentage.",
+    "title": "Markup catalogue",
+    "intro": "A markup over cost for each supplier and category. Each pair can only have one.",
     "percentLabel": "Markup %",
-    "percentHint": "Enter 30 to add 30% on top of the cost.",
     "percentInvalid": "The markup must be higher than -100%.",
-    "exampleTitle": "Example",
-    "exampleMarkup": "Markup {percent}%",
     "cancel": "Cancel",
-    "apply": "Apply",
     "overrideExisting": "Override existing sell prices",
-    "overrideExistingHint": "All parts will be updated, including those with an existing sell price.",
+    "overrideExistingHint": "All parts covered by a markup will be updated, including those with an existing sell price.",
     "skipExistingHint": "Only parts without a sell price will be updated.",
-    "newPartsNote": "New parts fill in {sellPrice} at this markup when you enter the {unitCost}.",
-    "settingsNote": "{setting} under {settings} > {workshop} is a separate setting, added when parts go on a job."
+    "newPartsNote": "New parts fill in {sellPrice} at their markup when you enter the {unitCost}.",
+    "allSuppliers": "All suppliers",
+    "allCategories": "All categories",
+    "addRule": "Add markup",
+    "removeRule": "Remove markup",
+    "duplicate": "This supplier and category already have a markup.",
+    "noRules": "No markups yet. Add one to price parts from their cost.",
+    "precedenceNote": "The most specific markup is used: supplier and category first, then the supplier, then the category, and last the one for all.",
+    "save": "Save",
+    "saveAndApply": "Save and apply to parts",
+    "loading": "Loading markups",
+    "loadFailed": "Could not load the markups. Close this and try again."
   },
   "errors": {
     "deleteFailed": "Failed to delete part",
@@ -148,7 +154,14 @@
     "tagTooLong": "A tag can be at most {max} characters. Shorten it before saving.",
     "trackStock": "Track stock",
     "trackStockHint": "Turn off for fees and consumables you charge but never count.",
-    "trackStockOffNote": "Saving sets the quantity to zero and notes it in the stock history. Jobs no longer change it."
+    "trackStockOffNote": "Saving sets the quantity to zero and notes it in the stock history. Jobs no longer change it.",
+    "supplierSelect": "Select supplier...",
+    "supplierNone": "No supplier",
+    "supplierEmpty": "No suppliers found",
+    "categoryNoneOption": "No category",
+    "locationSelect": "Select location...",
+    "locationNone": "No location",
+    "locationEmpty": "No locations found"
   },
   "openMenu": "Open menu",
   "history": {
@@ -234,6 +247,79 @@
       "forbidden": "You don't have permission to add these parts.",
       "failed": "The invoice could not be read. Try again.",
       "save": "The parts could not be put in stock. Try again."
+    }
+  },
+  "categoryNames": {
+    "bodyExterior": "Body & Exterior",
+    "brakes": "Brakes",
+    "cooling": "Cooling",
+    "electrical": "Electrical",
+    "emissions": "Emissions",
+    "engine": "Engine",
+    "exhaust": "Exhaust",
+    "filters": "Filters",
+    "fluids": "Fluids & Lubricants",
+    "harvest": "Harvest Parts",
+    "hvac": "HVAC",
+    "hydraulics": "Hydraulics",
+    "ignition": "Ignition",
+    "safety": "Safety",
+    "suspension": "Suspension",
+    "tires": "Tires",
+    "transmission": "Transmission",
+    "undercarriage": "Undercarriage"
+  },
+  "catalog": {
+    "name": "Name",
+    "nameRequired": "Name *",
+    "phone": "Phone",
+    "email": "Email",
+    "notes": "Notes",
+    "description": "Description",
+    "parts": "Parts",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNamed": "Edit {name}",
+    "deleteNamed": "Delete {name}",
+    "cancel": "Cancel",
+    "save": "Save",
+    "noMatch": "Nothing matches your search.",
+    "error": "Error",
+    "saveFailed": "Failed to save",
+    "deleteFailed": "Failed to delete"
+  },
+  "suppliers": {
+    "searchPlaceholder": "Search suppliers...",
+    "add": "Add supplier",
+    "edit": "Edit supplier",
+    "formHint": "Parts take the supplier's name, phone and email from here.",
+    "namePlaceholder": "AutoParts Inc.",
+    "empty": "No suppliers yet",
+    "emptyHint": "Add the companies you buy parts from, then choose them on each part.",
+    "deleteTitle": "Delete supplier",
+    "deleteDescription": "Delete {name}? A supplier that parts or markups use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a supplier with this name.",
+      "notFound": "Supplier not found.",
+      "inUse": "This supplier is used by parts or markups, so it cannot be deleted.",
+      "notListed": "This supplier is not in the list, and your role cannot add suppliers."
+    }
+  },
+  "stockLocations": {
+    "searchPlaceholder": "Search locations...",
+    "add": "Add location",
+    "edit": "Edit location",
+    "formHint": "A shelf, bin or room where parts are kept.",
+    "namePlaceholder": "Shelf A-3",
+    "empty": "No locations yet",
+    "emptyHint": "Add the shelves and rooms where you keep parts, then choose them on each part.",
+    "deleteTitle": "Delete location",
+    "deleteDescription": "Delete {name}? A location that parts use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a location with this name.",
+      "notFound": "Location not found.",
+      "inUse": "Parts are kept in this location, so it cannot be deleted.",
+      "notListed": "This location is not in the list, and your role cannot add locations."
     }
   }
 }

@@ -40,6 +40,7 @@ export async function getOrganizationDetails(organizationId: string) {
         where: { organizationId },
         select: {
           role: true,
+          customRole: { select: { name: true } },
           user: {
             select: { id: true, name: true, email: true, lastSeen: true },
           },
@@ -83,6 +84,7 @@ export async function getOrganizationDetails(organizationId: string) {
         name: m.user.name,
         email: m.user.email,
         role: m.role,
+        roleName: m.customRole?.name ?? null,
         lastSeen: m.user.lastSeen?.toISOString() ?? null,
       })),
     }

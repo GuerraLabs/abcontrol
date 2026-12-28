@@ -74,7 +74,9 @@
     "calendar": "Календар",
     "messages": "Съобщения",
     "inspections": "Инспекции",
-    "inspectionDetails": "Данни за инспекцията"
+    "inspectionDetails": "Данни за инспекцията",
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   },
   "search": "Търсене...",
   "readMore": "Прочетете повече",
@@ -91,7 +93,6 @@
     "person": "Добави човек",
     "appointment": "Запазен час"
   },
-  "purchaseWhiteLabel": "Закупи версия със собствена марка",
   "licenseExpired": "Лицензът Ви е изтекъл. Някои функции може да са ограничени.",
   "licenseExpiresTomorrow": "Лицензът Ви изтича утре.",
   "licenseExpiresDays": "Лицензът Ви изтича след {days} дни.",
@@ -160,6 +161,8 @@
       "customers": "{used} / {limit, plural, one {# клиент} other {# клиенти}}",
       "endsIn": "Изтича след {days, plural, =0 {по-малко от ден} one {# ден} other {# дни}}",
       "upgrade": "Надстрой"
-    }
+    },
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   }
 }

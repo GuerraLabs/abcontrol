@@ -74,7 +74,9 @@
     "calendar": "Календарь",
     "messages": "Сообщения",
     "inspections": "Осмотры",
-    "inspectionDetails": "Детали осмотра"
+    "inspectionDetails": "Детали осмотра",
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   },
   "search": "Поиск...",
   "readMore": "Подробнее",
@@ -91,7 +93,6 @@
     "person": "Добавить человека",
     "appointment": "Запись"
   },
-  "purchaseWhiteLabel": "Купить White-Label",
   "licenseExpired": "Ваша лицензия истекла. Функции могут быть ограничены.",
   "licenseExpiresTomorrow": "Ваша лицензия истекает завтра.",
   "licenseExpiresDays": "Ваша лицензия истекает через {days} дней.",
@@ -160,6 +161,8 @@
       "customers": "{used} из {limit, plural, one {# клиента} few {# клиентов} many {# клиентов} other {# клиента}}",
       "endsIn": "Закончится через {days, plural, =0 {меньше дня} one {# день} few {# дня} many {# дней} other {# дня}}",
       "upgrade": "Обновить тариф"
-    }
+    },
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   }
 }

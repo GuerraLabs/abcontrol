@@ -1,8 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { useFormatter, useTranslations } from 'next-intl'
-import { Loader2 } from 'lucide-react'
+import { useTranslations } from 'next-intl'
+import { Loader2, Plus, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import {
   Dialog,
@@ -14,186 +14,272 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
-import { Label } from '@/components/ui/label'
+import { SearchableSelect } from '@/components/ui/searchable-select'
 import { Switch } from '@/components/ui/switch'
-import { useFormatCurrency } from '@/components/currency-settings-context'
 import { useGlassModal } from '@/components/glass-modal'
-import { applyMarkupToAll } from '@/features/inventory/Actions/inventoryActions'
+import { savePartMarkups } from '@/features/inventory/Actions/partMarkupActions'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
+import { usePartFormOptions } from '@/features/inventory/Components/usePartFormOptions'
 import {
-  multiplierFromMarkupPercent,
-  priceFromCostAndMultiplier,
-} from '@/features/inventory/Lib/partPricing'
-import { setSetting } from '@/features/settings/Actions/settingsActions'
-import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
+  duplicateMarkupRules,
+  MAX_MARKUP_RULES,
+  type PartMarkupRule,
+} from '@/features/inventory/Lib/partMarkups'
 
-/** What the worked example prices. A round number reads the same in any currency. */
-const EXAMPLE_COST = 100
+/** Stands for every supplier or category in the dropdowns; a rule keeps it as ''. */
+const ALL = '__all__'
 
 interface ApplyMarkupDialogProps {
   open: boolean
   onOpenChange: (open: boolean) => void
-  /** The markup the dialog opens with, as a percentage: 30 for cost + 30%. */
+  /** The percentage a workshop with no markups yet starts from: 30 for cost + 30%. */
   initialPercent: number
-  /** Called with the saved multiplier once the catalog is repriced. */
-  onApplied: (multiplier: number) => void
+  /** Called once the catalogue is saved, with the parts priced by it or not. */
+  onSaved: () => void
 }
 
 /**
- * Reprices the inventory catalog from cost plus a percentage, and saves that
- * percentage as what a new part's sell price fills in with.
- *
- * The markup is asked for as a percentage and shown as a worked example before
- * anything is applied. It used to be a bare multiplier, which sat next to a
- * percentage setting of nearly the same name: 30 typed for "30%" priced every
- * part at thirty times its cost, and the only clue was a line of small grey
- * text.
+ * The markup catalogue: a percentage over cost per supplier and category,
+ * either of which can be all of them. It fills in the sell price of new parts,
+ * and prices the parts in stock when asked to.
  */
 export function ApplyMarkupDialog({
   open,
   onOpenChange,
   initialPercent,
-  onApplied,
+  onSaved,
 }: ApplyMarkupDialogProps) {
   const t = useTranslations('inventory')
-  // Held here rather than in the form: the form is remounted every time the
-  // dialog opens, and a run that is still going must outlive that. While it is
-  // set the dialog cannot be dismissed, so it cannot be reopened to start a
-  // second catalog-wide update over the first.
-  const [applying, setApplying] = useState(false)
+  const options = usePartFormOptions(open)
+  // Held here rather than in the form: while a save is going the dialog cannot
+  // be dismissed, so it cannot be reopened to start a second one over it.
+  const [saving, setSaving] = useState(false)
 
   return (
     <Dialog
       open={open}
       onOpenChange={(next) => {
-        if (!applying) onOpenChange(next)
+        if (!saving) onOpenChange(next)
       }}
     >
-      <DialogContent className="sm:max-w-md" showCloseButton={!applying}>
+      <DialogContent className="max-h-[90vh] sm:max-w-3xl" showCloseButton={!saving}>
         <DialogHeader>
           <DialogTitle>{t('markup.title')}</DialogTitle>
           <DialogDescription>{t('markup.intro')}</DialogDescription>
         </DialogHeader>
-        {/* Mounted with the dialog, so a percentage that was typed and then
-            cancelled is gone the next time it opens. */}
-        <ApplyMarkupForm
-          initialPercent={initialPercent}
-          applying={applying}
-          onApplyingChange={setApplying}
-          onCancel={() => onOpenChange(false)}
-          onApplied={(multiplier) => {
-            onApplied(multiplier)
-            onOpenChange(false)
-          }}
-        />
+        {options.loaded ? (
+          <MarkupCatalogForm
+            suppliers={options.suppliers}
+            categories={options.categories}
+            markups={options.markups}
+            initialPercent={initialPercent}
+            saving={saving}
+            onSavingChange={setSaving}
+            onCancel={() => onOpenChange(false)}
+            onSaved={() => {
+              onSaved()
+              onOpenChange(false)
+            }}
+          />
+        ) : (
+          <DialogBody className="flex justify-center py-10 text-sm text-muted-foreground">
+            {options.failed ? (
+              t('markup.loadFailed')
+            ) : (
+              <Loader2 className="h-5 w-5 animate-spin" aria-label={t('markup.loading')} />
+            )}
+          </DialogBody>
+        )}
       </DialogContent>
     </Dialog>
   )
 }
 
-function ApplyMarkupForm({
+interface Row {
+  key: number
+  supplier: string
+  category: string
+  percent: string
+}
+
+function readPercent(text: string): number | null {
+  const percent = text.trim() === '' ? Number.NaN : Number(text)
+  return Number.isFinite(percent) && percent > -100 && percent <= 100_000 ? percent : null
+}
+
+function MarkupCatalogForm({
+  suppliers,
+  categories,
+  markups,
   initialPercent,
-  applying,
-  onApplyingChange,
+  saving,
+  onSavingChange,
   onCancel,
-  onApplied,
+  onSaved,
 }: {
+  suppliers: string[]
+  categories: string[]
+  markups: PartMarkupRule[]
   initialPercent: number
-  applying: boolean
-  onApplyingChange: (applying: boolean) => void
+  saving: boolean
+  onSavingChange: (saving: boolean) => void
   onCancel: () => void
-  onApplied: (multiplier: number) => void
+  onSaved: () => void
 }) {
   const t = useTranslations('inventory')
-  const tSettings = useTranslations('settings')
-  const tNav = useTranslations('navigation')
-  const format = useFormatter()
-  const formatCurrency = useFormatCurrency()
   const modal = useGlassModal()
-  const [percent, setPercent] = useState(String(initialPercent))
+  const categoryLabel = usePartCategoryLabel()
+  const [rows, setRows] = useState<Row[]>(() =>
+    (markups.length > 0 ? markups : [{ supplier: '', category: '', percent: initialPercent }]).map(
+      (rule, key) => ({ ...rule, key, percent: String(rule.percent) })
+    )
+  )
+  const [nextKey, setNextKey] = useState(rows.length)
   const [overrideExisting, setOverrideExisting] = useState(false)
 
-  const multiplier = multiplierFromMarkupPercent(percent)
-  const invalid = percent.trim() !== '' && multiplier === null
-  const examplePrice =
-    multiplier === null ? null : priceFromCostAndMultiplier(EXAMPLE_COST, multiplier)
+  const duplicates = duplicateMarkupRules(rows)
+  const invalid = rows.some((row) => readPercent(row.percent) === null)
+  const blocked = saving || invalid || duplicates.size > 0
 
-  const handleApply = async () => {
-    if (multiplier === null || applying) return
-    onApplyingChange(true)
+  const change = (key: number, values: Partial<Row>) =>
+    setRows((all) => all.map((row) => (row.key === key ? { ...row, ...values } : row)))
+
+  // A name a rule still uses stays on offer after it is gone from the list.
+  const withCurrent = (names: string[], current: string) =>
+    current && !names.includes(current) ? [current, ...names] : names
+
+  const save = async (apply: boolean) => {
+    if (blocked) return
+    onSavingChange(true)
     try {
-      const result = await applyMarkupToAll({ multiplier, overrideExisting })
+      const result = await savePartMarkups({
+        rules: rows.map(({ supplier, category, percent }) => ({
+          supplier,
+          category,
+          percent: readPercent(percent) ?? 0,
+        })),
+        apply,
+        overrideExisting,
+      })
       if (!result.success) {
         modal.open('error', t('errors.error'), result.error || t('errors.applyFailed'))
         return
       }
-      // Saved only once the catalog has been repriced with it. Sent alongside
-      // the update, a markup the update refused was remembered all the same.
-      await setSetting(SETTING_KEYS.INVENTORY_MARKUP_MULTIPLIER, String(multiplier))
-      onApplied(multiplier)
+      onSaved()
     } catch {
       modal.open('error', t('errors.error'), t('errors.applyFailed'))
     } finally {
-      onApplyingChange(false)
+      onSavingChange(false)
     }
   }
 
   return (
     <>
       <DialogBody className="space-y-5">
-        <div className="space-y-2">
-          <Label htmlFor="markupPercent">{t('markup.percentLabel')}</Label>
-          <div className="flex items-center gap-2">
-            <Input
-              id="markupPercent"
-              type="number"
-              inputMode="decimal"
-              min="-99.99"
-              step="0.1"
-              className="w-28"
-              value={percent}
-              onChange={(e) => setPercent(e.target.value)}
-              aria-invalid={invalid}
-              aria-describedby="markupPercentHint"
-            />
-            <span className="text-sm text-muted-foreground" aria-hidden="true">
-              %
-            </span>
-          </div>
-          <p
-            id="markupPercentHint"
-            className={invalid ? 'text-xs text-destructive' : 'text-xs text-muted-foreground'}
+        <div className="space-y-3">
+          <div
+            className="hidden gap-2 text-xs font-medium text-muted-foreground sm:grid sm:grid-cols-[1fr_1fr_7rem_2.25rem]"
+            aria-hidden="true"
           >
-            {invalid ? t('markup.percentInvalid') : t('markup.percentHint')}
-          </p>
-        </div>
-
-        {examplePrice !== null && (
-          <div className="rounded-md border bg-muted/40 p-3" aria-live="polite">
-            <p className="text-xs font-medium text-muted-foreground">{t('markup.exampleTitle')}</p>
-            <dl className="mt-2 grid grid-cols-3 gap-3">
-              <div>
-                <dt className="text-xs text-muted-foreground">{t('form.unitCost')}</dt>
-                <dd className="text-sm tabular-nums">{formatCurrency(EXAMPLE_COST)}</dd>
-              </div>
-              <div>
-                <dt className="text-xs text-muted-foreground">
-                  {t('markup.exampleMarkup', {
-                    percent: format.number(Number(percent), { maximumFractionDigits: 2 }),
-                  })}
-                </dt>
-                <dd className="text-sm tabular-nums">
-                  {formatCurrency(examplePrice - EXAMPLE_COST)}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs text-muted-foreground">{t('form.sellPrice')}</dt>
-                <dd className="text-sm font-semibold tabular-nums">
-                  {formatCurrency(examplePrice)}
-                </dd>
-              </div>
-            </dl>
+            <span>{t('form.supplier')}</span>
+            <span>{t('form.category')}</span>
+            <span>{t('markup.percentLabel')}</span>
           </div>
-        )}
+          <ul className="space-y-3 sm:space-y-2">
+            {rows.map((row, index) => {
+              const duplicate = duplicates.has(index)
+              const badPercent = readPercent(row.percent) === null
+              const errorId = `markup-error-${row.key}`
+              return (
+                <li key={row.key} className="space-y-1">
+                  <div className="grid grid-cols-[1fr_2.25rem] items-center gap-2 rounded-md border p-2 sm:grid-cols-[1fr_1fr_7rem_2.25rem] sm:rounded-none sm:border-0 sm:p-0">
+                    <SearchableSelect
+                      className="col-span-2 sm:col-span-1"
+                      aria-label={t('form.supplier')}
+                      aria-invalid={duplicate}
+                      aria-describedby={duplicate ? errorId : undefined}
+                      value={row.supplier || ALL}
+                      onValueChange={(v) => change(row.key, { supplier: v === ALL ? '' : v })}
+                      options={[
+                        { value: ALL, label: t('markup.allSuppliers') },
+                        ...withCurrent(suppliers, row.supplier).map((name) => ({
+                          value: name,
+                          label: name,
+                        })),
+                      ]}
+                    />
+                    <SearchableSelect
+                      className="col-span-2 sm:col-span-1"
+                      aria-label={t('form.category')}
+                      aria-invalid={duplicate}
+                      aria-describedby={duplicate ? errorId : undefined}
+                      value={row.category || ALL}
+                      onValueChange={(v) => change(row.key, { category: v === ALL ? '' : v })}
+                      options={[
+                        { value: ALL, label: t('markup.allCategories') },
+                        ...withCurrent(categories, row.category).map((name) => ({
+                          value: name,
+                          label: categoryLabel(name),
+                          keywords: name,
+                        })),
+                      ]}
+                    />
+                    <div className="flex items-center gap-1.5">
+                      <Input
+                        type="number"
+                        inputMode="decimal"
+                        min="-99.99"
+                        step="any"
+                        value={row.percent}
+                        onChange={(e) => change(row.key, { percent: e.target.value })}
+                        aria-label={t('markup.percentLabel')}
+                        aria-invalid={badPercent}
+                        aria-describedby={badPercent ? errorId : undefined}
+                      />
+                      <span className="text-sm text-muted-foreground" aria-hidden="true">
+                        %
+                      </span>
+                    </div>
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="icon"
+                      className="text-muted-foreground"
+                      onClick={() => setRows((all) => all.filter(({ key }) => key !== row.key))}
+                      aria-label={t('markup.removeRule')}
+                      title={t('markup.removeRule')}
+                    >
+                      <Trash2 className="h-4 w-4" />
+                    </Button>
+                  </div>
+                  {(duplicate || badPercent) && (
+                    <p id={errorId} className="text-xs text-destructive">
+                      {duplicate ? t('markup.duplicate') : t('markup.percentInvalid')}
+                    </p>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
+          {rows.length === 0 && (
+            <p className="rounded-md border border-dashed p-4 text-center text-sm text-muted-foreground">
+              {t('markup.noRules')}
+            </p>
+          )}
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            disabled={rows.length >= MAX_MARKUP_RULES}
+            onClick={() => {
+              setRows((all) => [...all, { key: nextKey, supplier: '', category: '', percent: '' }])
+              setNextKey(nextKey + 1)
+            }}
+          >
+            <Plus className="mr-1 h-3.5 w-3.5" />
+            {t('markup.addRule')}
+          </Button>
+        </div>
 
         <div className="space-y-2">
           <label className="flex items-center gap-2">
@@ -206,28 +292,25 @@ function ApplyMarkupForm({
         </div>
 
         <ul className="list-disc space-y-1 pl-4 text-xs text-muted-foreground">
+          <li>{t('markup.precedenceNote')}</li>
           <li>
             {t('markup.newPartsNote', {
               sellPrice: t('form.sellPrice'),
               unitCost: t('form.unitCost'),
             })}
           </li>
-          <li>
-            {t('markup.settingsNote', {
-              setting: tSettings('workshop.defaultMarkupPercent'),
-              settings: tNav('breadcrumbs.settings'),
-              workshop: tNav('breadcrumbs.workshop'),
-            })}
-          </li>
         </ul>
       </DialogBody>
       <DialogFooter>
-        <Button variant="outline" onClick={onCancel} disabled={applying}>
+        <Button variant="outline" onClick={onCancel} disabled={saving}>
           {t('markup.cancel')}
         </Button>
-        <Button onClick={handleApply} disabled={applying || multiplier === null}>
-          {applying && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-          {t('markup.apply')}
+        <Button variant="outline" onClick={() => save(false)} disabled={blocked}>
+          {t('markup.save')}
+        </Button>
+        <Button onClick={() => save(true)} disabled={blocked || rows.length === 0}>
+          {saving && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+          {t('markup.saveAndApply')}
         </Button>
       </DialogFooter>
     </>

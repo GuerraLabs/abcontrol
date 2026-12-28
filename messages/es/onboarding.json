@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Esta instalación ya tiene su taller",
     "description": "abcontrol aquí gestiona un taller, y ya está configurado. Para trabajar en él, pide a su propietario que invite a {email} desde Configuración, luego Equipo.",
-    "signOut": "Cerrar sesión"
+    "signOut": "Cerrar sesión",
+    "noWorkshopTitle": "Aún no perteneces a ninguna empresa",
+    "noWorkshopDescription": "Las empresas las crea el administrador de la plataforma. Para trabajar en una, pide a su propietario que invite a {email} desde Configuración, luego Equipo."
   },
   "setup": {
     "stepsLabel": "Pasos de configuración",

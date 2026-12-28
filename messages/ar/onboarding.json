@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "هذه النسخة لديها ورشتها بالفعل",
     "description": "يدير abcontrol هنا ورشة واحدة، وقد جرى إعدادها. للعمل فيها، اطلب من مالكها دعوة {email} من الإعدادات، ثم الفريق.",
-    "signOut": "تسجيل الخروج"
+    "signOut": "تسجيل الخروج",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "خطوات الإعداد",

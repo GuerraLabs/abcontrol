@@ -21,6 +21,18 @@ class NoResize {
 }
 vi.stubGlobal('ResizeObserver', NoResize)
 
+vi.mock('@/features/inventory/Components/usePartFormOptions', () => ({
+  usePartFormOptions: () => ({
+    suppliers: [],
+    locations: [],
+    categories: [],
+    markups: [],
+    canAddSupplier: false,
+    canAddLocation: false,
+    loaded: true,
+    failed: false,
+  }),
+}))
 vi.mock('next/navigation', () => ({ useRouter: () => ({ refresh: vi.fn(), push: vi.fn() }) }))
 vi.mock('@/lib/analytics', () => ({ track: vi.fn() }))
 vi.mock('sonner', () => ({ toast: { success: vi.fn(), error: vi.fn(), loading: vi.fn() } }))

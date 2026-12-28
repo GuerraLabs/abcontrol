@@ -45,20 +45,26 @@
     "selectLoaded": "Seleccionar los {count, number} mostrados"
   },
   "markup": {
-    "title": "Aplicar margen a todas las piezas",
-    "intro": "Establece el precio de venta de las piezas en su coste más un porcentaje.",
+    "title": "Catálogo de márgenes",
+    "intro": "Un margen sobre el costo por proveedor y categoría. Cada combinación solo puede tener uno.",
     "percentLabel": "Margen %",
-    "percentHint": "Escribe 30 para añadir un 30% sobre el coste.",
     "percentInvalid": "El margen debe ser superior a -100%.",
-    "exampleTitle": "Ejemplo",
-    "exampleMarkup": "Margen {percent}%",
     "cancel": "Cancelar",
-    "apply": "Aplicar",
     "overrideExisting": "Sobrescribir precios de venta existentes",
-    "overrideExistingHint": "Se actualizarán todas las piezas, incluidas las que ya tienen precio de venta.",
+    "overrideExistingHint": "Se actualizarán todas las piezas que tengan un margen, incluidas las que ya tienen precio de venta.",
     "skipExistingHint": "Solo se actualizarán las piezas sin precio de venta.",
-    "newPartsNote": "En las piezas nuevas, {sellPrice} se rellena con este margen al introducir {unitCost}.",
-    "settingsNote": "{setting} en {settings} > {workshop} es un ajuste distinto, que se aplica cuando las piezas se añaden a un trabajo."
+    "newPartsNote": "En las piezas nuevas, {sellPrice} se rellena con su margen al introducir {unitCost}.",
+    "allSuppliers": "Todos los proveedores",
+    "allCategories": "Todas las categorías",
+    "addRule": "Agregar margen",
+    "removeRule": "Quitar margen",
+    "duplicate": "Este proveedor y esta categoría ya tienen un margen.",
+    "noRules": "Aún no hay márgenes. Agrega uno para calcular precios a partir del costo.",
+    "precedenceNote": "Se usa el margen más específico: primero proveedor y categoría, luego el del proveedor, luego el de la categoría y por último el de todos.",
+    "save": "Guardar",
+    "saveAndApply": "Guardar y aplicar a las piezas",
+    "loading": "Cargando márgenes",
+    "loadFailed": "No se pudieron cargar los márgenes. Cierra esta ventana e inténtalo de nuevo."
   },
   "errors": {
     "deleteFailed": "No se pudo eliminar la pieza",
@@ -148,7 +154,14 @@
     "tagTooLong": "Una etiqueta puede tener como máximo {max} caracteres. Acórtala antes de guardar.",
     "trackStock": "Controlar stock",
     "trackStockHint": "Desactívalo para tasas y consumibles que cobras pero nunca cuentas.",
-    "trackStockOffNote": "Al guardar, la cantidad pasa a cero y queda anotado en el historial de stock. Los trabajos ya no la cambian."
+    "trackStockOffNote": "Al guardar, la cantidad pasa a cero y queda anotado en el historial de stock. Los trabajos ya no la cambian.",
+    "supplierSelect": "Seleccionar proveedor...",
+    "supplierNone": "Sin proveedor",
+    "supplierEmpty": "No se encontraron proveedores",
+    "categoryNoneOption": "Sin categoría",
+    "locationSelect": "Seleccionar ubicación...",
+    "locationNone": "Sin ubicación",
+    "locationEmpty": "No se encontraron ubicaciones"
   },
   "openMenu": "Abrir menú",
   "history": {
@@ -234,6 +247,79 @@
       "forbidden": "No tiene permiso para añadir estas piezas.",
       "failed": "No se pudo leer la factura. Inténtelo de nuevo.",
       "save": "No se pudieron dar de alta las piezas en stock. Inténtelo de nuevo."
+    }
+  },
+  "categoryNames": {
+    "bodyExterior": "Carrocería y exterior",
+    "brakes": "Frenos",
+    "cooling": "Refrigeración",
+    "electrical": "Sistema eléctrico",
+    "emissions": "Emisiones",
+    "engine": "Motor",
+    "exhaust": "Escape",
+    "filters": "Filtros",
+    "fluids": "Fluidos y lubricantes",
+    "harvest": "Piezas de cosecha",
+    "hvac": "Aire acondicionado y calefacción",
+    "hydraulics": "Hidráulica",
+    "ignition": "Encendido",
+    "safety": "Seguridad",
+    "suspension": "Suspensión",
+    "tires": "Llantas",
+    "transmission": "Transmisión",
+    "undercarriage": "Tren de rodaje"
+  },
+  "catalog": {
+    "name": "Nombre",
+    "nameRequired": "Nombre *",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "notes": "Notas",
+    "description": "Descripción",
+    "parts": "Piezas",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "editNamed": "Editar {name}",
+    "deleteNamed": "Eliminar {name}",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "noMatch": "Nada coincide con tu búsqueda.",
+    "error": "Error",
+    "saveFailed": "No se pudo guardar",
+    "deleteFailed": "No se pudo eliminar"
+  },
+  "suppliers": {
+    "searchPlaceholder": "Buscar proveedores...",
+    "add": "Agregar proveedor",
+    "edit": "Editar proveedor",
+    "formHint": "Las piezas toman de aquí el nombre, el teléfono y el correo del proveedor.",
+    "namePlaceholder": "Repuestos S.A.",
+    "empty": "Aún no hay proveedores",
+    "emptyHint": "Agrega las empresas a las que les compras piezas y luego elígelas en cada pieza.",
+    "deleteTitle": "Eliminar proveedor",
+    "deleteDescription": "¿Eliminar {name}? No se puede eliminar un proveedor que usan piezas o márgenes.",
+    "errors": {
+      "duplicateName": "Ya existe un proveedor con este nombre.",
+      "notFound": "No se encontró el proveedor.",
+      "inUse": "Hay piezas o márgenes que usan este proveedor, por lo que no se puede eliminar.",
+      "notListed": "Este proveedor no está en la lista y tu rol no puede agregar proveedores."
+    }
+  },
+  "stockLocations": {
+    "searchPlaceholder": "Buscar ubicaciones...",
+    "add": "Agregar ubicación",
+    "edit": "Editar ubicación",
+    "formHint": "Un estante, un cajón o un cuarto donde se guardan piezas.",
+    "namePlaceholder": "Estante A-3",
+    "empty": "Aún no hay ubicaciones",
+    "emptyHint": "Agrega los estantes y cuartos donde guardas piezas y luego elígelos en cada pieza.",
+    "deleteTitle": "Eliminar ubicación",
+    "deleteDescription": "¿Eliminar {name}? No se puede eliminar una ubicación que usan piezas.",
+    "errors": {
+      "duplicateName": "Ya existe una ubicación con este nombre.",
+      "notFound": "No se encontró la ubicación.",
+      "inUse": "Hay piezas guardadas en esta ubicación, por lo que no se puede eliminar.",
+      "notListed": "Esta ubicación no está en la lista y tu rol no puede agregar ubicaciones."
     }
   }
 }

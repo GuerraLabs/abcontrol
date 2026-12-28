@@ -77,7 +77,10 @@
     "partsSaleDescription": "Sukurkite sąskaitą be transporto priemonės, dalių pardavimui prie prekystalio.",
     "partsSaleDescriptionMarine": "Sukurkite sąskaitą be laivo, dalių pardavimui prie prekystalio.",
     "createSale": "Sukurti pardavimą",
-    "none": "Nėra"
+    "none": "Nėra",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Pranešti {name}",

@@ -236,7 +236,16 @@
     "platform_deleteUser": "Deleted User",
     "platform_grantSuperAdmin": "Granted Super Admin",
     "platform_revokeSuperAdmin": "Removed Super Admin",
-    "service_cancel": "Cancelled Invoice"
+    "platform_createUser": "Created User",
+    "platform_addMember": "Added Member to Organization",
+    "service_cancel": "Cancelled Invoice",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Turned on two-factor sign-in",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Deleted the user {name} ({email})",
     "platform_grantSuperAdmin": "Made {name} ({email}) a super admin",
     "platform_revokeSuperAdmin": "Removed super admin from {name} ({email})",
+    "platform_createUser": "Created the user {name} ({email})",
+    "platform_createUserInOrganization": "Created the user {name} ({email}) in {organization} as {role}",
+    "platform_addMember": "Added {name} ({email}) to {organization} as {role}",
     "service_cancel": "Cancelled invoice {ref}",
     "service_cancelRefund": "Cancelled invoice {ref} and recorded a refund of {amount}",
     "einvoice_send": "Sent the invoice as an e-invoice",
-    "einvoice_resend": "Sent an e-invoice again"
+    "einvoice_resend": "Sent an e-invoice again",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

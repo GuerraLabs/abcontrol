@@ -3,7 +3,7 @@ import { safeRedirectPath } from '@/lib/safe-redirect'
 import { db } from '@/lib/db'
 import { getCachedSession } from '@/lib/cached-session'
 import { SignUpForm } from './sign-up-form'
-import { isDemoMode } from '@/lib/demo'
+import { isRegistrationOpen } from '@/lib/registration-policy'
 import { isCloudMode } from '@/lib/features'
 import { isGoogleSignInEnabled } from '@/lib/auth-providers'
 import { acceptInvitation } from '@/features/team/Actions/acceptInvitation'
@@ -27,14 +27,10 @@ export default async function SignUpPage({
 
   // The three lookups do not depend on each other. This is the first page a
   // new visitor sees, so it should not pay for three round-trips in a row.
-  const [session, regSetting, verificationSetting] = await Promise.all([
+  const [session, registrationOpen, verificationSetting] = await Promise.all([
     getCachedSession(),
-    inviteToken || isDemoMode
-      ? null
-      : db.systemSetting.findUnique({
-          where: { key: 'registration.disabled' },
-          select: { value: true },
-        }),
+    // An invitation is let in either way, so nothing is looked up for one.
+    inviteToken ? true : isRegistrationOpen(),
     db.systemSetting.findUnique({
       where: { key: 'email.verificationRequired' },
       select: { value: true },
@@ -52,14 +48,8 @@ export default async function SignUpPage({
     redirect(redirectTo || '/')
   }
 
-  // If there's an invite token, skip the registration-disabled check
-  if (!inviteToken) {
-    if (isDemoMode) {
-      redirect('/auth/sign-in')
-    }
-    if (regSetting?.value === 'true') {
-      redirect('/auth/sign-in')
-    }
+  if (!registrationOpen) {
+    redirect('/auth/sign-in')
   }
 
   const emailVerificationRequired = verificationSetting?.value === 'true'

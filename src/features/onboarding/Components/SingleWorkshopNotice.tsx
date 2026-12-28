@@ -8,12 +8,19 @@ import { Button } from '@/components/ui/button'
 import { AuthLogo } from '@/components/auth-logo'
 
 /**
- * Shown instead of the workshop form when this install already has its one
- * workshop and holds no licence for more. The person is signed in and has
- * nowhere to go until the owner invites them, so the only action is to
- * sign out and come back through the invitation.
+ * Shown instead of the workshop form to anybody but a super admin, who alone
+ * opens workshops. The person is signed in and has nowhere to go until an
+ * owner invites them, so the only action is to sign out and come back
+ * through the invitation.
  */
-export function SingleWorkshopNotice({ email }: { email: string }) {
+export function SingleWorkshopNotice({
+  email,
+  full,
+}: {
+  email: string
+  /** The install has its one workshop and no licence for more. */
+  full: boolean
+}) {
   const t = useTranslations('onboarding.singleWorkshop')
   const tc = useTranslations('common')
   const router = useRouter()
@@ -33,8 +40,12 @@ export function SingleWorkshopNotice({ email }: { email: string }) {
         <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
           <Building2 className="h-6 w-6 text-primary" />
         </div>
-        <h1 className="text-2xl font-bold tracking-tight">{t('title')}</h1>
-        <p className="mt-2 text-sm text-muted-foreground">{t('description', { email })}</p>
+        <h1 className="text-2xl font-bold tracking-tight">
+          {full ? t('title') : t('noWorkshopTitle')}
+        </h1>
+        <p className="mt-2 text-sm text-muted-foreground">
+          {full ? t('description', { email }) : t('noWorkshopDescription', { email })}
+        </p>
       </div>
       <Button type="button" variant="outline" className="w-full" onClick={handleSignOut}>
         <LogOut className="mr-2 h-4 w-4" />

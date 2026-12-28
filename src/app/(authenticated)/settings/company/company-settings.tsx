@@ -22,9 +22,12 @@ import { handleGated } from '@/components/upgrade-gate'
 export function CompanySettings({
   settings,
   organizationName,
+  canCreateCompany,
 }: {
   settings: Record<string, string>
   organizationName: string
+  /** Only a super admin opens companies. */
+  canCreateCompany: boolean
 }) {
   const router = useRouter()
   const t = useTranslations('settings')
@@ -313,15 +316,17 @@ export function CompanySettings({
               )}
               {t('company.saveCompany')}
             </Button>
-            <Button
-              id="company-add-company"
-              variant="outline"
-              size="sm"
-              onClick={() => setShowCreateOrg(true)}
-            >
-              <Plus className="mr-1.5 h-3.5 w-3.5" />
-              {t('company.addNewCompany')}
-            </Button>
+            {canCreateCompany && (
+              <Button
+                id="company-add-company"
+                variant="outline"
+                size="sm"
+                onClick={() => setShowCreateOrg(true)}
+              >
+                <Plus className="mr-1.5 h-3.5 w-3.5" />
+                {t('company.addNewCompany')}
+              </Button>
+            )}
           </div>
         </SaveButton>
       </ReadOnlyWrapper>

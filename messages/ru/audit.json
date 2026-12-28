@@ -236,7 +236,16 @@
     "platform_deleteUser": "Удалён пользователь",
     "platform_grantSuperAdmin": "Назначен суперадмин",
     "platform_revokeSuperAdmin": "Сняты права суперадмина",
-    "service_cancel": "Счёт аннулирован"
+    "platform_createUser": "Создан пользователь",
+    "platform_addMember": "Участник добавлен в организацию",
+    "service_cancel": "Счёт аннулирован",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Включён двухфакторный вход",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Удалён пользователь {name} ({email})",
     "platform_grantSuperAdmin": "{name} ({email}) назначен суперадмином",
     "platform_revokeSuperAdmin": "С {name} ({email}) сняты права суперадмина",
+    "platform_createUser": "Создан пользователь {name} ({email})",
+    "platform_createUserInOrganization": "Создан пользователь {name} ({email}) в организации {organization}, роль: {role}",
+    "platform_addMember": "{name} ({email}) добавлен в организацию {organization}, роль: {role}",
     "service_cancel": "Счёт {ref} аннулирован",
     "service_cancelRefund": "Счёт {ref} аннулирован, записан возврат {amount}",
     "einvoice_send": "Счёт отправлен как электронный",
-    "einvoice_resend": "Электронный счёт отправлен повторно"
+    "einvoice_resend": "Электронный счёт отправлен повторно",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

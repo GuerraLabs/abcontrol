@@ -74,7 +74,9 @@
     "calendar": "Calendario",
     "messages": "Messaggi",
     "inspections": "Ispezioni",
-    "inspectionDetails": "Dettagli ispezione"
+    "inspectionDetails": "Dettagli ispezione",
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   },
   "search": "Cerca...",
   "readMore": "Scopri di più",
@@ -91,7 +93,6 @@
     "person": "Aggiungi una persona",
     "appointment": "Appuntamento"
   },
-  "purchaseWhiteLabel": "Acquista White-Label",
   "licenseExpired": "La tua licenza è scaduta. Le funzionalità potrebbero essere limitate.",
   "licenseExpiresTomorrow": "La tua licenza scade domani.",
   "licenseExpiresDays": "La tua licenza scade tra {days} giorni.",
@@ -160,6 +161,8 @@
       "customers": "{used} / {limit, plural, one {# cliente} other {# clienti}}",
       "endsIn": "Termina tra {days, plural, =0 {meno di un giorno} one {# giorno} other {# giorni}}",
       "upgrade": "Aggiorna piano"
-    }
+    },
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   }
 }

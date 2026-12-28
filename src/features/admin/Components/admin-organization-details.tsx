@@ -17,6 +17,7 @@ import {
   Wrench,
 } from 'lucide-react'
 import { useFormatDate } from '@/lib/use-format-date'
+import { AddMembershipDialog } from './AddMembershipDialog'
 
 type OrgDetails = {
   id: string
@@ -48,6 +49,8 @@ type OrgDetails = {
     name: string
     email: string
     role: string
+    /** The workshop's own role, when they hold one. */
+    roleName: string | null
     lastSeen: string | null
   }>
 }
@@ -165,11 +168,17 @@ export function AdminOrganizationDetails({ org }: { org: OrgDetails }) {
       </div>
 
       <div>
-        <h2 className="mb-3 flex items-center gap-2 text-lg font-semibold">
-          <Users className="h-4 w-4 text-muted-foreground" />
-          {t('orgDetails.members')}{' '}
-          <span className="text-sm font-normal text-muted-foreground">({org.stats.members})</span>
-        </h2>
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <h2 className="flex items-center gap-2 text-lg font-semibold">
+            <Users className="h-4 w-4 text-muted-foreground" />
+            {t('orgDetails.members')}{' '}
+            <span className="text-sm font-normal text-muted-foreground">({org.stats.members})</span>
+          </h2>
+          <AddMembershipDialog
+            organization={{ id: org.id, name: org.name }}
+            memberIds={org.members.map((m) => m.id)}
+          />
+        </div>
         <Card>
           <CardContent className="divide-y p-0">
             {org.members.map((m) => (
@@ -189,7 +198,7 @@ export function AdminOrganizationDetails({ org }: { org: OrgDetails }) {
                     </span>
                   )}
                   <Badge variant="outline" className="text-xs">
-                    {m.role}
+                    {m.roleName ?? m.role}
                   </Badge>
                 </div>
               </Link>

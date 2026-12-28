@@ -105,6 +105,60 @@ model InventoryPart {
   @@map("inventory_parts")
 }
 
+/// Who the workshop buys parts from. Parts carry the supplier by name
+/// (InventoryPart.supplier), so renaming one renames it on its parts in the
+/// same transaction, and one that parts still use cannot be deleted.
+model Supplier {
+  id        String   @id @default(cuid())
+  name      String
+  phone     String?
+  email     String?
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, name])
+  @@map("suppliers")
+}
+
+/// A place parts are kept: a shelf, a rack, a drawer. Carried by name on
+/// InventoryPart.location, under the same rules as Supplier.
+model StockLocation {
+  id          String   @id @default(cuid())
+  name        String
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, name])
+  @@map("stock_locations")
+}
+
+/// The markup parts of one supplier and one category are sold at. An empty
+/// supplier or category stands for all of them, stored as '' and not null so
+/// the pair stays unique: Postgres counts nulls as distinct.
+model PartMarkup {
+  id        String   @id @default(cuid())
+  supplier  String   @default("")
+  category  String   @default("")
+  /// Percentage over cost: 30 sells a part bought at 100 for 130.
+  percent   Float
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, supplier, category])
+  @@map("part_markups")
+}
+
 /// Append-only audit trail of every change to InventoryPart.quantity.
 ///
 /// Written inside the same transaction as the stock mutation itself, so the

@@ -74,6 +74,7 @@ import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
 import { SMS_TEMPLATE_DEFAULTS, interpolateSmsTemplate } from '@/lib/sms-templates'
 import { ListEmpty } from '@/components/list-empty'
 import { useServiceLabels } from '@/features/vehicles/Lib/useServiceLabels'
+import { buyerName } from '@/lib/buyer-tax-id'
 import { vehicleName } from '@/lib/vehicle-name'
 
 interface WorkOrder {
@@ -95,6 +96,7 @@ interface WorkOrder {
   invoiceNumber: string | null
   /** The customer's reference / PO; null unless the workshop uses the field. */
   customerReference?: string | null
+  buyerTaxId?: string | null
   customer: { id: string; name: string; email: string | null; phone: string | null } | null
   vehicle: {
     id: string
@@ -476,6 +478,7 @@ export function WorkOrdersClient({
                 ? `/vehicles/${r.vehicle.id}/service/${r.id}`
                 : `/sales/${r.id}`
               const rowCustomer = r.customer ?? r.vehicle?.customer
+              const buyer = buyerName({ customer: rowCustomer, buyerTaxId: r.buyerTaxId })
               return (
                 <button
                   key={r.id}
@@ -507,9 +510,7 @@ export function WorkOrdersClient({
                       {vehicleName(r.vehicle)}
                     </p>
                   )}
-                  {rowCustomer && (
-                    <p className="truncate text-xs text-muted-foreground">{rowCustomer.name}</p>
-                  )}
+                  {buyer && <p className="truncate text-xs text-muted-foreground">{buyer}</p>}
                   <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-muted-foreground">
                     <StatusBadge kind="workOrder" status={r.status}>
                       {serviceLabel.status(r.status)}
@@ -694,6 +695,7 @@ export function WorkOrdersClient({
                   ? `/vehicles/${r.vehicle.id}/service/${r.id}`
                   : `/sales/${r.id}`
                 const rowCustomer = r.customer ?? r.vehicle?.customer
+                const buyer = buyerName({ customer: rowCustomer, buyerTaxId: r.buyerTaxId })
                 return (
                   <ContextMenu key={r.id} modal={false}>
                     <ContextMenuTrigger asChild>
@@ -734,7 +736,7 @@ export function WorkOrdersClient({
                                 {rowCustomer.name}
                               </TableCellLink>
                             ) : (
-                              '-'
+                              buyer || '-'
                             )}
                           </TableCell>
                         )}
@@ -751,9 +753,9 @@ export function WorkOrdersClient({
                               </span>
                             )}
                           </p>
-                          {shows('customer') && rowCustomer && (
+                          {shows('customer') && buyer && (
                             <p className="truncate text-xs text-muted-foreground @4xl:hidden">
-                              {rowCustomer.name}
+                              {buyer}
                             </p>
                           )}
                         </TableCell>

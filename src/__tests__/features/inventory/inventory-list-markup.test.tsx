@@ -1,19 +1,19 @@
 /**
- * Tests for how the inventory list ties Apply Markup to the Add Part form.
+ * How the inventory list ties the markup catalogue to the Add Part form.
  *
- * Two things went wrong here that no test of either piece alone would catch.
- * The form used to price a new part with whatever was sitting in the markup
- * dialog, so a number typed there and then cancelled still set the price. And
- * a markup that had just been applied only reached the form once the page had
- * been read again, so a part added straight away filled in at the old one.
+ * A markup that had just been applied used to reach the form only once the
+ * page had been read again, so a part added straight away filled in at the
+ * old one. A percentage typed and then cancelled must not reach it at all.
  */
 
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import { fireEvent, render, screen, within } from '@testing-library/react'
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 
-const applyMarkupToAll = vi.fn()
-const setSetting = vi.fn()
+type Rule = { supplier: string; category: string; percent: number }
+/** The catalogue as the server holds it. */
+const saved = vi.hoisted(() => ({ markups: [] as unknown[] }))
+const savePartMarkups = vi.hoisted(() => vi.fn())
 const refresh = vi.fn()
 
 // The Track stock switch sits in the form, and Radix measures a switch in a
@@ -58,15 +58,25 @@ vi.mock('@/features/inventory/Actions/aiAnalyzePartImage', () => ({
   aiAnalyzePartImage: vi.fn(),
 }))
 vi.mock('@/features/inventory/Actions/inventoryActions', () => ({
-  applyMarkupToAll: (...args: unknown[]) => applyMarkupToAll(...args),
   createInventoryPart: vi.fn(),
   updateInventoryPart: vi.fn(),
   deleteInventoryPart: vi.fn(),
   deleteInventoryParts: vi.fn(),
   deleteOrphanedUploads: vi.fn(),
 }))
-vi.mock('@/features/settings/Actions/settingsActions', () => ({
-  setSetting: (...args: unknown[]) => setSetting(...args),
+vi.mock('@/features/inventory/Actions/partMarkupActions', () => ({ savePartMarkups }))
+vi.mock('@/features/inventory/Actions/getPartFormOptions', () => ({
+  getPartFormOptions: async () => ({
+    success: true,
+    data: {
+      suppliers: [],
+      locations: [],
+      categories: [],
+      markups: saved.markups,
+      canAddSupplier: true,
+      canAddLocation: true,
+    },
+  }),
 }))
 
 vi.mock('@/features/inventory/Actions/getInventoryRows', () => ({ getInventoryRows: vi.fn() }))
@@ -84,87 +94,59 @@ function renderList(props: Partial<React.ComponentProps<typeof InventoryClient>>
   )
 }
 
-/** Opens Apply Markup, types a percentage and presses the named button. */
-async function markup(
-  user: ReturnType<typeof userEvent.setup>,
-  percent: string,
-  button: 'Apply' | 'Cancel'
-) {
-  await user.click(screen.getByRole('button', { name: 'Apply Markup' }))
+/** Opens the catalogue, types a percentage for everything and presses the named button. */
+async function markup(percent: string, name: 'Save' | 'Cancel') {
+  await userEvent.click(screen.getByRole('button', { name: 'Apply Markup' }))
   const dialog = screen.getByRole('dialog')
-  const field = within(dialog).getByLabelText('Markup %')
+  const field = await within(dialog).findByRole('spinbutton')
   const openedWith = (field as HTMLInputElement).value
-  await user.clear(field)
-  await user.type(field, percent)
-  await user.click(within(dialog).getByRole('button', { name: button }))
-  expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+  await userEvent.clear(field)
+  await userEvent.type(field, percent)
+  await userEvent.click(within(dialog).getByRole('button', { name }))
+  await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument())
   return openedWith
 }
 
-/** Opens Add Part, types a cost and reads the sell price that fills in. */
-async function sellPriceForCost(user: ReturnType<typeof userEvent.setup>, cost: string) {
-  await user.click(screen.getAllByRole('button', { name: /add part/i })[0])
+/** Opens Add Part, types a cost and expects the sell price that fills in. */
+async function expectSellPrice(cost: string, price: string) {
+  await userEvent.click(screen.getAllByRole('button', { name: /add part/i })[0])
   const dialog = screen.getByRole('dialog')
   fireEvent.change(within(dialog).getByLabelText('Unit Cost'), { target: { value: cost } })
-  const sell = (within(dialog).getByLabelText('Sell Price') as HTMLInputElement).value
-  await user.click(within(dialog).getByRole('button', { name: 'Cancel' }))
-  return sell
+  await waitFor(() =>
+    expect(within(dialog).getByLabelText('Sell Price')).toHaveValue(Number(price))
+  )
+  await userEvent.click(within(dialog).getByRole('button', { name: 'Cancel' }))
 }
 
 beforeEach(() => {
-  applyMarkupToAll.mockReset().mockResolvedValue({ success: true, data: { updated: 0 } })
-  setSetting.mockReset().mockResolvedValue({ success: true })
+  saved.markups = []
+  savePartMarkups.mockReset().mockImplementation(async ({ rules }: { rules: Rule[] }) => {
+    saved.markups = rules
+    return { success: true, data: { updated: 0 } }
+  })
   refresh.mockReset()
 })
 
 describe('markup on the inventory list', () => {
-  it('prices a new part at cost plus the saved markup', async () => {
-    const user = userEvent.setup()
-    renderList({ markupMultiplier: 1.3, applyMarkupPercent: 30 })
-
-    expect(await sellPriceForCost(user, '10')).toBe('13')
-  })
-
-  it('prices the very next part with a markup that was just applied', async () => {
-    const user = userEvent.setup()
-    // Nothing saved yet. The page is not read again in this test, exactly as
-    // it has not been yet in the moment after Apply is pressed.
-    renderList({ markupMultiplier: 1, applyMarkupPercent: 0 })
-
-    await markup(user, '30', 'Apply')
-
-    expect(applyMarkupToAll).toHaveBeenCalledWith({ multiplier: 1.3, overrideExisting: false })
+  it('prices the very next part with a markup that was just saved', async () => {
+    renderList({ applyMarkupPercent: 0 })
+    await markup('30', 'Save')
     expect(refresh).toHaveBeenCalled()
-    expect(await sellPriceForCost(user, '10')).toBe('13')
-  })
-
-  it('opens the dialog again on the markup that was just applied', async () => {
-    const user = userEvent.setup()
-    renderList({ markupMultiplier: 1, applyMarkupPercent: 0 })
-
-    await markup(user, '30', 'Apply')
-
-    expect(await markup(user, '45', 'Cancel')).toBe('30')
+    await expectSellPrice('10', '13')
+    expect(await markup('45', 'Cancel')).toBe('30')
   })
 
   it('does not price a part with a markup that was typed and then cancelled', async () => {
-    const user = userEvent.setup()
-    renderList({ markupMultiplier: 1.3, applyMarkupPercent: 30 })
-
-    await markup(user, '300', 'Cancel')
-
-    expect(applyMarkupToAll).not.toHaveBeenCalled()
-    expect(await sellPriceForCost(user, '10')).toBe('13')
+    saved.markups = [{ supplier: '', category: '', percent: 30 }]
+    renderList({ applyMarkupPercent: 30 })
+    await markup('300', 'Cancel')
+    expect(savePartMarkups).not.toHaveBeenCalled()
+    await expectSellPrice('10', '13')
   })
 
-  it("offers the workshop's Default Markup % the first time the dialog is opened", async () => {
-    const user = userEvent.setup()
-    // What the page passes when no catalog markup was ever saved and
-    // Settings > Workshop has Default Markup % at 30.
-    renderList({ markupMultiplier: 1, applyMarkupPercent: 30 })
-
-    expect(await markup(user, '30', 'Cancel')).toBe('30')
-    // Offered, not applied: until Apply is pressed a new part still fills in at cost.
-    expect(await sellPriceForCost(user, '10')).toBe('10')
+  it("offers the workshop's Default Markup % while the catalogue is empty, without using it", async () => {
+    renderList({ applyMarkupPercent: 30 })
+    expect(await markup('30', 'Cancel')).toBe('30')
+    await expectSellPrice('10', '10')
   })
 })

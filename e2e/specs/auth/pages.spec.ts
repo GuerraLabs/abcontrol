@@ -8,34 +8,28 @@ import { settle } from '../../support/hydration'
  * install must not get it: its visitors are the workshop's own staff, and a
  * "free plan, no credit card" banner or a Google button would be selling them
  * a product they already run, through a Google client nobody configured. What
- * they do keep is the way to an account above the form and the language
- * switcher, which is theirs as much as anybody's.
+ * they do keep is the language switcher, which is theirs as much as anybody's.
+ * There is no way to create an account: those come from an invitation.
  */
 
 test.use({ storageState: { cookies: [], origins: [] } })
 
 test.describe('a self-hosted install', () => {
-  test('signs people up without a sales pitch or Google', async ({ page }) => {
-    await page.goto('/auth/sign-up')
+  test('signs people in without a sales pitch or Google', async ({ page }) => {
+    await page.goto('/auth/sign-in')
     await settle(page)
 
-    for (const field of ['#name', '#email', '#password']) {
+    for (const field of ['#email', '#password']) {
       await expect(page.locator(field)).toBeVisible()
     }
     await expect(page.getByText('Free plan, no credit card')).toHaveCount(0)
     await expect(page.getByRole('button', { name: 'Continue with Google' })).toHaveCount(0)
   })
 
-  test('puts the way to an account above the sign-in form', async ({ page }) => {
+  test('offers no way to create an account', async ({ page }) => {
     await page.goto('/auth/sign-in')
     await settle(page)
-
-    const link = page.getByRole('link', { name: 'Create one' })
-    await expect(link).toHaveAttribute('href', /\/auth\/sign-up/)
-    const linkBox = await link.boundingBox()
-    const emailBox = await page.locator('#email').boundingBox()
-    expect(linkBox && emailBox && linkBox.y < emailBox.y, 'the link sits above the form').toBe(true)
-    await expect(page.getByRole('button', { name: 'Continue with Google' })).toHaveCount(0)
+    await expect(page.getByRole('link', { name: 'Create one' })).toHaveCount(0)
   })
 
   test('lets the language be changed before signing in', async ({ page, context }) => {

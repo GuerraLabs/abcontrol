@@ -165,6 +165,61 @@
       "lastSuperAdmin": "Die Plattform braucht mindestens einen Super-Admin."
     }
   },
+  "createUser": {
+    "title": "Benutzer anlegen",
+    "description": "Legt ein Konto mit einem ersten Passwort an. Es wird keine E-Mail verschickt: Sie geben die Zugangsdaten weiter.",
+    "name": "Name",
+    "email": "E-Mail",
+    "password": "Erstes Passwort",
+    "passwordHint": "Jetzt kopieren, später lässt es sich nicht mehr nachsehen. Der Benutzer kann es in seinen Kontoeinstellungen ändern.",
+    "generatePassword": "Passwort erzeugen",
+    "copyPassword": "Passwort kopieren",
+    "passwordCopied": "Passwort kopiert",
+    "copyFailed": "Das Passwort konnte nicht kopiert werden",
+    "organization": "Organisation (optional)",
+    "organizationHint": "Ohne Organisation kann sich der Benutzer anmelden, hat aber nichts zu öffnen.",
+    "clearOrganization": "Organisation entfernen",
+    "nameInvalid": "Geben Sie einen Namen ein.",
+    "emailInvalid": "Geben Sie eine gültige E-Mail-Adresse ein.",
+    "passwordInvalid": "Das Passwort muss {min} bis {max} Zeichen lang sein.",
+    "roleRequired": "Wählen Sie eine Rolle in der Organisation.",
+    "created": "{name} wurde angelegt",
+    "failed": "Der Benutzer konnte nicht angelegt werden. Versuchen Sie es erneut.",
+    "errors": {
+      "emailTaken": "Es gibt bereits einen Benutzer mit dieser E-Mail-Adresse."
+    }
+  },
+  "membership": {
+    "addMember": "Mitglied hinzufügen",
+    "addMemberDescription": "Gibt einem vorhandenen Benutzer Zugriff auf {organization}.",
+    "addToOrganization": "Zu Organisation hinzufügen",
+    "addToOrganizationDescription": "Gibt {name} Zugriff auf eine Organisation.",
+    "user": "Benutzer",
+    "organization": "Organisation",
+    "role": "Rolle",
+    "chooseUser": "Benutzer wählen",
+    "chooseOrganization": "Organisation wählen",
+    "chooseRole": "Rolle wählen",
+    "searchUsers": "Nach Name oder E-Mail suchen...",
+    "searchOrganizations": "Nach Organisationsname suchen...",
+    "noMatches": "Keine Treffer für Ihre Suche.",
+    "searchFailed": "Die Liste konnte nicht geladen werden. Versuchen Sie es erneut.",
+    "rolesFailed": "Die eigenen Rollen der Organisation konnten nicht geladen werden.",
+    "alreadyMember": "Bereits Mitglied",
+    "roleAdmin": "Administrator",
+    "roleMember": "Mitglied ohne Rolle",
+    "roleMemberHint": "Kann sich anmelden, aber nichts öffnen, bis eine Rolle vergeben wurde.",
+    "add": "Hinzufügen",
+    "added": "{name} wurde zu {organization} hinzugefügt",
+    "failed": "Das Mitglied konnte nicht hinzugefügt werden. Versuchen Sie es erneut.",
+    "errors": {
+      "organizationNotFound": "Diese Organisation existiert nicht mehr.",
+      "roleNotFound": "Diese Rolle existiert in der Organisation nicht mehr.",
+      "seatsFull": "Die Organisation hat in ihrem Tarif keine freien Plätze.",
+      "userNotFound": "Dieser Benutzer existiert nicht mehr.",
+      "alreadyMember": "Dieser Benutzer ist bereits Mitglied der Organisation."
+    }
+  },
   "orgDetails": {
     "back": "Zurück",
     "vehicles": "Fahrzeuge",

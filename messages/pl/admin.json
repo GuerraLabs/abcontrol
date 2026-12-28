@@ -165,6 +165,61 @@
       "lastSuperAdmin": "Platforma musi mieć co najmniej jednego superadmina."
     }
   },
+  "createUser": {
+    "title": "Utwórz użytkownika",
+    "description": "Tworzy konto z pierwszym hasłem. Żaden e-mail nie jest wysyłany: dane logowania przekazujesz samodzielnie.",
+    "name": "Imię i nazwisko",
+    "email": "E-mail",
+    "password": "Hasło początkowe",
+    "passwordHint": "Skopiuj je teraz, później nie da się go sprawdzić. Użytkownik może je zmienić w ustawieniach konta.",
+    "generatePassword": "Wygeneruj hasło",
+    "copyPassword": "Kopiuj hasło",
+    "passwordCopied": "Hasło skopiowane",
+    "copyFailed": "Nie udało się skopiować hasła",
+    "organization": "Organizacja (opcjonalnie)",
+    "organizationHint": "Bez organizacji użytkownik może się zalogować, ale nie ma czego otworzyć.",
+    "clearOrganization": "Usuń wybór organizacji",
+    "nameInvalid": "Podaj imię i nazwisko.",
+    "emailInvalid": "Podaj prawidłowy adres e-mail.",
+    "passwordInvalid": "Hasło musi mieć od {min} do {max} znaków.",
+    "roleRequired": "Wybierz rolę w organizacji.",
+    "created": "Utworzono użytkownika {name}",
+    "failed": "Nie udało się utworzyć użytkownika. Spróbuj ponownie.",
+    "errors": {
+      "emailTaken": "Istnieje już użytkownik z tym adresem e-mail."
+    }
+  },
+  "membership": {
+    "addMember": "Dodaj członka",
+    "addMemberDescription": "Daje istniejącemu użytkownikowi dostęp do {organization}.",
+    "addToOrganization": "Dodaj do organizacji",
+    "addToOrganizationDescription": "Daje użytkownikowi {name} dostęp do organizacji.",
+    "user": "Użytkownik",
+    "organization": "Organizacja",
+    "role": "Rola",
+    "chooseUser": "Wybierz użytkownika",
+    "chooseOrganization": "Wybierz organizację",
+    "chooseRole": "Wybierz rolę",
+    "searchUsers": "Szukaj po nazwie lub e-mailu...",
+    "searchOrganizations": "Szukaj po nazwie organizacji...",
+    "noMatches": "Brak wyników wyszukiwania.",
+    "searchFailed": "Nie udało się wczytać listy. Spróbuj ponownie.",
+    "rolesFailed": "Nie udało się wczytać własnych ról organizacji.",
+    "alreadyMember": "Już jest członkiem",
+    "roleAdmin": "Administrator",
+    "roleMember": "Członek bez roli",
+    "roleMemberHint": "Może się zalogować, ale nic nie otworzy, dopóki nie otrzyma roli.",
+    "add": "Dodaj",
+    "added": "Dodano {name} do {organization}",
+    "failed": "Nie udało się dodać członka. Spróbuj ponownie.",
+    "errors": {
+      "organizationNotFound": "Ta organizacja już nie istnieje.",
+      "roleNotFound": "Ta rola już nie istnieje w organizacji.",
+      "seatsFull": "Organizacja nie ma wolnych miejsc w swoim planie.",
+      "userNotFound": "Ten użytkownik już nie istnieje.",
+      "alreadyMember": "Ten użytkownik jest już członkiem organizacji."
+    }
+  },
   "orgDetails": {
     "back": "Powrót",
     "vehicles": "Pojazdy",

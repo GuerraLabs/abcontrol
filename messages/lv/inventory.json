@@ -48,17 +48,23 @@
     "title": "Piemērot uzcenojumu visām detaļām",
     "intro": "Iestata katras detaļas pārdošanas cenu kā izmaksas plus procentus.",
     "percentLabel": "Uzcenojums %",
-    "percentHint": "Ievadiet 30, lai pievienotu 30% virs izmaksām.",
     "percentInvalid": "Uzcenojumam jābūt lielākam par -100%.",
-    "exampleTitle": "Piemērs",
-    "exampleMarkup": "Uzcenojums {percent}%",
     "cancel": "Atcelt",
-    "apply": "Piemērot",
     "overrideExisting": "Aizstāt esošās pārdošanas cenas",
     "overrideExistingHint": "Tiks atjauninātas visas detaļas, tostarp tās, kurām jau ir pārdošanas cena.",
     "skipExistingHint": "Tiks atjauninātas tikai detaļas bez pārdošanas cenas.",
     "newPartsNote": "Jaunām detaļām, ievadot {unitCost}, {sellPrice} tiek aizpildīta ar šo uzcenojumu.",
-    "settingsNote": "{setting} atrodas sadaļā {settings} > {workshop} un ir atsevišķs iestatījums, kas tiek pievienots, kad detaļas tiek pievienotas darbam."
+    "allSuppliers": "All suppliers",
+    "allCategories": "All categories",
+    "addRule": "Add markup",
+    "removeRule": "Remove markup",
+    "duplicate": "This supplier and category already have a markup.",
+    "noRules": "No markups yet. Add one to price parts from their cost.",
+    "precedenceNote": "The most specific markup is used: supplier and category first, then the supplier, then the category, and last the one for all.",
+    "save": "Save",
+    "saveAndApply": "Save and apply to parts",
+    "loading": "Loading markups",
+    "loadFailed": "Could not load the markups. Close this and try again."
   },
   "errors": {
     "deleteFailed": "Neizdevās dzēst detaļu",
@@ -148,7 +154,14 @@
     "tagTooLong": "Atzīme var būt līdz {max} rakstzīmēm gara. Pirms saglabāšanas to saīsiniet.",
     "trackStock": "Uzskaitīt krājumus",
     "trackStockHint": "Izslēdziet maksām un patēriņa materiāliem, kurus pieskaitāt, bet nekad neuzskaitāt.",
-    "trackStockOffNote": "Saglabājot, daudzums tiek iestatīts uz nulli un tas tiek atzīmēts krājumu vēsturē. Darbi to vairs nemaina."
+    "trackStockOffNote": "Saglabājot, daudzums tiek iestatīts uz nulli un tas tiek atzīmēts krājumu vēsturē. Darbi to vairs nemaina.",
+    "supplierSelect": "Select supplier...",
+    "supplierNone": "No supplier",
+    "supplierEmpty": "No suppliers found",
+    "categoryNoneOption": "No category",
+    "locationSelect": "Select location...",
+    "locationNone": "No location",
+    "locationEmpty": "No locations found"
   },
   "openMenu": "Atvērt izvēlni",
   "history": {
@@ -234,6 +247,79 @@
       "forbidden": "Jums nav atļaujas pievienot šīs detaļas.",
       "failed": "Rēķinu nevarēja nolasīt. Mēģiniet vēlreiz.",
       "save": "Detaļas nevarēja ievietot noliktavā. Mēģiniet vēlreiz."
+    }
+  },
+  "categoryNames": {
+    "bodyExterior": "Body & Exterior",
+    "brakes": "Brakes",
+    "cooling": "Cooling",
+    "electrical": "Electrical",
+    "emissions": "Emissions",
+    "engine": "Engine",
+    "exhaust": "Exhaust",
+    "filters": "Filters",
+    "fluids": "Fluids & Lubricants",
+    "harvest": "Harvest Parts",
+    "hvac": "HVAC",
+    "hydraulics": "Hydraulics",
+    "ignition": "Ignition",
+    "safety": "Safety",
+    "suspension": "Suspension",
+    "tires": "Tires",
+    "transmission": "Transmission",
+    "undercarriage": "Undercarriage"
+  },
+  "catalog": {
+    "name": "Name",
+    "nameRequired": "Name *",
+    "phone": "Phone",
+    "email": "Email",
+    "notes": "Notes",
+    "description": "Description",
+    "parts": "Parts",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNamed": "Edit {name}",
+    "deleteNamed": "Delete {name}",
+    "cancel": "Cancel",
+    "save": "Save",
+    "noMatch": "Nothing matches your search.",
+    "error": "Error",
+    "saveFailed": "Failed to save",
+    "deleteFailed": "Failed to delete"
+  },
+  "suppliers": {
+    "searchPlaceholder": "Search suppliers...",
+    "add": "Add supplier",
+    "edit": "Edit supplier",
+    "formHint": "Parts take the supplier's name, phone and email from here.",
+    "namePlaceholder": "AutoParts Inc.",
+    "empty": "No suppliers yet",
+    "emptyHint": "Add the companies you buy parts from, then choose them on each part.",
+    "deleteTitle": "Delete supplier",
+    "deleteDescription": "Delete {name}? A supplier that parts or markups use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a supplier with this name.",
+      "notFound": "Supplier not found.",
+      "inUse": "This supplier is used by parts or markups, so it cannot be deleted.",
+      "notListed": "This supplier is not in the list, and your role cannot add suppliers."
+    }
+  },
+  "stockLocations": {
+    "searchPlaceholder": "Search locations...",
+    "add": "Add location",
+    "edit": "Edit location",
+    "formHint": "A shelf, bin or room where parts are kept.",
+    "namePlaceholder": "Shelf A-3",
+    "empty": "No locations yet",
+    "emptyHint": "Add the shelves and rooms where you keep parts, then choose them on each part.",
+    "deleteTitle": "Delete location",
+    "deleteDescription": "Delete {name}? A location that parts use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a location with this name.",
+      "notFound": "Location not found.",
+      "inUse": "Parts are kept in this location, so it cannot be deleted.",
+      "notListed": "This location is not in the list, and your role cannot add locations."
     }
   }
 }

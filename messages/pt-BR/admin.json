@@ -165,6 +165,61 @@
       "lastSuperAdmin": "A plataforma precisa de pelo menos um super admin."
     }
   },
+  "createUser": {
+    "title": "Criar usuário",
+    "description": "Cria uma conta com uma primeira senha. Nenhum e-mail é enviado: você entrega os dados de acesso.",
+    "name": "Nome",
+    "email": "E-mail",
+    "password": "Senha inicial",
+    "passwordHint": "Copie agora, depois não será possível consultá-la. O usuário pode alterá-la nas configurações da conta.",
+    "generatePassword": "Gerar senha",
+    "copyPassword": "Copiar senha",
+    "passwordCopied": "Senha copiada",
+    "copyFailed": "Não foi possível copiar a senha",
+    "organization": "Organização (opcional)",
+    "organizationHint": "Sem uma organização, o usuário pode entrar, mas não tem nada para abrir.",
+    "clearOrganization": "Limpar organização",
+    "nameInvalid": "Informe um nome.",
+    "emailInvalid": "Informe um e-mail válido.",
+    "passwordInvalid": "A senha deve ter de {min} a {max} caracteres.",
+    "roleRequired": "Escolha uma função na organização.",
+    "created": "{name} foi criado",
+    "failed": "Não foi possível criar o usuário. Tente novamente.",
+    "errors": {
+      "emailTaken": "Já existe um usuário com este e-mail."
+    }
+  },
+  "membership": {
+    "addMember": "Adicionar membro",
+    "addMemberDescription": "Dá a um usuário existente acesso a {organization}.",
+    "addToOrganization": "Adicionar a uma organização",
+    "addToOrganizationDescription": "Dá a {name} acesso a uma organização.",
+    "user": "Usuário",
+    "organization": "Organização",
+    "role": "Função",
+    "chooseUser": "Escolha um usuário",
+    "chooseOrganization": "Escolha uma organização",
+    "chooseRole": "Escolha uma função",
+    "searchUsers": "Buscar por nome ou e-mail...",
+    "searchOrganizations": "Buscar por nome da organização...",
+    "noMatches": "Nada corresponde à sua busca.",
+    "searchFailed": "Não foi possível carregar a lista. Tente novamente.",
+    "rolesFailed": "Não foi possível carregar as funções próprias da organização.",
+    "alreadyMember": "Já é membro",
+    "roleAdmin": "Administrador",
+    "roleMember": "Membro sem função",
+    "roleMemberHint": "Pode entrar, mas não consegue abrir nada até receber uma função.",
+    "add": "Adicionar",
+    "added": "{name} foi adicionado a {organization}",
+    "failed": "Não foi possível adicionar o membro. Tente novamente.",
+    "errors": {
+      "organizationNotFound": "Esta organização não existe mais.",
+      "roleNotFound": "Esta função não existe mais na organização.",
+      "seatsFull": "A organização não tem vagas livres no plano.",
+      "userNotFound": "Este usuário não existe mais.",
+      "alreadyMember": "Este usuário já é membro da organização."
+    }
+  },
   "orgDetails": {
     "back": "Voltar",
     "vehicles": "Veículos",

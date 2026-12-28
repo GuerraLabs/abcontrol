@@ -9,6 +9,7 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Badge } from '@/components/ui/badge'
 import { Pencil, Plus, Package } from 'lucide-react'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
 import { adjustInventoryStock } from '../Actions/inventoryActions'
 import { toast } from 'sonner'
 
@@ -41,6 +42,7 @@ export function BarcodeScanActionDialog({
 }: BarcodeScanActionDialogProps) {
   const t = useTranslations('inventory.barcodeScan')
   const tErrors = useTranslations('inventory.errors')
+  const categoryLabel = usePartCategoryLabel()
   const [customQty, setCustomQty] = useState('')
   const [loading, setLoading] = useState(false)
 
@@ -77,7 +79,7 @@ export function BarcodeScanActionDialog({
                 {part.partNumber && <span className="font-mono">{part.partNumber}</span>}
                 {part.category && (
                   <Badge variant="secondary" className="text-xs">
-                    {part.category}
+                    {categoryLabel(part.category)}
                   </Badge>
                 )}
               </div>

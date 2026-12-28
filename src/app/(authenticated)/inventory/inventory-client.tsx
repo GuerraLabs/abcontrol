@@ -59,7 +59,7 @@ import { SupplierInvoiceDialog } from '@/features/inventory/Components/SupplierI
 import type { ScanAvailability } from '@/features/ai/Lib/scanAvailability.server'
 import { InventoryPartForm } from '@/features/inventory/Components/InventoryPartForm'
 import { PartTagChips } from '@/features/inventory/Components/PartTagChips'
-import { markupPercentFromMultiplier } from '@/features/inventory/Lib/partPricing'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
 import { sameTag } from '@/features/inventory/Lib/partTags'
 import { cn } from '@/lib/utils'
 import {
@@ -139,7 +139,6 @@ export function InventoryClient({
   tag = '',
   tags = [],
   currencyCode = DEFAULT_CURRENCY_CODE,
-  markupMultiplier = 1.0,
   applyMarkupPercent = 0,
   defaultUnit = '',
   unitSystem = 'imperial',
@@ -163,9 +162,7 @@ export function InventoryClient({
   /** Every tag the workshop's parts carry, for the filter and the form. */
   tags?: string[]
   currencyCode?: string
-  /** The saved catalog markup, as the multiplier a new part's sell price fills in with. */
-  markupMultiplier?: number
-  /** The percentage the Apply Markup dialog opens with. */
+  /** The percentage the markup catalogue starts from while it is empty. */
   applyMarkupPercent?: number
   /** Unit pre-filled on new parts (inventory.defaultUnit setting). */
   defaultUnit?: string
@@ -189,6 +186,7 @@ export function InventoryClient({
   const pathname = usePathname()
   const searchParams = useSearchParams()
   const t = useTranslations('inventory')
+  const categoryLabel = usePartCategoryLabel()
   const ta = useTranslations('common.a11y')
   const [isPending, startTransition] = useTransition()
   const tableNav = useTableKeyboardNav()
@@ -196,11 +194,6 @@ export function InventoryClient({
   const [showForm, setShowForm] = useState(false)
   const [editPart, setEditPart] = useState<InventoryPart | null>(null)
   const [showMarkup, setShowMarkup] = useState(false)
-  // What Apply Markup just saved. The page's own copy only arrives with the
-  // refresh that follows, and a part added in between would otherwise fill in
-  // at the markup that was just replaced.
-  const [appliedMultiplier, setAppliedMultiplier] = useState<number | null>(null)
-  const catalogMultiplier = appliedMultiplier ?? markupMultiplier
   const [showScanner, setShowScanner] = useState(false)
   const [showInvoiceScan, setShowInvoiceScan] = useState(false)
   const [galleryImages, setGalleryImages] = useState<string[]>([])
@@ -442,7 +435,11 @@ export function InventoryClient({
               className="w-[120px] shrink-0 sm:w-[150px]"
               options={[
                 { value: 'all', label: t('allCategories') },
-                ...categories.map((cat) => ({ value: cat, label: cat })),
+                ...categories.map((cat) => ({
+                  value: cat,
+                  label: categoryLabel(cat),
+                  keywords: cat,
+                })),
               ]}
             />
             {showTagFilter && (
@@ -610,7 +607,9 @@ export function InventoryClient({
                           </Badge>
                         )}
                       </span>
-                      {part.category && <span className="truncate">{part.category}</span>}
+                      {part.category && (
+                        <span className="truncate">{categoryLabel(part.category)}</span>
+                      )}
                       {part.location && <span className="truncate">{part.location}</span>}
                       {part.supplier && <span className="truncate">{part.supplier}</span>}
                     </div>
@@ -850,7 +849,7 @@ export function InventoryClient({
                           </div>
                         </TableCell>
                         <TableCell className="hidden sm:table-cell text-muted-foreground">
-                          {part.category || '-'}
+                          {part.category ? categoryLabel(part.category) : '-'}
                         </TableCell>
                         <TableCell>
                           <div className="flex items-center gap-2">
@@ -990,11 +989,9 @@ export function InventoryClient({
           }
         }}
         part={editPart ?? undefined}
-        markupMultiplier={catalogMultiplier}
         defaultUnit={defaultUnit}
         unitSystem={unitSystem}
         initialBarcode={!editPart ? scannedBarcode : undefined}
-        categories={categories}
         tagSuggestions={tags}
         onViewImages={(urls, startIndex) => {
           setGalleryImages(urls)
@@ -1002,20 +999,11 @@ export function InventoryClient({
         }}
       />
 
-      {/* The form above takes the saved markup, never what is being typed
-          here: a percentage that is cancelled must not price the next part. */}
       <ApplyMarkupDialog
         open={showMarkup}
         onOpenChange={setShowMarkup}
-        initialPercent={
-          appliedMultiplier === null
-            ? applyMarkupPercent
-            : markupPercentFromMultiplier(appliedMultiplier)
-        }
-        onApplied={(multiplier) => {
-          setAppliedMultiplier(multiplier)
-          router.refresh()
-        }}
+        initialPercent={applyMarkupPercent}
+        onSaved={() => router.refresh()}
       />
 
       {invoiceScan && (

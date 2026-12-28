@@ -7,6 +7,7 @@ import Link from 'next/link'
 import { useTranslations } from 'next-intl'
 import { READING_MAX } from '@/lib/input-limits'
 import { Check, ChevronDown } from 'lucide-react'
+import { buyerTaxIdLabel } from '@/lib/buyer-tax-id'
 import { CopyValue, useCopy } from '@/components/copy-value'
 import { useFormatCurrency } from '@/components/currency-settings-context'
 import { useDateSettings } from '@/components/date-settings-context'
@@ -331,6 +332,11 @@ export function JobFactsCard({
                 onCustomerAdded?.()
               }}
             />
+          ) : record.buyerTaxId ? (
+            <p className="flex min-w-0 items-center gap-0.5 text-sm font-medium">
+              <span className="truncate">{buyerTaxIdLabel(record.buyerTaxId)}</span>
+              <CopyValue value={record.buyerTaxId} label="NIT" />
+            </p>
           ) : (
             <p className="text-sm text-muted-foreground">{t('modern.noCustomer')}</p>
           )}

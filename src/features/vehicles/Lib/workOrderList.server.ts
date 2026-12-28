@@ -57,6 +57,7 @@ export async function workOrderListWhere(organizationId: string, params: WorkOrd
       ...(await typeKeySearch(organizationId, params.search)).map((vehicle) => ({ vehicle })),
       { vehicle: { customer: { name: { contains: params.search, mode: 'insensitive' } } } },
       { customer: { name: { contains: params.search, mode: 'insensitive' } } },
+      { buyerTaxId: { contains: params.search, mode: 'insensitive' } },
       // The customer's reference / PO, for a workshop that uses the field.
       ...(referenceOn
         ? [{ customerReference: { contains: params.search, mode: 'insensitive' } }]
@@ -136,6 +137,8 @@ export const workOrderListSelect = {
   techName: true,
   invoiceNumber: true,
   customerReference: true,
+  // Shown where the customer would be, for a sale made out to a NIT.
+  buyerTaxId: true,
   // The workshop's own status, shown beside the stage in the list.
   customStatus: { select: { name: true, color: true } },
   customer: { select: { id: true, name: true, email: true, phone: true } },

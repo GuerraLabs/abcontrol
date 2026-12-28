@@ -13,6 +13,8 @@ export async function register() {
   if (process.env.NEXT_RUNTIME === 'nodejs') {
     const { installClientAddress } = await import('./lib/client-address')
     installClientAddress()
+    const { ensureEnvSuperAdmin } = await import('./lib/env-super-admin')
+    await ensureEnvSuperAdmin()
     if (process.env.DISABLE_BACKGROUND_JOBS === '1') {
       const { warnAboutAppUrl } = await import('./lib/auth-origin-hint')
       warnAboutAppUrl()

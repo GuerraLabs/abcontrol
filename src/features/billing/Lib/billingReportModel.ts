@@ -6,6 +6,7 @@ import type { BillingTotals } from '@/features/billing/Lib/billingList.server'
 import type { BillingColumn } from '@/features/billing/Schema/billingListSchema'
 import { deliveryState } from '@/features/billing/Lib/deliveryState'
 import { formatCurrency, formatDateTime, formatDayKey } from '@/lib/format'
+import { buyerName } from '@/lib/buyer-tax-id'
 import { vehicleName } from '@/lib/vehicle-name'
 
 /**
@@ -156,8 +157,10 @@ function cell(
     }
     case 'plate':
       return { text: row.vehicle?.licensePlate ?? '', raw: row.vehicle?.licensePlate ?? '' }
-    case 'customer':
-      return { text: row.customer?.name ?? '', raw: row.customer?.name ?? '' }
+    case 'customer': {
+      const name = buyerName(row) ?? ''
+      return { text: name, raw: name }
+    }
     case 'date':
       return { text: f.day(row.day), raw: row.day }
     case 'age':

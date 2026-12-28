@@ -22,6 +22,7 @@ import {
   FeatureGatedError,
   SINGLE_WORKSHOP_MESSAGE,
 } from '@/lib/features'
+import { SUPER_ADMIN_CREATES_WORKSHOPS_MESSAGE } from '@/lib/workshop-creation'
 import { demoGuard } from '@/lib/demo'
 import { canInvite } from '../Lib/invitationRules'
 import { createAndSendInvitation } from '../Lib/createInvitation'
@@ -83,10 +84,11 @@ export async function getOrganization() {
 
 export async function createOrganization(input: unknown) {
   return withAuth(
-    async ({ userId }) => {
+    async ({ userId, isSuperAdmin }) => {
       // A visitor-created org survives the per-org demo reset and hijacks the
       // shared demo user's active-org cookie for every later visitor.
       demoGuard()
+      if (!isSuperAdmin) throw new Error(SUPER_ADMIN_CREATES_WORKSHOPS_MESSAGE)
       const data = createOrganizationSchema.parse(input)
 
       const allowance = await organizationAllowance(userId)

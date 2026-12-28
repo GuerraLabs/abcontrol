@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Esta instalação já tem a sua oficina",
     "description": "Esta instalação do abcontrol gere uma única oficina, que já foi configurada. Para trabalhar nela, peça ao proprietário que convide {email} em Definições, Equipa.",
-    "signOut": "Terminar sessão"
+    "signOut": "Terminar sessão",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Passos de configuração",

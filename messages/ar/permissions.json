@@ -15,7 +15,9 @@
     "time_tracking": "تتبع الوقت",
     "work_board": "لوحة العمل",
     "ai_assistant": "المساعد الذكي",
-    "settings": "الإعدادات"
+    "settings": "الإعدادات",
+    "suppliers": "Suppliers",
+    "stock_locations": "Stock locations"
   },
   "actions": {
     "create": "إنشاء",

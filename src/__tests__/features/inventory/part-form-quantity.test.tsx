@@ -14,6 +14,18 @@ vi.mock('next/navigation', () => ({ useRouter: () => ({ refresh: vi.fn() }) }))
 vi.mock('@/hooks/use-native-camera', () => ({ useNativeCamera: () => false }))
 vi.mock('@/components/glass-modal', () => ({ useGlassModal: () => ({ open: vi.fn() }) }))
 vi.mock('@/features/inventory/Actions/aiAnalyzePartImage', () => ({ aiAnalyzePartImage: vi.fn() }))
+vi.mock('@/features/inventory/Components/usePartFormOptions', () => ({
+  usePartFormOptions: () => ({
+    suppliers: [],
+    locations: [],
+    categories: [],
+    markups: [],
+    canAddSupplier: false,
+    canAddLocation: false,
+    loaded: true,
+    failed: false,
+  }),
+}))
 const updateInventoryPart = vi.hoisted(() => vi.fn())
 const adjustInventoryStock = vi.hoisted(() => vi.fn())
 vi.mock('@/features/inventory/Actions/inventoryActions', () => ({

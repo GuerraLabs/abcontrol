@@ -77,7 +77,10 @@
     "partsSaleDescription": "Създайте фактура без превозно средство за продажба на резервни части на място.",
     "partsSaleDescriptionMarine": "Създайте фактура без плавателен съд за продажба на резервни части на място.",
     "createSale": "Създай продажба",
-    "none": "Няма"
+    "none": "Няма",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Уведоми {name}",

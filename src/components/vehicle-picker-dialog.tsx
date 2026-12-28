@@ -19,7 +19,10 @@ import { searchVehicles } from '@/features/vehicles/Actions/vehicleActions'
 import { VehicleForm } from '@/features/vehicles/Components/VehicleForm'
 import { plateFromSearch } from '@/features/vehicles/Lib/plate'
 import { usePlateLookupAccess } from '@/components/plate-lookup-context'
-import { createDraftCounterSale } from '@/features/vehicles/Actions/createDraftServiceRecord'
+import {
+  createCounterSaleForTaxId,
+  createDraftCounterSale,
+} from '@/features/vehicles/Actions/createDraftServiceRecord'
 import { CustomerCombobox } from '@/features/quotes/Components/CustomerCombobox'
 import { createCustomer } from '@/features/customers/Actions/customerActions'
 import { toast } from 'sonner'
@@ -27,6 +30,7 @@ import { useTranslations } from 'next-intl'
 import { handleGated } from '@/components/upgrade-gate'
 import { useFieldErrorText } from '@/components/field-errors'
 import { useServiceType } from '@/components/service-type-context'
+import { FINAL_CONSUMER, normalizeBuyerTaxId } from '@/lib/buyer-tax-id'
 import { vehicleName } from '@/lib/vehicle-name'
 
 interface Vehicle {
@@ -85,6 +89,10 @@ export function VehiclePickerDialog({
   const [showNewCustomer, setShowNewCustomer] = useState(false)
   const [newCustomerName, setNewCustomerName] = useState('')
   const [newCustomerPhone, setNewCustomerPhone] = useState('')
+  // Instead of a customer: a sale is made out to one or the other.
+  const [taxId, setTaxId] = useState('')
+  const usesTaxId = taxId.trim() !== ''
+  const hasCustomer = showNewCustomer || selectedCustomer !== null
   const [creating, setCreating] = useState(false)
 
   // The list is searched on the server: a workshop can have tens of thousands
@@ -151,15 +159,20 @@ export function VehiclePickerDialog({
     setShowNewCustomer(false)
     setNewCustomerName('')
     setNewCustomerPhone('')
+    setTaxId('')
     setCreating(false)
   }
 
   const handleCreateSale = async () => {
+    if (usesTaxId && !normalizeBuyerTaxId(taxId)) {
+      toast.error(t('taxIdInvalid'))
+      return
+    }
     if (showNewCustomer && !newCustomerName.trim()) {
       toast.error(t('customerNameRequired'))
       return
     }
-    if (!showNewCustomer && !selectedCustomerId) return
+    if (!usesTaxId && !showNewCustomer && !selectedCustomerId) return
 
     setCreating(true)
     try {
@@ -184,7 +197,9 @@ export function VehiclePickerDialog({
         customerId = customerResult.data.id
       }
 
-      const result = await createDraftCounterSale(customerId)
+      const result = usesTaxId
+        ? await createCounterSaleForTaxId(taxId)
+        : await createDraftCounterSale(customerId)
       if (!result.success || !result.data) {
         toast.error(result.error || t('somethingWentWrong'))
         setCreating(false)
@@ -335,12 +350,14 @@ export function VehiclePickerDialog({
                         placeholder={t('selectCustomer')}
                         noneLabel={t('none')}
                         initialCustomer={selectedCustomer}
+                        disabled={usesTaxId}
                         onChange={(_id, customer) => setSelectedCustomer(customer)}
                       />
                       <Button
                         variant="ghost"
                         size="sm"
                         className="h-8 px-2 text-xs text-muted-foreground"
+                        disabled={usesTaxId}
                         onClick={() => {
                           setShowNewCustomer(true)
                           setSelectedCustomer(null)
@@ -390,10 +407,28 @@ export function VehiclePickerDialog({
                     </div>
                   )}
                 </div>
+                <div className="space-y-1.5">
+                  <Label htmlFor="sale-tax-id">{t('taxId')}</Label>
+                  <Input
+                    id="sale-tax-id"
+                    placeholder={FINAL_CONSUMER}
+                    value={taxId}
+                    onChange={(e) => setTaxId(e.target.value)}
+                    disabled={hasCustomer}
+                    maxLength={50}
+                    autoComplete="off"
+                    aria-describedby="sale-tax-id-hint"
+                  />
+                  <p id="sale-tax-id-hint" className="text-xs text-muted-foreground">
+                    {t('taxIdHint')}
+                  </p>
+                </div>
                 <Button
                   className="w-full"
                   disabled={
-                    creating || (showNewCustomer ? !newCustomerName.trim() : !selectedCustomerId)
+                    creating ||
+                    (!usesTaxId &&
+                      (showNewCustomer ? !newCustomerName.trim() : !selectedCustomerId))
                   }
                   onClick={handleCreateSale}
                 >

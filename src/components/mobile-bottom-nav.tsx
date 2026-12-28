@@ -18,6 +18,8 @@ import {
   Headset,
   History,
   Layers,
+  MapPin,
+  Truck,
   Loader2,
   Menu,
   Package,
@@ -41,6 +43,7 @@ import {
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { BarcodeScannerDialog } from '@/components/barcode-scanner-dialog'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
 import { InventoryPartForm } from '@/features/inventory/Components/InventoryPartForm'
 import { lookupPartByBarcode } from '@/features/inventory/Actions/lookupPartByBarcode'
 import {
@@ -75,6 +78,8 @@ const tireHotelItem = { href: '/tire-hotel', icon: Disc3, labelKey: 'tireHotel' 
 const businessItems = [
   { href: '/quotes', icon: FileText, labelKey: 'quotes' },
   { href: '/billing', icon: Receipt, labelKey: 'billing' },
+  { href: '/suppliers', icon: Truck, labelKey: 'suppliers' },
+  { href: '/stock-locations', icon: MapPin, labelKey: 'stockLocations' },
   { href: '/labor-presets', icon: Layers, labelKey: 'laborPresets' },
   { href: '/reports', icon: BarChart3, labelKey: 'reports' },
   { href: '/timesheets', icon: Timer, labelKey: 'timesheets' },
@@ -108,6 +113,7 @@ export function MobileBottomNav({
   const t = useTranslations('navigation.sidebar')
   const tScan = useTranslations('inventory.barcodeScan')
   const tInventoryErrors = useTranslations('inventory.errors')
+  const categoryLabel = usePartCategoryLabel()
   const tSupport = useTranslations('support')
   const ta = useTranslations('common.a11y')
   const [drawerOpen, setDrawerOpen] = useState(false)
@@ -349,7 +355,7 @@ export function MobileBottomNav({
                     )}
                     {scannedPart.category && (
                       <Badge variant="secondary" className="text-[10px]">
-                        {scannedPart.category}
+                        {categoryLabel(scannedPart.category)}
                       </Badge>
                     )}
                   </div>

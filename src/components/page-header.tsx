@@ -12,13 +12,11 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from '@/components/ui/breadcrumb'
-import { Button } from '@/components/ui/button'
 import { Separator } from '@/components/ui/separator'
 import { SidebarTrigger, useSidebar } from '@/components/ui/sidebar'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
-import { AlertTriangle, Search, X, Zap } from 'lucide-react'
+import { AlertTriangle, Search, X } from 'lucide-react'
 import { openPlateLookup, usePlateLookupAccess } from '@/components/plate-lookup-context'
-import { useShowWhiteLabelCta } from '@/components/white-label-cta-context'
 import { useLicenseExpiry } from '@/components/license-expiry-context'
 import { BANNER_PRIORITY, useBannerSlot } from '@/components/banner-slot'
 import { QuickCreateMenu } from '@/components/quick-create-menu'
@@ -167,6 +165,8 @@ const breadcrumbMap: Record<string, BreadcrumbSegment[]> = {
   '/quotes': [{ key: 'quotes', href: '/quotes' }, { key: 'allQuotes' }],
   '/billing': [{ key: 'billing', href: '/billing' }, { key: 'billingHistory' }],
   '/inventory': [{ key: 'inventory', href: '/inventory' }, { key: 'allParts' }],
+  '/suppliers': [{ key: 'suppliers' }],
+  '/stock-locations': [{ key: 'stockLocations' }],
   '/reports': [{ key: 'reports' }],
   '/timesheets': [{ key: 'timesheets' }],
   '/calendar': [{ key: 'calendar' }],
@@ -259,7 +259,6 @@ export function PageHeader({
   ownHeading?: boolean
 } = {}) {
   const pathname = usePathname()
-  const showWhiteLabelCta = useShowWhiteLabelCta()
   const { daysUntilExpiry, unverifiedDaysLeft, dismissed, dismiss } = useLicenseExpiry()
   // Weeks of warning before a licence lapses, so this waits behind anything
   // happening right now rather than adding a second bar beneath it. A licence
@@ -432,14 +431,6 @@ export function PageHeader({
           <PlateTrigger />
           <SearchTrigger />
           <QuickCreateMenu />
-          {showWhiteLabelCta && (
-            <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex">
-              <Link href="/settings/license">
-                <Zap className="mr-2 h-3 w-3" />
-                {tn('purchaseWhiteLabel')}
-              </Link>
-            </Button>
-          )}
         </div>
       </header>
       {showLicenceNotice && showUnverifiedNotice && (

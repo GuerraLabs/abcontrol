@@ -165,6 +165,61 @@
       "lastSuperAdmin": "Plattformen må ha minst én superadmin."
     }
   },
+  "createUser": {
+    "title": "Opprett bruker",
+    "description": "Oppretter en konto med et første passord. Det sendes ingen e-post: du gir videre innloggingen.",
+    "name": "Navn",
+    "email": "E-post",
+    "password": "Første passord",
+    "passwordHint": "Kopier det nå, det kan ikke hentes frem senere. Brukeren kan endre det i kontoinnstillingene sine.",
+    "generatePassword": "Lag passord",
+    "copyPassword": "Kopier passord",
+    "passwordCopied": "Passordet er kopiert",
+    "copyFailed": "Kunne ikke kopiere passordet",
+    "organization": "Organisasjon (valgfritt)",
+    "organizationHint": "Uten en organisasjon kan brukeren logge inn, men har ingenting å åpne.",
+    "clearOrganization": "Fjern organisasjon",
+    "nameInvalid": "Skriv inn et navn.",
+    "emailInvalid": "Skriv inn en gyldig e-postadresse.",
+    "passwordInvalid": "Passordet må ha {min} til {max} tegn.",
+    "roleRequired": "Velg en rolle i organisasjonen.",
+    "created": "{name} ble opprettet",
+    "failed": "Kunne ikke opprette brukeren. Prøv igjen.",
+    "errors": {
+      "emailTaken": "Det finnes allerede en bruker med denne e-postadressen."
+    }
+  },
+  "membership": {
+    "addMember": "Legg til medlem",
+    "addMemberDescription": "Gir en eksisterende bruker tilgang til {organization}.",
+    "addToOrganization": "Legg til i organisasjon",
+    "addToOrganizationDescription": "Gir {name} tilgang til en organisasjon.",
+    "user": "Bruker",
+    "organization": "Organisasjon",
+    "role": "Rolle",
+    "chooseUser": "Velg en bruker",
+    "chooseOrganization": "Velg en organisasjon",
+    "chooseRole": "Velg en rolle",
+    "searchUsers": "Søk på navn eller e-post...",
+    "searchOrganizations": "Søk på organisasjonsnavn...",
+    "noMatches": "Ingen treff på søket.",
+    "searchFailed": "Kunne ikke laste listen. Prøv igjen.",
+    "rolesFailed": "Kunne ikke laste organisasjonens egne roller.",
+    "alreadyMember": "Allerede medlem",
+    "roleAdmin": "Administrator",
+    "roleMember": "Medlem uten rolle",
+    "roleMemberHint": "Kan logge inn, men ikke åpne noe før vedkommende får en rolle.",
+    "add": "Legg til",
+    "added": "{name} ble lagt til i {organization}",
+    "failed": "Kunne ikke legge til medlemmet. Prøv igjen.",
+    "errors": {
+      "organizationNotFound": "Denne organisasjonen finnes ikke lenger.",
+      "roleNotFound": "Denne rollen finnes ikke lenger i organisasjonen.",
+      "seatsFull": "Organisasjonen har ingen ledige plasser i planen sin.",
+      "userNotFound": "Denne brukeren finnes ikke lenger.",
+      "alreadyMember": "Denne brukeren er allerede medlem av organisasjonen."
+    }
+  },
   "orgDetails": {
     "back": "Tilbake",
     "vehicles": "Kjøretøy",

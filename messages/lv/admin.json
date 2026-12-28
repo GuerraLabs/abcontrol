@@ -82,6 +82,61 @@
       "lastSuperAdmin": "Platformai vajag vismaz vienu galveno administratoru."
     }
   },
+  "createUser": {
+    "title": "Izveidot lietotāju",
+    "description": "Izveido kontu ar pirmo paroli. E-pasts netiek sūtīts: pieteikšanās datus nododat jūs.",
+    "name": "Vārds",
+    "email": "E-pasts",
+    "password": "Sākotnējā parole",
+    "passwordHint": "Nokopējiet to tagad, vēlāk to nevarēs apskatīt. Lietotājs to var nomainīt sava konta iestatījumos.",
+    "generatePassword": "Ģenerēt paroli",
+    "copyPassword": "Kopēt paroli",
+    "passwordCopied": "Parole nokopēta",
+    "copyFailed": "Neizdevās nokopēt paroli",
+    "organization": "Organizācija (nav obligāta)",
+    "organizationHint": "Bez organizācijas lietotājs var pieteikties, bet viņam nav ko atvērt.",
+    "clearOrganization": "Noņemt organizāciju",
+    "nameInvalid": "Ievadiet vārdu.",
+    "emailInvalid": "Ievadiet derīgu e-pasta adresi.",
+    "passwordInvalid": "Parolei jābūt no {min} līdz {max} rakstzīmēm garai.",
+    "roleRequired": "Izvēlieties lomu organizācijā.",
+    "created": "Lietotājs {name} izveidots",
+    "failed": "Neizdevās izveidot lietotāju. Mēģiniet vēlreiz.",
+    "errors": {
+      "emailTaken": "Lietotājs ar šo e-pastu jau pastāv."
+    }
+  },
+  "membership": {
+    "addMember": "Pievienot dalībnieku",
+    "addMemberDescription": "Dod esošam lietotājam piekļuvi organizācijai {organization}.",
+    "addToOrganization": "Pievienot organizācijai",
+    "addToOrganizationDescription": "Dod lietotājam {name} piekļuvi organizācijai.",
+    "user": "Lietotājs",
+    "organization": "Organizācija",
+    "role": "Loma",
+    "chooseUser": "Izvēlieties lietotāju",
+    "chooseOrganization": "Izvēlieties organizāciju",
+    "chooseRole": "Izvēlieties lomu",
+    "searchUsers": "Meklēt pēc vārda vai e-pasta...",
+    "searchOrganizations": "Meklēt pēc organizācijas nosaukuma...",
+    "noMatches": "Meklēšanai nekas neatbilst.",
+    "searchFailed": "Neizdevās ielādēt sarakstu. Mēģiniet vēlreiz.",
+    "rolesFailed": "Neizdevās ielādēt organizācijas lomas.",
+    "alreadyMember": "Jau ir dalībnieks",
+    "roleAdmin": "Administrators",
+    "roleMember": "Dalībnieks bez lomas",
+    "roleMemberHint": "Var pieteikties, bet neko nevar atvērt, kamēr nav piešķirta loma.",
+    "add": "Pievienot",
+    "added": "{name} pievienots organizācijai {organization}",
+    "failed": "Neizdevās pievienot dalībnieku. Mēģiniet vēlreiz.",
+    "errors": {
+      "organizationNotFound": "Šī organizācija vairs nepastāv.",
+      "roleNotFound": "Šī loma organizācijā vairs nepastāv.",
+      "seatsFull": "Organizācijas plānā nav brīvu vietu.",
+      "userNotFound": "Šis lietotājs vairs nepastāv.",
+      "alreadyMember": "Šis lietotājs jau ir organizācijas dalībnieks."
+    }
+  },
   "orgDetails": {
     "back": "Atpakaļ",
     "vehicles": "Transportlīdzekļi",

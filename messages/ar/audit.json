@@ -236,7 +236,16 @@
     "platform_deleteUser": "تم حذف المستخدم",
     "platform_grantSuperAdmin": "تم منح صلاحية مشرف عام",
     "platform_revokeSuperAdmin": "تمت إزالة صلاحية المشرف العام",
-    "service_cancel": "تم إلغاء الفاتورة"
+    "platform_createUser": "تم إنشاء مستخدم",
+    "platform_addMember": "تمت إضافة عضو إلى مؤسسة",
+    "service_cancel": "تم إلغاء الفاتورة",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "تم تفعيل تسجيل الدخول بالتحقق الثنائي",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "تم حذف المستخدم {name} ({email})",
     "platform_grantSuperAdmin": "تم منح {name} ({email}) صلاحية مشرف عام",
     "platform_revokeSuperAdmin": "تمت إزالة صلاحية المشرف العام من {name} ({email})",
+    "platform_createUser": "تم إنشاء المستخدم {name} ({email})",
+    "platform_createUserInOrganization": "تم إنشاء المستخدم {name} ({email}) في {organization} بدور {role}",
+    "platform_addMember": "تمت إضافة {name} ({email}) إلى {organization} بدور {role}",
     "service_cancel": "تم إلغاء الفاتورة {ref}",
     "service_cancelRefund": "تم إلغاء الفاتورة {ref} وتسجيل استرداد بقيمة {amount}",
     "einvoice_send": "تم إرسال الفاتورة كفاتورة إلكترونية",
-    "einvoice_resend": "تمت إعادة إرسال فاتورة إلكترونية"
+    "einvoice_resend": "تمت إعادة إرسال فاتورة إلكترونية",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

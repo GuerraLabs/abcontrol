@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Тази инсталация вече има настроен сервиз",
     "description": "Тази инсталация на abcontrol обслужва един сервиз и той вече е настроен. За да работите в него, помолете собственика да покани {email} от Настройки, след това Екип.",
-    "signOut": "Изход"
+    "signOut": "Изход",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Стъпки за настройване",

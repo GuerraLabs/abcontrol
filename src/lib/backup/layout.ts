@@ -57,6 +57,9 @@ export const BACKUP_LAYOUT: Record<string, LayoutNode> = {
     model: 'InventoryPart',
     children: { movements: { model: 'StockMovement' }, gallery: { model: 'StoredImage' } },
   },
+  suppliers: { model: 'Supplier' },
+  stockLocations: { model: 'StockLocation' },
+  partMarkups: { model: 'PartMarkup' },
   vehicles: {
     model: 'Vehicle',
     children: {

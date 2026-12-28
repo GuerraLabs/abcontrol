@@ -29,6 +29,7 @@ import {
 } from '@/components/infinite-list/infinite-list-footer'
 import { getStockMovementRows } from '@/features/inventory/Actions/getStockMovementRows'
 import type { Cursor } from '@/lib/keyset'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
 import { InventoryPartForm } from '@/features/inventory/Components/InventoryPartForm'
 import { PartTagChips } from '@/features/inventory/Components/PartTagChips'
 import { STOCK_MOVEMENT_REASONS } from '@/features/inventory/Lib/stockMovementReasons'
@@ -69,8 +70,6 @@ export function PartDetailClient({
   listScope = '',
   reason,
   currencyCode,
-  markupMultiplier,
-  categories,
   tagSuggestions = [],
   lowStockDefault,
   unitSystem,
@@ -82,8 +81,6 @@ export function PartDetailClient({
   listScope?: string
   reason: string
   currencyCode: string
-  markupMultiplier: number
-  categories: string[]
   /** Tags the workshop's parts carry, suggested in the edit form. */
   tagSuggestions?: string[]
   lowStockDefault: number
@@ -91,6 +88,7 @@ export function PartDetailClient({
   unitSystem?: string
 }) {
   const t = useTranslations('inventory')
+  const categoryLabel = usePartCategoryLabel()
   const router = useRouter()
   const pathname = usePathname()
   const searchParams = useSearchParams()
@@ -160,7 +158,9 @@ export function PartDetailClient({
           </Button>
           <h1 className="text-2xl font-bold tracking-tight">{part.name}</h1>
           <p className="text-sm text-muted-foreground">
-            {[part.partNumber, part.category, part.location].filter(Boolean).join(' · ') || '—'}
+            {[part.partNumber, part.category && categoryLabel(part.category), part.location]
+              .filter(Boolean)
+              .join(' · ') || '—'}
           </p>
           <PartTagChips
             tags={part.tags ?? []}
@@ -385,9 +385,7 @@ export function PartDetailClient({
           if (!open) router.refresh()
         }}
         part={part}
-        markupMultiplier={markupMultiplier}
         unitSystem={unitSystem}
-        categories={categories}
         tagSuggestions={tagSuggestions}
       />
     </div>

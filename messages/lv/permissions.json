@@ -15,7 +15,9 @@
     "time_tracking": "Darba laika uzskaite",
     "work_board": "Darba tāfele",
     "ai_assistant": "AI palīgs",
-    "settings": "Iestatījumi"
+    "settings": "Iestatījumi",
+    "suppliers": "Suppliers",
+    "stock_locations": "Stock locations"
   },
   "actions": {
     "create": "Izveidot",

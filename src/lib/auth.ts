@@ -11,6 +11,7 @@ import { noteDevice, sendNewDeviceMail } from '@/lib/known-devices'
 import { sendAccountMail } from '@/lib/account-mail'
 import { sameEmail } from '@/lib/email-address'
 import { isDemoMode } from './demo'
+import { isRegistrationOpen } from './registration-policy'
 import { googleSignInConfig } from './auth-providers'
 import { scopedSessionMayCall, sessionTokensInHeaders } from './session-scope'
 import {
@@ -329,13 +330,8 @@ export const auth = betterAuth({
       },
       create: {
         before: async (user) => {
-          // Block registration if disabled via system settings (always disabled in demo mode)
-          const setting = isDemoMode
-            ? null
-            : await db.systemSetting.findUnique({
-                where: { key: 'registration.disabled' },
-              })
-          if (isDemoMode || setting?.value === 'true') {
+          // Closed unless a super admin has opened it (lib/registration-policy.ts)
+          if (!(await isRegistrationOpen())) {
             // Allow registration if there's a pending invitation for this email
             const invitation = await db.teamInvitation.findFirst({
               where: {

@@ -37,8 +37,9 @@ export function AdminSettings({
   const [isTesting, setIsTesting] = useState(false)
 
   // Platform settings
+  // Closed until it has been opened here (lib/registration-policy.ts).
   const [registrationDisabled, setRegistrationDisabled] = useState(
-    initial[SYSTEM_SETTING_KEYS.REGISTRATION_DISABLED] === 'true'
+    initial[SYSTEM_SETTING_KEYS.REGISTRATION_DISABLED] !== 'false'
   )
   const [emailVerificationRequired, setEmailVerificationRequired] = useState(
     initial[SYSTEM_SETTING_KEYS.EMAIL_VERIFICATION_REQUIRED] === 'true'
