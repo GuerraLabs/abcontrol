@@ -204,6 +204,22 @@ const DATASETS: readonly Dataset[] = [
       }),
   },
   {
+    key: 'suppliers',
+    option: 'inventory',
+    read: (organizationId, page) => db.supplier.findMany({ ...page, where: { organizationId } }),
+  },
+  {
+    key: 'stockLocations',
+    option: 'inventory',
+    read: (organizationId, page) =>
+      db.stockLocation.findMany({ ...page, where: { organizationId } }),
+  },
+  {
+    key: 'partMarkups',
+    option: 'inventory',
+    read: (organizationId, page) => db.partMarkup.findMany({ ...page, where: { organizationId } }),
+  },
+  {
     key: 'vehicles',
     option: 'vehicles',
     pageSize: 100,

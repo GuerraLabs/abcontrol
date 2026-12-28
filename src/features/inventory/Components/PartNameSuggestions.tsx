@@ -5,6 +5,7 @@ import { formatQuantity } from '@/lib/format-quantity'
 import { useTranslations } from 'next-intl'
 import { useFormatCurrency } from '@/components/currency-settings-context'
 import { Package } from 'lucide-react'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
 import { type MarkupTier, resolvePartPrice } from '@/features/inventory/Lib/partPricing'
 
 /** The subset of an inventory part this picker needs. */
@@ -88,6 +89,7 @@ export function PartNameSuggestions({
   markupTiers?: MarkupTier[]
 }) {
   const t = useTranslations('inventory')
+  const categoryLabel = usePartCategoryLabel()
   const formatCurrency = useFormatCurrency()
   // Starts closed when the field arrives with something already in it.
   //
@@ -191,7 +193,9 @@ export function PartNameSuggestions({
               </span>
             )}
             {part.category && (
-              <span className="shrink-0 text-xs text-muted-foreground">{part.category}</span>
+              <span className="shrink-0 text-xs text-muted-foreground">
+                {categoryLabel(part.category)}
+              </span>
             )}
           </span>
           <span className="flex shrink-0 items-center gap-3 text-xs text-muted-foreground">

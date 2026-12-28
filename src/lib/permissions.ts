@@ -15,6 +15,8 @@ export enum PermissionSubject {
   SERVICES = 'services',
   BILLING = 'billing',
   INVENTORY = 'inventory',
+  SUPPLIERS = 'suppliers',
+  STOCK_LOCATIONS = 'stock_locations',
   LABOR_PRESETS = 'labor_presets',
   INSPECTIONS = 'inspections',
   TIRE_HOTEL = 'tire_hotel',
@@ -108,6 +110,26 @@ export const permissionGroups: PermissionGroup[] = [
   {
     name: 'Inventory',
     subject: PermissionSubject.INVENTORY,
+    permissions: [
+      { action: PermissionAction.CREATE, label: 'Create' },
+      { action: PermissionAction.READ, label: 'View' },
+      { action: PermissionAction.UPDATE, label: 'Edit' },
+      { action: PermissionAction.DELETE, label: 'Delete' },
+    ],
+  },
+  {
+    name: 'Suppliers',
+    subject: PermissionSubject.SUPPLIERS,
+    permissions: [
+      { action: PermissionAction.CREATE, label: 'Create' },
+      { action: PermissionAction.READ, label: 'View' },
+      { action: PermissionAction.UPDATE, label: 'Edit' },
+      { action: PermissionAction.DELETE, label: 'Delete' },
+    ],
+  },
+  {
+    name: 'Stock locations',
+    subject: PermissionSubject.STOCK_LOCATIONS,
     permissions: [
       { action: PermissionAction.CREATE, label: 'Create' },
       { action: PermissionAction.READ, label: 'View' },

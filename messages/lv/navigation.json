@@ -74,7 +74,9 @@
     "calendar": "Kalendārs",
     "messages": "Ziņas",
     "inspections": "Apskates",
-    "inspectionDetails": "Apskates dati"
+    "inspectionDetails": "Apskates dati",
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   },
   "search": "Meklēt...",
   "readMore": "Lasīt vairāk",
@@ -91,7 +93,6 @@
     "person": "Pievienot personu",
     "appointment": "Pieraksts"
   },
-  "purchaseWhiteLabel": "Iegādāties White-Label",
   "licenseExpired": "Jūsu licences derīgums ir beidzies. Funkcijas var būt ierobežotas.",
   "licenseExpiresTomorrow": "Jūsu licences derīgums beidzas rīt.",
   "licenseExpiresDays": "Jūsu licences derīgums beidzas pēc {days} dienām.",
@@ -160,6 +161,8 @@
       "customers": "{used} / {limit, plural, one {# klients} other {# klienti}}",
       "endsIn": "Beidzas pēc {days, plural, =0 {mazāk par vienu dienu} one {# dienas} other {# dienām}}",
       "upgrade": "Uzlabot"
-    }
+    },
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   }
 }

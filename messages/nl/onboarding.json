@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Deze installatie heeft haar werkplaats al",
     "description": "abcontrol draait hier één werkplaats en die is al ingericht. Om erin te werken vraag je de eigenaar om {email} uit te nodigen via Instellingen, dan Team.",
-    "signOut": "Uitloggen"
+    "signOut": "Uitloggen",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Installatiestappen",

@@ -77,7 +77,10 @@
     "partsSaleDescription": "Opprett en faktura uten kjøretøy, for salg av deler over disk.",
     "partsSaleDescriptionMarine": "Opprett en faktura uten fartøy, for salg av deler over disk.",
     "createSale": "Opprett salg",
-    "none": "Ingen"
+    "none": "Ingen",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Varsle {name}",

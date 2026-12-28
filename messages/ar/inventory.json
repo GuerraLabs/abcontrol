@@ -48,17 +48,23 @@
     "title": "تطبيق هامش الربح على كل القطع",
     "intro": "يضبط سعر بيع قطعك على تكلفتها مضافاً إليها نسبة مئوية.",
     "percentLabel": "نسبة هامش الربح %",
-    "percentHint": "أدخل 30 لإضافة 30% فوق التكلفة.",
     "percentInvalid": "يجب أن يكون هامش الربح أعلى من -100%.",
-    "exampleTitle": "مثال",
-    "exampleMarkup": "هامش الربح {percent}%",
     "cancel": "إلغاء",
-    "apply": "تطبيق",
     "overrideExisting": "استبدال أسعار البيع الحالية",
     "overrideExistingHint": "سيتم تحديث كل القطع، بما فيها التي لديها سعر بيع حالي.",
     "skipExistingHint": "سيتم تحديث القطع التي ليس لها سعر بيع فقط.",
     "newPartsNote": "تملأ القطع الجديدة {sellPrice} بهذا الهامش عند إدخال {unitCost}.",
-    "settingsNote": "{setting} ضمن {settings} > {workshop} إعداد منفصل، يُضاف عند إضافة القطع إلى أمر عمل."
+    "allSuppliers": "All suppliers",
+    "allCategories": "All categories",
+    "addRule": "Add markup",
+    "removeRule": "Remove markup",
+    "duplicate": "This supplier and category already have a markup.",
+    "noRules": "No markups yet. Add one to price parts from their cost.",
+    "precedenceNote": "The most specific markup is used: supplier and category first, then the supplier, then the category, and last the one for all.",
+    "save": "Save",
+    "saveAndApply": "Save and apply to parts",
+    "loading": "Loading markups",
+    "loadFailed": "Could not load the markups. Close this and try again."
   },
   "errors": {
     "deleteFailed": "تعذّر حذف القطعة",
@@ -148,7 +154,14 @@
     "tagTooLong": "يمكن أن يتكون الوسم من {max} حرفاً كحد أقصى. اختصره قبل الحفظ.",
     "trackStock": "تتبّع المخزون",
     "trackStockHint": "أوقفه للرسوم والمواد الاستهلاكية التي تحاسب عليها ولا تحسبها في المخزون أبداً.",
-    "trackStockOffNote": "يضبط الحفظ الكمية على صفر ويسجّل ذلك في سجل المخزون. لم تعد أوامر العمل تغيّرها."
+    "trackStockOffNote": "يضبط الحفظ الكمية على صفر ويسجّل ذلك في سجل المخزون. لم تعد أوامر العمل تغيّرها.",
+    "supplierSelect": "Select supplier...",
+    "supplierNone": "No supplier",
+    "supplierEmpty": "No suppliers found",
+    "categoryNoneOption": "No category",
+    "locationSelect": "Select location...",
+    "locationNone": "No location",
+    "locationEmpty": "No locations found"
   },
   "openMenu": "فتح القائمة",
   "history": {
@@ -234,6 +247,79 @@
       "forbidden": "ليست لديك صلاحية لإضافة هذه القطع.",
       "failed": "تعذّرت قراءة الفاتورة. حاول مجدداً.",
       "save": "تعذّر إدخال القطع إلى المخزون. حاول مجدداً."
+    }
+  },
+  "categoryNames": {
+    "bodyExterior": "Body & Exterior",
+    "brakes": "Brakes",
+    "cooling": "Cooling",
+    "electrical": "Electrical",
+    "emissions": "Emissions",
+    "engine": "Engine",
+    "exhaust": "Exhaust",
+    "filters": "Filters",
+    "fluids": "Fluids & Lubricants",
+    "harvest": "Harvest Parts",
+    "hvac": "HVAC",
+    "hydraulics": "Hydraulics",
+    "ignition": "Ignition",
+    "safety": "Safety",
+    "suspension": "Suspension",
+    "tires": "Tires",
+    "transmission": "Transmission",
+    "undercarriage": "Undercarriage"
+  },
+  "catalog": {
+    "name": "Name",
+    "nameRequired": "Name *",
+    "phone": "Phone",
+    "email": "Email",
+    "notes": "Notes",
+    "description": "Description",
+    "parts": "Parts",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNamed": "Edit {name}",
+    "deleteNamed": "Delete {name}",
+    "cancel": "Cancel",
+    "save": "Save",
+    "noMatch": "Nothing matches your search.",
+    "error": "Error",
+    "saveFailed": "Failed to save",
+    "deleteFailed": "Failed to delete"
+  },
+  "suppliers": {
+    "searchPlaceholder": "Search suppliers...",
+    "add": "Add supplier",
+    "edit": "Edit supplier",
+    "formHint": "Parts take the supplier's name, phone and email from here.",
+    "namePlaceholder": "AutoParts Inc.",
+    "empty": "No suppliers yet",
+    "emptyHint": "Add the companies you buy parts from, then choose them on each part.",
+    "deleteTitle": "Delete supplier",
+    "deleteDescription": "Delete {name}? A supplier that parts or markups use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a supplier with this name.",
+      "notFound": "Supplier not found.",
+      "inUse": "This supplier is used by parts or markups, so it cannot be deleted.",
+      "notListed": "This supplier is not in the list, and your role cannot add suppliers."
+    }
+  },
+  "stockLocations": {
+    "searchPlaceholder": "Search locations...",
+    "add": "Add location",
+    "edit": "Edit location",
+    "formHint": "A shelf, bin or room where parts are kept.",
+    "namePlaceholder": "Shelf A-3",
+    "empty": "No locations yet",
+    "emptyHint": "Add the shelves and rooms where you keep parts, then choose them on each part.",
+    "deleteTitle": "Delete location",
+    "deleteDescription": "Delete {name}? A location that parts use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a location with this name.",
+      "notFound": "Location not found.",
+      "inUse": "Parts are kept in this location, so it cannot be deleted.",
+      "notListed": "This location is not in the list, and your role cannot add locations."
     }
   }
 }

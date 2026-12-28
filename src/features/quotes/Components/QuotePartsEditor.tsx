@@ -86,7 +86,7 @@ const QuotePartRow = memo(function QuotePartRow({
   const errorId = (field: string) => `${rowId}-${field}-error`
   return (
     <div
-      className={`grid grid-cols-2 gap-2 sm:grid-cols-[1fr_2fr_0.6fr_0.9fr_0.7fr_0.9fr_0.9fr_auto] ${part.excluded ? 'line-through opacity-50' : ''}`}
+      className={`grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,0.8fr)_minmax(0,0.9fr)_minmax(0,0.7fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_auto] ${part.excluded ? 'line-through opacity-50' : ''}`}
     >
       <div className="flex flex-col gap-1">
         <Input
@@ -140,13 +140,17 @@ const QuotePartRow = memo(function QuotePartRow({
             step="any"
             value={part.quantity}
             onChange={(e) => onUpdate(index, 'quantity', e.target.value)}
-            className={cn(part.unit && 'pr-9')}
+            // No spinner beside a unit: the two together hid the figure.
+            className={cn(
+              part.unit &&
+                'pl-2 pr-7 [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none'
+            )}
             {...lineFieldInvalidProps(errorId('quantity'), issues.quantity)}
             // A line total past the limit has no box of its own to put the cursor in.
             data-line-total-error={issues.total ? '' : undefined}
           />
           {part.unit && (
-            <span className="pointer-events-none absolute right-2 top-1/2 max-w-8 -translate-y-1/2 truncate text-xs text-muted-foreground">
+            <span className="pointer-events-none absolute right-2 top-1/2 max-w-5 -translate-y-1/2 truncate text-xs text-muted-foreground">
               {part.unit}
             </span>
           )}
@@ -329,7 +333,7 @@ export const QuotePartsEditor = memo(function QuotePartsEditor({
             ))}
           </datalist>
           {/* Indented past the drag grip each line starts with. */}
-          <div className="hidden grid-cols-[1fr_2fr_0.6fr_0.9fr_0.7fr_0.9fr_0.9fr_auto] gap-2 pl-7 text-xs font-medium text-muted-foreground sm:grid">
+          <div className="hidden grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,0.8fr)_minmax(0,0.9fr)_minmax(0,0.7fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_auto] gap-2 pl-7 text-xs font-medium text-muted-foreground sm:grid">
             <span>{t('parts.partNumber')}</span>
             <span>{t('parts.name')}</span>
             <span>{t('parts.qty')}</span>

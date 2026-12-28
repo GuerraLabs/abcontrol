@@ -48,17 +48,23 @@
     "title": "Прилагане на надценка към всички резервни части",
     "intro": "Определя продажната цена на резервните части като доставната им цена плюс процент надценка.",
     "percentLabel": "Надценка %",
-    "percentHint": "Въведете 30, за да добавите 30% над доставната цена.",
     "percentInvalid": "Надценката трябва да е по-голяма от -100%.",
-    "exampleTitle": "Пример",
-    "exampleMarkup": "Надценка {percent}%",
     "cancel": "Отказ",
-    "apply": "Приложи",
     "overrideExisting": "Замени съществуващите продажни цени",
     "overrideExistingHint": "Всички резервни части ще бъдат актуализирани, включително тези със съществуваща продажна цена.",
     "skipExistingHint": "Ще бъдат актуализирани само резервните части без продажна цена.",
     "newPartsNote": "За новите резервни части {sellPrice} се попълва автоматично с тази надценка, когато въведете {unitCost}.",
-    "settingsNote": "{setting} в {settings} > {workshop} е отделна настройка, която се прилага при добавяне на резервни части към работна поръчка."
+    "allSuppliers": "All suppliers",
+    "allCategories": "All categories",
+    "addRule": "Add markup",
+    "removeRule": "Remove markup",
+    "duplicate": "This supplier and category already have a markup.",
+    "noRules": "No markups yet. Add one to price parts from their cost.",
+    "precedenceNote": "The most specific markup is used: supplier and category first, then the supplier, then the category, and last the one for all.",
+    "save": "Save",
+    "saveAndApply": "Save and apply to parts",
+    "loading": "Loading markups",
+    "loadFailed": "Could not load the markups. Close this and try again."
   },
   "errors": {
     "deleteFailed": "Резервната част не можа да бъде изтрита",
@@ -148,7 +154,14 @@
     "tagTooLong": "Етикетът може да съдържа най-много {max} знака. Съкратете го, преди да запазите.",
     "trackStock": "Проследяване на наличностите",
     "trackStockHint": "Изключете за такси и консумативи, които начислявате, но не броите на склад.",
-    "trackStockOffNote": "При запазване количеството се задава на нула и промяната се записва в историята на складовите наличности. Работните поръчки вече няма да го променят."
+    "trackStockOffNote": "При запазване количеството се задава на нула и промяната се записва в историята на складовите наличности. Работните поръчки вече няма да го променят.",
+    "supplierSelect": "Select supplier...",
+    "supplierNone": "No supplier",
+    "supplierEmpty": "No suppliers found",
+    "categoryNoneOption": "No category",
+    "locationSelect": "Select location...",
+    "locationNone": "No location",
+    "locationEmpty": "No locations found"
   },
   "openMenu": "Отвори менюто",
   "history": {
@@ -234,6 +247,79 @@
       "forbidden": "Нямате права да добавяте тези резервни части.",
       "failed": "Фактурата не можа да бъде прочетена. Опитайте отново.",
       "save": "Резервните части не можаха да бъдат приети в склада. Опитайте отново."
+    }
+  },
+  "categoryNames": {
+    "bodyExterior": "Body & Exterior",
+    "brakes": "Brakes",
+    "cooling": "Cooling",
+    "electrical": "Electrical",
+    "emissions": "Emissions",
+    "engine": "Engine",
+    "exhaust": "Exhaust",
+    "filters": "Filters",
+    "fluids": "Fluids & Lubricants",
+    "harvest": "Harvest Parts",
+    "hvac": "HVAC",
+    "hydraulics": "Hydraulics",
+    "ignition": "Ignition",
+    "safety": "Safety",
+    "suspension": "Suspension",
+    "tires": "Tires",
+    "transmission": "Transmission",
+    "undercarriage": "Undercarriage"
+  },
+  "catalog": {
+    "name": "Name",
+    "nameRequired": "Name *",
+    "phone": "Phone",
+    "email": "Email",
+    "notes": "Notes",
+    "description": "Description",
+    "parts": "Parts",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNamed": "Edit {name}",
+    "deleteNamed": "Delete {name}",
+    "cancel": "Cancel",
+    "save": "Save",
+    "noMatch": "Nothing matches your search.",
+    "error": "Error",
+    "saveFailed": "Failed to save",
+    "deleteFailed": "Failed to delete"
+  },
+  "suppliers": {
+    "searchPlaceholder": "Search suppliers...",
+    "add": "Add supplier",
+    "edit": "Edit supplier",
+    "formHint": "Parts take the supplier's name, phone and email from here.",
+    "namePlaceholder": "AutoParts Inc.",
+    "empty": "No suppliers yet",
+    "emptyHint": "Add the companies you buy parts from, then choose them on each part.",
+    "deleteTitle": "Delete supplier",
+    "deleteDescription": "Delete {name}? A supplier that parts or markups use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a supplier with this name.",
+      "notFound": "Supplier not found.",
+      "inUse": "This supplier is used by parts or markups, so it cannot be deleted.",
+      "notListed": "This supplier is not in the list, and your role cannot add suppliers."
+    }
+  },
+  "stockLocations": {
+    "searchPlaceholder": "Search locations...",
+    "add": "Add location",
+    "edit": "Edit location",
+    "formHint": "A shelf, bin or room where parts are kept.",
+    "namePlaceholder": "Shelf A-3",
+    "empty": "No locations yet",
+    "emptyHint": "Add the shelves and rooms where you keep parts, then choose them on each part.",
+    "deleteTitle": "Delete location",
+    "deleteDescription": "Delete {name}? A location that parts use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a location with this name.",
+      "notFound": "Location not found.",
+      "inUse": "Parts are kept in this location, so it cannot be deleted.",
+      "notListed": "This location is not in the list, and your role cannot add locations."
     }
   }
 }

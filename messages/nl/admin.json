@@ -165,6 +165,61 @@
       "lastSuperAdmin": "Het platform heeft minstens één superbeheerder nodig."
     }
   },
+  "createUser": {
+    "title": "Gebruiker aanmaken",
+    "description": "Maakt een account met een eerste wachtwoord. Er wordt geen e-mail verstuurd: jij geeft de inloggegevens door.",
+    "name": "Naam",
+    "email": "E-mail",
+    "password": "Eerste wachtwoord",
+    "passwordHint": "Kopieer het nu, later is het niet meer op te vragen. De gebruiker kan het wijzigen in de accountinstellingen.",
+    "generatePassword": "Wachtwoord genereren",
+    "copyPassword": "Wachtwoord kopiëren",
+    "passwordCopied": "Wachtwoord gekopieerd",
+    "copyFailed": "Kan het wachtwoord niet kopiëren",
+    "organization": "Organisatie (optioneel)",
+    "organizationHint": "Zonder organisatie kan de gebruiker inloggen, maar is er niets om te openen.",
+    "clearOrganization": "Organisatie wissen",
+    "nameInvalid": "Vul een naam in.",
+    "emailInvalid": "Vul een geldig e-mailadres in.",
+    "passwordInvalid": "Het wachtwoord moet {min} tot {max} tekens lang zijn.",
+    "roleRequired": "Kies een rol in de organisatie.",
+    "created": "{name} is aangemaakt",
+    "failed": "Kan de gebruiker niet aanmaken. Probeer het opnieuw.",
+    "errors": {
+      "emailTaken": "Er is al een gebruiker met dit e-mailadres."
+    }
+  },
+  "membership": {
+    "addMember": "Lid toevoegen",
+    "addMemberDescription": "Geeft een bestaande gebruiker toegang tot {organization}.",
+    "addToOrganization": "Aan organisatie toevoegen",
+    "addToOrganizationDescription": "Geeft {name} toegang tot een organisatie.",
+    "user": "Gebruiker",
+    "organization": "Organisatie",
+    "role": "Rol",
+    "chooseUser": "Kies een gebruiker",
+    "chooseOrganization": "Kies een organisatie",
+    "chooseRole": "Kies een rol",
+    "searchUsers": "Zoek op naam of e-mail...",
+    "searchOrganizations": "Zoek op organisatienaam...",
+    "noMatches": "Niets gevonden voor je zoekopdracht.",
+    "searchFailed": "Kan de lijst niet laden. Probeer het opnieuw.",
+    "rolesFailed": "Kan de eigen rollen van de organisatie niet laden.",
+    "alreadyMember": "Al lid",
+    "roleAdmin": "Beheerder",
+    "roleMember": "Lid zonder rol",
+    "roleMemberHint": "Kan inloggen, maar niets openen totdat er een rol is toegewezen.",
+    "add": "Toevoegen",
+    "added": "{name} is toegevoegd aan {organization}",
+    "failed": "Kan het lid niet toevoegen. Probeer het opnieuw.",
+    "errors": {
+      "organizationNotFound": "Deze organisatie bestaat niet meer.",
+      "roleNotFound": "Deze rol bestaat niet meer in de organisatie.",
+      "seatsFull": "De organisatie heeft geen vrije plaatsen in haar abonnement.",
+      "userNotFound": "Deze gebruiker bestaat niet meer.",
+      "alreadyMember": "Deze gebruiker is al lid van de organisatie."
+    }
+  },
   "orgDetails": {
     "back": "Terug",
     "vehicles": "Voertuigen",

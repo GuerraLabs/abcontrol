@@ -38,7 +38,7 @@ vi.mock('@/lib/db', () => ({
       count: (args: unknown) => count(args),
     },
     organization: { findUnique: async () => ({ name: 'Taller Uno' }) },
-    appSetting: { findUnique: async () => ({ value: 'EUR' }) },
+    appSetting: { findMany: async () => [{ key: 'workshop.currencyCode', value: 'GTQ' }] },
   },
 }))
 
@@ -107,6 +107,19 @@ describe('the inventory bot', () => {
       model: 'claude-test',
       tokens: { input: 20, output: 10 },
     })
+  })
+
+  it('hands the model prices written in the currency of the workshop, never bare numbers', async () => {
+    findMany.mockResolvedValue([part, { ...part, sellPrice: 0 }])
+    complete.mockResolvedValueOnce(searches('{"query":"x"}')).mockResolvedValueOnce(says('ok'))
+    await ask()
+    const [priced, unpriced] = toolResult(1).parts
+    expect(priced.price).toMatch(/45/)
+    expect(priced.price).toMatch(/GTQ|Q/)
+    expect(priced.price).not.toContain('$')
+    expect(priced).not.toHaveProperty('sellPrice')
+    expect(unpriced.price).toBeNull()
+    expect(sent[0][0].content).toContain('GTQ')
   })
 
   it('finds a part by the plural or without its accent', async () => {

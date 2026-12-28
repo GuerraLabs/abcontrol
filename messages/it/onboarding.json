@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Questa installazione ha già la sua officina",
     "description": "abcontrol qui gestisce un'unica officina, già configurata. Per lavorarci, chiedi al proprietario di invitare {email} da Impostazioni, poi Team.",
-    "signOut": "Esci"
+    "signOut": "Esci",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Passaggi di configurazione",

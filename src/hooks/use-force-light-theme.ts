@@ -1,25 +1,24 @@
 'use client'
 
 import { useLayoutEffect } from 'react'
-import { ALL_THEME_CLASSES } from '@/lib/themes'
+import { applyTheme, THEME_IDS } from '@/lib/themes'
 
 /**
  * Pins the document to the light theme for public pages (portal, share links),
- * regardless of the workshop user's own theme. Any preset classes are stripped
- * as well, then restored when the page unmounts.
+ * regardless of the workshop user's own theme, which comes back when the page
+ * unmounts.
  */
 export function useForceLightTheme() {
   useLayoutEffect(() => {
     const root = document.documentElement
-    const previous = ALL_THEME_CLASSES.filter((cls) => root.classList.contains(cls))
+    const previous = THEME_IDS.filter((id) => root.classList.contains(id))
 
     root.setAttribute('data-force-theme', 'light')
-    root.classList.remove(...ALL_THEME_CLASSES)
-    root.classList.add('light')
+    applyTheme(root, 'light')
 
     return () => {
       root.removeAttribute('data-force-theme')
-      root.classList.remove(...ALL_THEME_CLASSES)
+      root.classList.remove(...THEME_IDS)
       root.classList.add(...previous)
     }
   }, [])

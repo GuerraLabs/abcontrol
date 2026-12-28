@@ -77,7 +77,10 @@
     "partsSaleDescription": "Create an invoice without a vehicle, for over-the-counter parts sales.",
     "partsSaleDescriptionMarine": "Create an invoice without a vessel, for over-the-counter parts sales.",
     "createSale": "Create Sale",
-    "none": "None"
+    "none": "None",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Notify {name}",

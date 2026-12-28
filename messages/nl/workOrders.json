@@ -77,7 +77,10 @@
     "partsSaleDescription": "Maak een factuur zonder voertuig, voor verkoop van onderdelen aan de balie.",
     "partsSaleDescriptionMarine": "Maak een factuur zonder vaartuig, voor verkoop van onderdelen aan de balie.",
     "createSale": "Verkoop aanmaken",
-    "none": "Geen"
+    "none": "Geen",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Stuur bericht naar {name}",

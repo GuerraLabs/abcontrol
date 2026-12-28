@@ -25,6 +25,7 @@ import {
 } from '@/components/infinite-list/infinite-list-footer'
 import type { Cursor } from '@/lib/keyset'
 import { getUserRows } from '../Actions/getUserRows'
+import { CreateUserDialog } from './CreateUserDialog'
 import {
   ArrowDown,
   ArrowUp,
@@ -145,8 +146,11 @@ export function AdminUsers({
 
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-4">
-      <div className="flex shrink-0 items-center gap-2">
-        <form onSubmit={handleSearch} className="relative flex-1 sm:max-w-sm">
+      <div className="flex shrink-0 flex-wrap items-center gap-2">
+        <form
+          onSubmit={handleSearch}
+          className="relative basis-full sm:max-w-sm sm:flex-1 sm:basis-auto"
+        >
           <Search className="absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
           <Input
             placeholder={t('users.searchPlaceholder')}
@@ -159,6 +163,9 @@ export function AdminUsers({
         </form>
         {isPending && <Loader2 className="h-4 w-4 animate-spin text-muted-foreground" />}
         <InfiniteListCount shown={users.length} total={list.total} />
+        <div className="ml-auto shrink-0">
+          <CreateUserDialog />
+        </div>
       </div>
 
       {/* Card list (phones + small tablets) */}

@@ -15,7 +15,9 @@
     "time_tracking": "Отчитане на времето",
     "work_board": "Работно табло",
     "ai_assistant": "AI асистент",
-    "settings": "Настройки"
+    "settings": "Настройки",
+    "suppliers": "Suppliers",
+    "stock_locations": "Stock locations"
   },
   "actions": {
     "create": "Създаване",

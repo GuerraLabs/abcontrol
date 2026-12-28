@@ -214,6 +214,7 @@ describe('audit summaries', () => {
       channel: 'email',
       type: 'wash_tires',
       count: 2,
+      rules: 2,
       records: 2,
       created: 2,
       quotes: 2,
@@ -222,6 +223,7 @@ describe('audit summaries', () => {
       minutes: 45,
       snapshot: '28891c8f',
       invoice: '4711',
+      organization: 'Nordmann Bil',
     }
     for (const locale of LOCALES) {
       const messages = summary(locale)

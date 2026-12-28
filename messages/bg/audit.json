@@ -236,7 +236,16 @@
     "platform_deleteUser": "Изтрит потребител",
     "platform_grantSuperAdmin": "Даден супер администратор",
     "platform_revokeSuperAdmin": "Премахнат супер администратор",
-    "service_cancel": "Анулирана фактура"
+    "platform_createUser": "Създаден потребител",
+    "platform_addMember": "Добавен член към организация",
+    "service_cancel": "Анулирана фактура",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Двуфакторното удостоверяване е включено",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Изтрит потребител {name} ({email})",
     "platform_grantSuperAdmin": "{name} ({email}) стана супер администратор",
     "platform_revokeSuperAdmin": "Премахнати правата на супер администратор на {name} ({email})",
+    "platform_createUser": "Създаден потребител {name} ({email})",
+    "platform_createUserInOrganization": "Създаден потребител {name} ({email}) в {organization} като {role}",
+    "platform_addMember": "{name} ({email}) е добавен към {organization} като {role}",
     "service_cancel": "Анулирана фактура {ref}",
     "service_cancelRefund": "Анулирана фактура {ref} и записано възстановяване на {amount}",
     "einvoice_send": "Фактурата е изпратена като електронна фактура",
-    "einvoice_resend": "Електронна фактура е изпратена отново"
+    "einvoice_resend": "Електронна фактура е изпратена отново",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

@@ -236,7 +236,16 @@
     "platform_deleteUser": "Benutzer gelöscht",
     "platform_grantSuperAdmin": "Super-Admin erteilt",
     "platform_revokeSuperAdmin": "Super-Admin entzogen",
-    "service_cancel": "Rechnung storniert"
+    "platform_createUser": "Benutzer angelegt",
+    "platform_addMember": "Mitglied zur Organisation hinzugefügt",
+    "service_cancel": "Rechnung storniert",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Zwei-Faktor-Anmeldung aktiviert",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Benutzer {name} ({email}) gelöscht",
     "platform_grantSuperAdmin": "{name} ({email}) zum Super-Admin gemacht",
     "platform_revokeSuperAdmin": "{name} ({email}) den Super-Admin entzogen",
+    "platform_createUser": "Benutzer {name} ({email}) angelegt",
+    "platform_createUserInOrganization": "Benutzer {name} ({email}) in {organization} als {role} angelegt",
+    "platform_addMember": "{name} ({email}) zu {organization} als {role} hinzugefügt",
     "service_cancel": "Rechnung {ref} storniert",
     "service_cancelRefund": "Rechnung {ref} storniert und eine Erstattung von {amount} erfasst",
     "einvoice_send": "Rechnung als E-Rechnung gesendet",
-    "einvoice_resend": "E-Rechnung erneut gesendet"
+    "einvoice_resend": "E-Rechnung erneut gesendet",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

@@ -1,211 +1,198 @@
 /**
- * Tests for the Apply Markup dialog on the inventory list.
+ * Tests for the markup catalogue opened from the inventory list.
  *
- * The dialog used to take a bare multiplier, next to a workshop setting called
- * Default Markup % that takes a percentage. A workshop typed 30 for "30%" and
- * had a part that cost 10 priced at 300. These tests hold the dialog to what a
- * person reading it would expect: a percentage in, cost plus that percentage
- * out, and the result on screen before anything is applied.
+ * It takes percentages, never multipliers: a workshop typed 30 for "30%" into
+ * the old multiplier field and had a part that cost 10 priced at 300. Each
+ * supplier and category can only have one, and nothing reprices the parts in
+ * stock unless asked to.
  */
 
 import { useState } from 'react'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
-import { render, screen, waitFor } from '@testing-library/react'
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 
-const applyMarkupToAll = vi.fn()
-const setSetting = vi.fn()
-const openModal = vi.fn()
+// Radix measures and captures pointers; jsdom does neither.
+const noop = () => undefined
+vi.stubGlobal(
+  'ResizeObserver',
+  class {
+    observe = noop
+    unobserve = noop
+    disconnect = noop
+  }
+)
+Element.prototype.scrollIntoView = noop
+Element.prototype.hasPointerCapture = () => false
+Element.prototype.releasePointerCapture = noop
 
-vi.mock('@/features/inventory/Actions/inventoryActions', () => ({
-  applyMarkupToAll: (...args: unknown[]) => applyMarkupToAll(...args),
-}))
-vi.mock('@/features/settings/Actions/settingsActions', () => ({
-  setSetting: (...args: unknown[]) => setSetting(...args),
-}))
-vi.mock('@/components/glass-modal', () => ({
-  useGlassModal: () => ({ open: openModal }),
-}))
+const savePartMarkups = vi.hoisted(() => vi.fn())
+const getPartFormOptions = vi.hoisted(() => vi.fn())
+const openModal = vi.hoisted(() => vi.fn())
+vi.mock('@/features/inventory/Actions/partMarkupActions', () => ({ savePartMarkups }))
+vi.mock('@/features/inventory/Actions/getPartFormOptions', () => ({ getPartFormOptions }))
+vi.mock('@/components/glass-modal', () => ({ useGlassModal: () => ({ open: openModal }) }))
 
 import { ApplyMarkupDialog } from '@/features/inventory/Components/ApplyMarkupDialog'
 
-const noop = vi.fn()
+type Rule = { supplier: string; category: string; percent: number }
 
-function Harness({
-  initialPercent = 0,
-  onApplied = noop,
-}: {
-  initialPercent?: number
-  onApplied?: () => void
-}) {
+function Harness({ onSaved }: { onSaved: () => void }) {
   const [open, setOpen] = useState(true)
   return (
     <>
       <button type="button" onClick={() => setOpen(true)}>
         open dialog
       </button>
-      <ApplyMarkupDialog
-        open={open}
-        onOpenChange={setOpen}
-        initialPercent={initialPercent}
-        onApplied={onApplied}
-      />
+      <ApplyMarkupDialog open={open} onOpenChange={setOpen} initialPercent={30} onSaved={onSaved} />
     </>
   )
 }
 
-const percentField = () => screen.getByLabelText('Markup %') as HTMLInputElement
+async function open(markups: Rule[] = []) {
+  getPartFormOptions.mockResolvedValue({
+    success: true,
+    data: {
+      suppliers: ['Bosch', 'Denso'],
+      locations: [],
+      categories: ['Brakes'],
+      markups,
+      canAddSupplier: true,
+      canAddLocation: true,
+    },
+  })
+  const onSaved = vi.fn()
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <Harness onSaved={onSaved} />
+    </QueryClientProvider>
+  )
+  await screen.findByRole('button', { name: 'Save' })
+  return onSaved
+}
 
-async function typePercent(user: ReturnType<typeof userEvent.setup>, value: string) {
-  await user.clear(percentField())
-  if (value) await user.type(percentField(), value)
+const rows = () => within(screen.getByRole('dialog')).getAllByRole('spinbutton')
+const button = (name: string) => screen.getByRole('button', { name })
+async function pick(field: string, row: number, name: string) {
+  await userEvent.click(screen.getAllByLabelText(field)[row])
+  await userEvent.click(await screen.findByRole('option', { name }))
+}
+async function type(row: number, value: string) {
+  await userEvent.clear(rows()[row])
+  if (value) await userEvent.type(rows()[row], value)
 }
 
 beforeEach(() => {
-  applyMarkupToAll.mockReset().mockResolvedValue({ success: true, data: { updated: 3 } })
-  setSetting.mockReset().mockResolvedValue({ success: true })
+  savePartMarkups.mockReset().mockResolvedValue({ success: true, data: { updated: 3 } })
+  getPartFormOptions.mockReset()
   openModal.mockReset()
 })
 
-describe('ApplyMarkupDialog', () => {
-  it('asks for a percentage and opens with the markup the workshop already uses', () => {
-    render(<Harness initialPercent={30} />)
-
-    expect(percentField().value).toBe('30')
-    expect(screen.getByText('Enter 30 to add 30% on top of the cost.')).toBeInTheDocument()
+describe('the markup catalogue', () => {
+  it("starts from the workshop's default markup, for every supplier and category", async () => {
+    await open()
+    expect(rows()).toHaveLength(1)
+    expect(rows()[0]).toHaveValue(30)
+    expect(screen.getByText('All suppliers')).toBeInTheDocument()
+    expect(screen.getByText('All categories')).toBeInTheDocument()
   })
 
-  it('shows what a part will sell for before anything is applied', async () => {
-    const user = userEvent.setup()
-    render(<Harness />)
+  it('saves a markup per supplier and category without touching the parts', async () => {
+    const onSaved = await open([{ supplier: '', category: '', percent: 30 }])
+    await userEvent.click(button('Add markup'))
+    await pick('Supplier', 1, 'Bosch')
+    await pick('Category', 1, 'Brakes')
+    await type(1, '45')
+    await userEvent.click(button('Save'))
 
-    await typePercent(user, '30')
-    expect(screen.getByText('Markup 30%')).toBeInTheDocument()
-    expect(screen.getByText(/100\.00/)).toBeInTheDocument()
-    expect(screen.getByText(/130\.00/)).toBeInTheDocument()
-
-    // The mistake is visible the moment it is typed, not after the catalog is repriced.
-    await typePercent(user, '300')
-    expect(screen.getByText(/400\.00/)).toBeInTheDocument()
-    expect(applyMarkupToAll).not.toHaveBeenCalled()
+    expect(savePartMarkups).toHaveBeenCalledWith({
+      rules: [
+        { supplier: '', category: '', percent: 30 },
+        { supplier: 'Bosch', category: 'Brakes', percent: 45 },
+      ],
+      apply: false,
+      overrideExisting: false,
+    })
+    expect(onSaved).toHaveBeenCalled()
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument())
   })
 
-  it('applies 30 as cost plus 30 percent, not thirty times the cost', async () => {
-    const user = userEvent.setup()
-    const onApplied = vi.fn()
-    render(<Harness onApplied={onApplied} />)
+  it('does not let the same supplier and category have two', async () => {
+    await open([{ supplier: 'Bosch', category: '', percent: 30 }])
+    await userEvent.click(button('Add markup'))
+    await type(1, '50')
+    expect(button('Save')).toBeEnabled()
 
-    await typePercent(user, '30')
-    await user.click(screen.getByRole('button', { name: 'Apply' }))
-
-    expect(applyMarkupToAll).toHaveBeenCalledWith({ multiplier: 1.3, overrideExisting: false })
-    expect(setSetting).toHaveBeenCalledWith('inventory.markupMultiplier', '1.3')
-    // The list prices the next new part with this at once, without waiting
-    // for the page to be read again.
-    expect(onApplied).toHaveBeenCalledWith(1.3)
-    expect(screen.queryByLabelText('Markup %')).not.toBeInTheDocument()
+    await pick('Supplier', 1, 'Bosch')
+    expect(
+      screen.getAllByText('This supplier and category already have a markup.').length
+    ).toBeGreaterThan(0)
+    expect(button('Save')).toBeDisabled()
+    expect(button('Save and apply to parts')).toBeDisabled()
   })
 
   it('leaves priced parts alone unless told to override them', async () => {
-    const user = userEvent.setup()
-    render(<Harness initialPercent={25} />)
-
+    await open()
     expect(screen.getByText('Only parts without a sell price will be updated.')).toBeInTheDocument()
-
-    await user.click(screen.getByRole('switch'))
-    expect(
-      screen.getByText('All parts will be updated, including those with an existing sell price.')
-    ).toBeInTheDocument()
-
-    await user.click(screen.getByRole('button', { name: 'Apply' }))
-    expect(applyMarkupToAll).toHaveBeenCalledWith({ multiplier: 1.25, overrideExisting: true })
+    await userEvent.click(screen.getByRole('switch'))
+    await userEvent.click(button('Save and apply to parts'))
+    expect(savePartMarkups).toHaveBeenCalledWith(
+      expect.objectContaining({ apply: true, overrideExisting: true })
+    )
   })
 
-  it('cannot be applied with the field empty', async () => {
-    const user = userEvent.setup()
-    render(<Harness initialPercent={30} />)
-
-    await typePercent(user, '')
-
-    expect(screen.getByRole('button', { name: 'Apply' })).toBeDisabled()
-    expect(screen.queryByText('Example')).not.toBeInTheDocument()
-  })
-
-  it('refuses a markup that would give parts away, and says why', async () => {
-    const user = userEvent.setup()
-    render(<Harness />)
-
-    await typePercent(user, '-100')
-
+  it.each(['', '-100'])('cannot be saved with a markup of %j, and says why', async (value) => {
+    await open()
+    await type(0, value)
     expect(screen.getByText('The markup must be higher than -100%.')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Apply' })).toBeDisabled()
+    expect(button('Save')).toBeDisabled()
   })
 
-  it('forgets a percentage that was typed and then cancelled', async () => {
-    const user = userEvent.setup()
-    render(<Harness initialPercent={30} />)
-
-    await typePercent(user, '300')
-    await user.click(screen.getByRole('button', { name: 'Cancel' }))
-    expect(applyMarkupToAll).not.toHaveBeenCalled()
-    expect(setSetting).not.toHaveBeenCalled()
-
-    await user.click(screen.getByRole('button', { name: 'open dialog' }))
-    expect(percentField().value).toBe('30')
+  it('can be emptied, which leaves nothing to apply', async () => {
+    await open([{ supplier: '', category: '', percent: 30 }])
+    await userEvent.click(button('Remove markup'))
+    expect(button('Save and apply to parts')).toBeDisabled()
+    await userEvent.click(button('Save'))
+    expect(savePartMarkups).toHaveBeenCalledWith(expect.objectContaining({ rules: [] }))
   })
 
-  it('says how this markup differs from the one in the workshop settings', () => {
-    render(<Harness initialPercent={30} />)
-
-    expect(
-      screen.getByText(
-        'Default Markup % under Settings > Workshop is a separate setting, added when parts go on a job.'
-      )
-    ).toBeInTheDocument()
-    expect(
-      screen.getByText('New parts fill in Sell Price at this markup when you enter the Unit Cost.')
-    ).toBeInTheDocument()
+  it('forgets what was typed and then cancelled', async () => {
+    await open([{ supplier: '', category: '', percent: 30 }])
+    await type(0, '300')
+    await userEvent.click(button('Cancel'))
+    expect(savePartMarkups).not.toHaveBeenCalled()
+    await userEvent.click(button('open dialog'))
+    await screen.findByRole('button', { name: 'Save' })
+    expect(rows()[0]).toHaveValue(30)
   })
 
-  it('keeps the dialog open and reports it when the catalog could not be repriced', async () => {
-    applyMarkupToAll.mockResolvedValue({ success: false, error: 'No permission' })
-    const user = userEvent.setup()
-    const onApplied = vi.fn()
-    render(<Harness initialPercent={30} onApplied={onApplied} />)
-
-    await user.click(screen.getByRole('button', { name: 'Apply' }))
-
+  it('stays open and reports it when it could not be saved', async () => {
+    savePartMarkups.mockResolvedValue({ success: false, error: 'No permission' })
+    const onSaved = await open()
+    await userEvent.click(button('Save'))
     expect(openModal).toHaveBeenCalledWith('error', 'Error', 'No permission')
-    expect(onApplied).not.toHaveBeenCalled()
-    expect(percentField()).toBeInTheDocument()
-    // A markup the catalog was never repriced with is not remembered either.
-    expect(setSetting).not.toHaveBeenCalled()
+    expect(onSaved).not.toHaveBeenCalled()
+    expect(rows()).toHaveLength(1)
   })
 
-  it('cannot be dismissed or applied a second time while the catalog is being repriced', async () => {
-    let finish: (result: unknown) => void = () => undefined
-    applyMarkupToAll.mockReturnValue(
+  it('cannot be dismissed or saved again while a save is going', async () => {
+    let finish: (result: unknown) => void = noop
+    savePartMarkups.mockReturnValue(
       new Promise((resolve) => {
         finish = resolve
       })
     )
-    const user = userEvent.setup()
-    render(<Harness initialPercent={30} />)
-
-    await user.click(screen.getByRole('button', { name: 'Apply' }))
-
-    expect(screen.getByRole('button', { name: 'Apply' })).toBeDisabled()
-    expect(screen.getByRole('button', { name: 'Cancel' })).toBeDisabled()
+    await open()
+    await userEvent.click(button('Save and apply to parts'))
+    expect(button('Save')).toBeDisabled()
+    expect(button('Cancel')).toBeDisabled()
     expect(screen.queryByRole('button', { name: 'Close' })).not.toBeInTheDocument()
-
-    // Closing and reopening would hand out a fresh Apply button, and a second
-    // catalog-wide update running over the first.
-    await user.keyboard('{Escape}')
-    expect(percentField()).toBeInTheDocument()
+    await userEvent.keyboard('{Escape}')
+    expect(screen.getByRole('dialog')).toBeInTheDocument()
 
     finish({ success: true, data: { updated: 3 } })
-    await waitFor(() => expect(screen.queryByLabelText('Markup %')).not.toBeInTheDocument())
-    expect(applyMarkupToAll).toHaveBeenCalledTimes(1)
-    expect(setSetting).toHaveBeenCalledWith('inventory.markupMultiplier', '1.3')
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument())
+    expect(savePartMarkups).toHaveBeenCalledTimes(1)
   })
 })

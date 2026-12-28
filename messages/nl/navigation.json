@@ -74,7 +74,9 @@
     "calendar": "Kalender",
     "messages": "Berichten",
     "inspections": "Inspecties",
-    "inspectionDetails": "Inspectiegegevens"
+    "inspectionDetails": "Inspectiegegevens",
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   },
   "search": "Zoeken...",
   "readMore": "Meer lezen",
@@ -91,7 +93,6 @@
     "person": "Persoon toevoegen",
     "appointment": "Afspraak"
   },
-  "purchaseWhiteLabel": "White-label aanschaffen",
   "licenseExpired": "Uw licentie is verlopen. Functies kunnen beperkt zijn.",
   "licenseExpiresTomorrow": "Uw licentie verloopt morgen.",
   "licenseExpiresDays": "Uw licentie verloopt over {days} dagen.",
@@ -160,6 +161,8 @@
       "customers": "{used} / {limit, plural, one {# klant} other {# klanten}}",
       "endsIn": "Eindigt over {days, plural, =0 {minder dan een dag} one {# dag} other {# dagen}}",
       "upgrade": "Upgraden"
-    }
+    },
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   }
 }

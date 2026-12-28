@@ -19,5 +19,11 @@ export default async function CompanySettingsPage() {
       })
     : null
 
-  return <CompanySettings settings={settings} organizationName={org?.name || ''} />
+  return (
+    <CompanySettings
+      settings={settings}
+      organizationName={org?.name || ''}
+      canCreateCompany={authContext?.isSuperAdmin ?? false}
+    />
+  )
 }

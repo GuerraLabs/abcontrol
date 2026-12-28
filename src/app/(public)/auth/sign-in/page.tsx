@@ -1,6 +1,6 @@
 import { redirect } from 'next/navigation'
 import { safeRedirectPath } from '@/lib/safe-redirect'
-import { db } from '@/lib/db'
+import { isRegistrationOpen } from '@/lib/registration-policy'
 import { getCachedSession } from '@/lib/cached-session'
 import { SignInForm } from './sign-in-form'
 import { isDemoMode } from '@/lib/demo'
@@ -22,15 +22,7 @@ export default async function SignInPage({
   const params = await searchParams
   const redirectTo = params.redirect ? safeRedirectPath(params.redirect) : undefined
 
-  const [session, regSetting] = await Promise.all([
-    getCachedSession(),
-    isDemoMode
-      ? null
-      : db.systemSetting.findUnique({
-          where: { key: 'registration.disabled' },
-          select: { value: true },
-        }),
-  ])
+  const [session, registrationOpen] = await Promise.all([getCachedSession(), isRegistrationOpen()])
 
   // Someone who already has a session gets sent on, the same as sign-up does.
   // Without this the marketing site's Login link lands a signed-in customer
@@ -41,7 +33,7 @@ export default async function SignInPage({
 
   return (
     <SignInForm
-      registrationDisabled={isDemoMode || regSetting?.value === 'true'}
+      registrationDisabled={!registrationOpen}
       demoMode={isDemoMode}
       cloudMode={isCloudMode()}
       googleEnabled={isGoogleSignInEnabled()}

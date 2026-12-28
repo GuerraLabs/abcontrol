@@ -236,7 +236,16 @@
     "platform_deleteUser": "Usuario eliminado",
     "platform_grantSuperAdmin": "Superadministrador concedido",
     "platform_revokeSuperAdmin": "Superadministrador retirado",
-    "service_cancel": "Factura anulada"
+    "platform_createUser": "Usuario creado",
+    "platform_addMember": "Miembro añadido a la organización",
+    "service_cancel": "Factura anulada",
+    "supplier_create": "Proveedor creado",
+    "supplier_update": "Proveedor actualizado",
+    "supplier_delete": "Proveedor eliminado",
+    "stockLocation_create": "Ubicación creada",
+    "stockLocation_update": "Ubicación actualizada",
+    "stockLocation_delete": "Ubicación eliminada",
+    "inventory_saveMarkups": "Catálogo de márgenes guardado"
   },
   "summary": {
     "auth_twoFactorEnabled": "Activó el inicio de sesión en dos pasos",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Usuario {name} ({email}) eliminado",
     "platform_grantSuperAdmin": "{name} ({email}) ahora es superadministrador",
     "platform_revokeSuperAdmin": "Rol de superadministrador retirado a {name} ({email})",
+    "platform_createUser": "Usuario {name} ({email}) creado",
+    "platform_createUserInOrganization": "Usuario {name} ({email}) creado en {organization} como {role}",
+    "platform_addMember": "{name} ({email}) añadido a {organization} como {role}",
     "service_cancel": "Factura {ref} anulada",
     "service_cancelRefund": "Factura {ref} anulada y reembolso de {amount} registrado",
     "einvoice_send": "Factura enviada como factura electrónica",
-    "einvoice_resend": "Factura electrónica reenviada"
+    "einvoice_resend": "Factura electrónica reenviada",
+    "supplier_create": "Proveedor \"{name}\" creado",
+    "supplier_update": "Proveedor \"{name}\" actualizado",
+    "supplier_delete": "Proveedor \"{name}\" eliminado",
+    "stockLocation_create": "Ubicación \"{name}\" creada",
+    "stockLocation_update": "Ubicación \"{name}\" actualizada",
+    "stockLocation_delete": "Ubicación \"{name}\" eliminada",
+    "inventory_saveMarkups": "Catálogo de márgenes guardado ({rules, plural, one {# regla} other {# reglas}}); precio calculado para {count, plural, one {# pieza} other {# piezas}}"
   }
 }

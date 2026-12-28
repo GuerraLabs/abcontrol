@@ -290,6 +290,9 @@ export async function writeServiceRecordUpdate(
           recordData.vehicleId && recordData.vehicleId !== existing.vehicleId && existing.customerId
             ? null
             : undefined,
+        // So is the NIT a sale without a customer was made out to.
+        buyerTaxId:
+          recordData.vehicleId && recordData.vehicleId !== existing.vehicleId ? null : undefined,
         description:
           recordData.description !== undefined ? recordData.description || null : undefined,
         techName: recordData.techName !== undefined ? recordData.techName || null : undefined,

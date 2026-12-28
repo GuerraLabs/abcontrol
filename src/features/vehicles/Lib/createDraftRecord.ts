@@ -51,6 +51,8 @@ export async function createDraftRecord(
   opts: {
     vehicleId: string | null
     customerId: string | null
+    /** The NIT a sale with no customer is made out to (lib/buyer-tax-id.ts). */
+    buyerTaxId?: string
     customerExempt: boolean
     /**
      * The job's title, or null to name it from the workshop's title template
@@ -287,6 +289,7 @@ export async function createDraftRecord(
         status: 'pending',
         vehicleId: opts.vehicleId,
         customerId: opts.customerId,
+        buyerTaxId: opts.customerId ? null : opts.buyerTaxId,
         shopName,
         techName,
         technicianId: resolvedTechId || undefined,

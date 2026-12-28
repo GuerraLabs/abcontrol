@@ -15,12 +15,15 @@ import {
 } from 'lucide-react'
 import { useFormatDate } from '@/lib/use-format-date'
 import { AccountActions } from './AccountActions'
+import { AddMembershipDialog } from './AddMembershipDialog'
 
 type Organization = {
   id: string
   name: string
   createdAt: string
   role: string
+  /** The workshop's own role, when they hold one. */
+  roleName: string | null
   memberCount: number
   vehicleCount: number
 }
@@ -111,7 +114,13 @@ export function AdminUserDetails({ user }: { user: UserDetails }) {
       </Card>
 
       <div>
-        <h2 className="mb-3 text-lg font-semibold">{t('userDetails.organizations')}</h2>
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <h2 className="text-lg font-semibold">{t('userDetails.organizations')}</h2>
+          <AddMembershipDialog
+            user={{ id: user.id, name: user.name }}
+            memberIds={user.organizations.map((org) => org.id)}
+          />
+        </div>
         {user.organizations.length === 0 ? (
           <Card>
             <CardContent className="py-8 text-center text-sm text-muted-foreground">
@@ -136,7 +145,7 @@ export function AdminUserDetails({ user }: { user: UserDetails }) {
                     <div className="flex items-center justify-between">
                       <span className="text-muted-foreground">{t('userDetails.role')}</span>
                       <Badge variant="outline" className="text-xs">
-                        {org.role}
+                        {org.roleName ?? org.role}
                       </Badge>
                     </div>
                     <div className="flex items-center justify-between">

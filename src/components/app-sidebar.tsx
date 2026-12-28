@@ -59,6 +59,8 @@ import {
   History,
   Globe,
   Layers,
+  MapPin,
+  Truck,
   MessageSquare,
   LayoutDashboard,
   Loader2,
@@ -308,6 +310,18 @@ export function AppSidebar({
       url: '/inventory',
       icon: Package,
       subject: 'inventory',
+    },
+    {
+      titleKey: 'sidebar.suppliers' as const,
+      url: '/suppliers',
+      icon: Truck,
+      subject: 'suppliers',
+    },
+    {
+      titleKey: 'sidebar.stockLocations' as const,
+      url: '/stock-locations',
+      icon: MapPin,
+      subject: 'stock_locations',
     },
     {
       titleKey: 'sidebar.laborPresets' as const,
@@ -562,11 +576,24 @@ export function AppSidebar({
                     {org.id === activeOrg?.id && <Check className="ml-auto size-4" />}
                   </DropdownMenuItem>
                 ))}
-                <DropdownMenuSeparator />
-                <DropdownMenuItem onClick={() => setShowCreateOrg(true)} className="gap-2">
-                  <Plus className="size-4" />
-                  <span>{t('sidebar.addNewCompany')}</span>
-                </DropdownMenuItem>
+                {/* Companies are opened by the platform's super admins only. */}
+                {isSuperAdmin && (
+                  <>
+                    <DropdownMenuSeparator />
+                    <DropdownMenuItem
+                      onClick={() =>
+                        // The first one goes through the guided setup.
+                        organizations.length === 0
+                          ? router.push('/onboarding')
+                          : setShowCreateOrg(true)
+                      }
+                      className="gap-2"
+                    >
+                      <Plus className="size-4" />
+                      <span>{t('sidebar.addNewCompany')}</span>
+                    </DropdownMenuItem>
+                  </>
+                )}
               </DropdownMenuContent>
             </DropdownMenu>
             {isAdminOrOwner && <NotificationBell />}

@@ -173,6 +173,10 @@ model ServiceRecord {
   inspectionId String?
   inspection   Inspection? @relation(fields: [inspectionId], references: [id], onDelete: SetNull)
 
+  /// The buyer's tax number (NIT) on a counter sale made without a customer on
+  /// file; "CF" is a final consumer who gives none. Never set beside customerId.
+  buyerTaxId String?
+
   /// Denormalized from the vehicle historically; now the canonical scope so
   /// records exist without a vehicle. Nullable to mirror Vehicle.organizationId.
   organizationId String?

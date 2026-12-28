@@ -77,7 +77,10 @@
     "partsSaleDescription": "أنشئ فاتورة بدون مركبة، لمبيعات قطع الغيار المباشرة.",
     "partsSaleDescriptionMarine": "أنشئ فاتورة بدون قارب، لمبيعات قطع الغيار المباشرة.",
     "createSale": "إنشاء عملية بيع",
-    "none": "لا شيء"
+    "none": "لا شيء",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "إشعار {name}",

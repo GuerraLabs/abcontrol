@@ -70,6 +70,8 @@ export interface ServiceDetail {
   invoiceNumber: string | null
   /** The customer's reference / PO for the job. Shown only while the workshop uses the field. */
   customerReference?: string | null
+  /** The NIT a sale without a customer is made out to (lib/buyer-tax-id.ts). */
+  buyerTaxId?: string | null
   discountType: string | null
   discountValue: number
   discountAmount: number

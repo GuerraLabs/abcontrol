@@ -5,10 +5,8 @@ import { linkIn, waitForMail } from '../../support/mail'
  * How people arrive: a stranger, and a colleague who was invited into the
  * workshop that exists.
  *
- * A self-hosted install runs one workshop, so the stranger does not open a
- * second one: they are told to ask its owner for an invitation
- * (single-workshop.spec.ts holds the rest of that). The colleague's path is
- * the one that matters on such an install.
+ * Accounts come from an invitation, so sign-up is closed to the stranger, who
+ * is sent to sign in. The colleague's path is the one that matters.
  *
  * Both start signed out. The colleague follows the link out of the invitation
  * mail itself, caught by the harness's mail sink, so the address the app
@@ -27,16 +25,11 @@ async function fillSignUp(page: Page, name: string, email: string, password: str
   await page.getByRole('button', { name: /create account/i }).click()
 }
 
-test('a new account reaches onboarding, where the install says it has its workshop', async ({
-  page,
-}) => {
+test('a stranger cannot create an account, and is sent to sign in', async ({ page }) => {
   await page.goto('/auth/sign-up')
-  await fillSignUp(page, 'E2E Founder', `e2e-founder-${stamp}@example.com`, `E2e-pass-${stamp}`)
-
-  await page.waitForURL(/\/onboarding/, { timeout: 30_000 })
-  await expect(
-    page.getByRole('heading', { name: 'This installation already has its workshop' })
-  ).toBeVisible()
+  await page.waitForURL(/\/auth\/sign-in/)
+  await expect(page.getByRole('button', { name: 'Sign In', exact: true })).toBeVisible()
+  await expect(page.locator('a[href*="/auth/sign-up"]')).toHaveCount(0)
 })
 
 test('an invited colleague signs up straight into the workshop', async ({ page, browser }) => {

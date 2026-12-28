@@ -48,17 +48,23 @@
     "title": "Aplicar margem a todas as peças",
     "intro": "Define o preço de venda das peças como o custo mais uma porcentagem.",
     "percentLabel": "Margem %",
-    "percentHint": "Digite 30 para adicionar 30% sobre o custo.",
     "percentInvalid": "A margem deve ser maior que -100%.",
-    "exampleTitle": "Exemplo",
-    "exampleMarkup": "Margem {percent}%",
     "cancel": "Cancelar",
-    "apply": "Aplicar",
     "overrideExisting": "Substituir preços de venda existentes",
     "overrideExistingHint": "Todas as peças serão atualizadas, incluindo aquelas com preço de venda existente.",
     "skipExistingHint": "Apenas peças sem preço de venda serão atualizadas.",
     "newPartsNote": "Em peças novas, {sellPrice} é preenchido com esta margem quando você informa {unitCost}.",
-    "settingsNote": "{setting} em {settings} > {workshop} é uma configuração separada, aplicada quando as peças entram em uma ordem de serviço."
+    "allSuppliers": "All suppliers",
+    "allCategories": "All categories",
+    "addRule": "Add markup",
+    "removeRule": "Remove markup",
+    "duplicate": "This supplier and category already have a markup.",
+    "noRules": "No markups yet. Add one to price parts from their cost.",
+    "precedenceNote": "The most specific markup is used: supplier and category first, then the supplier, then the category, and last the one for all.",
+    "save": "Save",
+    "saveAndApply": "Save and apply to parts",
+    "loading": "Loading markups",
+    "loadFailed": "Could not load the markups. Close this and try again."
   },
   "errors": {
     "deleteFailed": "Não foi possível excluir a peça",
@@ -148,7 +154,14 @@
     "tagTooLong": "Uma tag pode ter no máximo {max} caracteres. Encurte-a antes de salvar.",
     "trackStock": "Controlar estoque",
     "trackStockHint": "Desative para taxas e consumíveis que você cobra, mas nunca conta.",
-    "trackStockOffNote": "Ao salvar, a quantidade vai para zero e isso fica anotado no histórico de estoque. Os serviços não a alteram mais."
+    "trackStockOffNote": "Ao salvar, a quantidade vai para zero e isso fica anotado no histórico de estoque. Os serviços não a alteram mais.",
+    "supplierSelect": "Select supplier...",
+    "supplierNone": "No supplier",
+    "supplierEmpty": "No suppliers found",
+    "categoryNoneOption": "No category",
+    "locationSelect": "Select location...",
+    "locationNone": "No location",
+    "locationEmpty": "No locations found"
   },
   "openMenu": "Abrir menu",
   "history": {
@@ -234,6 +247,79 @@
       "forbidden": "Você não tem permissão para adicionar estas peças.",
       "failed": "Não foi possível ler a fatura. Tente novamente.",
       "save": "Não foi possível colocar as peças em estoque. Tente novamente."
+    }
+  },
+  "categoryNames": {
+    "bodyExterior": "Body & Exterior",
+    "brakes": "Brakes",
+    "cooling": "Cooling",
+    "electrical": "Electrical",
+    "emissions": "Emissions",
+    "engine": "Engine",
+    "exhaust": "Exhaust",
+    "filters": "Filters",
+    "fluids": "Fluids & Lubricants",
+    "harvest": "Harvest Parts",
+    "hvac": "HVAC",
+    "hydraulics": "Hydraulics",
+    "ignition": "Ignition",
+    "safety": "Safety",
+    "suspension": "Suspension",
+    "tires": "Tires",
+    "transmission": "Transmission",
+    "undercarriage": "Undercarriage"
+  },
+  "catalog": {
+    "name": "Name",
+    "nameRequired": "Name *",
+    "phone": "Phone",
+    "email": "Email",
+    "notes": "Notes",
+    "description": "Description",
+    "parts": "Parts",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNamed": "Edit {name}",
+    "deleteNamed": "Delete {name}",
+    "cancel": "Cancel",
+    "save": "Save",
+    "noMatch": "Nothing matches your search.",
+    "error": "Error",
+    "saveFailed": "Failed to save",
+    "deleteFailed": "Failed to delete"
+  },
+  "suppliers": {
+    "searchPlaceholder": "Search suppliers...",
+    "add": "Add supplier",
+    "edit": "Edit supplier",
+    "formHint": "Parts take the supplier's name, phone and email from here.",
+    "namePlaceholder": "AutoParts Inc.",
+    "empty": "No suppliers yet",
+    "emptyHint": "Add the companies you buy parts from, then choose them on each part.",
+    "deleteTitle": "Delete supplier",
+    "deleteDescription": "Delete {name}? A supplier that parts or markups use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a supplier with this name.",
+      "notFound": "Supplier not found.",
+      "inUse": "This supplier is used by parts or markups, so it cannot be deleted.",
+      "notListed": "This supplier is not in the list, and your role cannot add suppliers."
+    }
+  },
+  "stockLocations": {
+    "searchPlaceholder": "Search locations...",
+    "add": "Add location",
+    "edit": "Edit location",
+    "formHint": "A shelf, bin or room where parts are kept.",
+    "namePlaceholder": "Shelf A-3",
+    "empty": "No locations yet",
+    "emptyHint": "Add the shelves and rooms where you keep parts, then choose them on each part.",
+    "deleteTitle": "Delete location",
+    "deleteDescription": "Delete {name}? A location that parts use cannot be deleted.",
+    "errors": {
+      "duplicateName": "There is already a location with this name.",
+      "notFound": "Location not found.",
+      "inUse": "Parts are kept in this location, so it cannot be deleted.",
+      "notListed": "This location is not in the list, and your role cannot add locations."
     }
   }
 }

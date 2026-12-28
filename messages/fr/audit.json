@@ -236,7 +236,16 @@
     "platform_deleteUser": "Utilisateur supprimé",
     "platform_grantSuperAdmin": "Super administrateur accordé",
     "platform_revokeSuperAdmin": "Super administrateur retiré",
-    "service_cancel": "Facture annulée"
+    "platform_createUser": "Utilisateur créé",
+    "platform_addMember": "Membre ajouté à l'organisation",
+    "service_cancel": "Facture annulée",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "A activé la connexion à deux facteurs",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Utilisateur {name} ({email}) supprimé",
     "platform_grantSuperAdmin": "{name} ({email}) nommé super administrateur",
     "platform_revokeSuperAdmin": "Rôle de super administrateur retiré à {name} ({email})",
+    "platform_createUser": "Utilisateur {name} ({email}) créé",
+    "platform_createUserInOrganization": "Utilisateur {name} ({email}) créé dans {organization} en tant que {role}",
+    "platform_addMember": "{name} ({email}) ajouté à {organization} en tant que {role}",
     "service_cancel": "Facture {ref} annulée",
     "service_cancelRefund": "Facture {ref} annulée et remboursement de {amount} enregistré",
     "einvoice_send": "Facture envoyée comme facture électronique",
-    "einvoice_resend": "Facture électronique renvoyée"
+    "einvoice_resend": "Facture électronique renvoyée",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

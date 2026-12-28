@@ -1,4 +1,5 @@
 import { resolveCurrencyCode } from '@/lib/currencies'
+import { redirect } from 'next/navigation'
 import { getTranslations } from 'next-intl/server'
 import {
   getDashboardStats,
@@ -14,6 +15,7 @@ import { getInspectionsPaginated } from '@/features/inspections/Actions/inspecti
 import { getQuoteRequests } from '@/features/inspections/Actions/quoteRequestActions'
 import { getPendingServiceRequests } from '@/features/customers/Actions/customerActions'
 import { getQuoteResponses } from '@/features/quotes/Actions/quoteResponseActions'
+import { getCachedSession } from '@/lib/cached-session'
 import { getAuthContext } from '@/lib/get-auth-context'
 import { PermissionSubject } from '@/lib/permissions'
 import { getViewerAccess, readIfAllowed } from '@/lib/viewer-access'
@@ -48,6 +50,9 @@ const CALENDAR_CARD_DAYS = 7
 
 export default async function DashboardPage() {
   const auth = await getAuthContext()
+  // A super admin with no workshop yet has nothing to see here: on to opening
+  // the first one, or to the admin panel when that is not theirs to do.
+  if (!auth && (await getCachedSession())?.user?.id) redirect('/onboarding')
   const features = auth ? await getFeatures(auth.organizationId) : null
   // Every plan can email customers from the platform's address; only a workshop
   // left with its own provider on a plan that no longer includes it cannot.

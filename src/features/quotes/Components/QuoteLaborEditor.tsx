@@ -65,7 +65,7 @@ const QuoteLaborRow = memo(function QuoteLaborRow({
   const errorId = (field: string) => `${rowId}-${field}-error`
   return (
     <div
-      className={`grid grid-cols-2 gap-2 sm:grid-cols-[2fr_1fr_1fr_1fr_auto] ${labor.excluded ? 'line-through opacity-50' : ''}`}
+      className={`grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] ${labor.excluded ? 'line-through opacity-50' : ''}`}
     >
       <div className="col-span-2 flex gap-2 sm:col-span-1">
         <Textarea
@@ -244,7 +244,7 @@ export const QuoteLaborEditor = memo(function QuoteLaborEditor({
         {laborItems.length > 0 && (
           <>
             {/* Indented past the drag grip each line starts with. */}
-            <div className="hidden grid-cols-[2fr_1fr_1fr_1fr_auto] gap-2 pl-7 text-xs font-medium text-muted-foreground sm:grid">
+            <div className="hidden grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2 pl-7 text-xs font-medium text-muted-foreground sm:grid">
               <span>{t('labor.description')}</span>
               <span>{t('labor.qtyOrHours')}</span>
               <span>{t('labor.rate', { currency: cs })}</span>

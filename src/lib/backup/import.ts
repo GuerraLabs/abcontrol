@@ -21,6 +21,8 @@ import { taxComponentsForCopy } from '@/features/settings/Lib/workshopTax'
 import { warrantyFromUntyped } from '@/lib/warranty'
 import { atZonedTime } from '@/lib/timezone'
 import { resolveWorkshopTimeZone } from '@/lib/workshop-timezone'
+import { catalogFromParts } from '@/features/inventory/Lib/partCatalog.server'
+import { markupPercentFromMultiplier } from '@/features/inventory/Lib/partPricing'
 import { upgradeLegacySettings } from '@/lib/backup/legacy-settings'
 import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
 import { generateWebhookSecret } from '@/features/webhooks/Lib/sign'
@@ -283,6 +285,7 @@ async function importServiceRecordTree(
       // The customer's reference / PO. Absent from a backup taken before the
       // field existed, which restores as none.
       customerReference: (sr.customerReference as string) || null,
+      buyerTaxId: (sr.buyerTaxId as string) || null,
       shopName: (sr.shopName as string) || null,
       techName: (sr.techName as string) || null,
       parts: (sr.parts as string) || null,
@@ -743,6 +746,9 @@ export async function restoreBackup(
               .deleteMany({ where: { organizationId } })
               .then(() => tx.equipmentType.deleteMany({ where: { organizationId } })),
           InventoryPart: () => tx.inventoryPart.deleteMany({ where: { organizationId } }),
+          Supplier: () => tx.supplier.deleteMany({ where: { organizationId } }),
+          StockLocation: () => tx.stockLocation.deleteMany({ where: { organizationId } }),
+          PartMarkup: () => tx.partMarkup.deleteMany({ where: { organizationId } }),
           Technician: () => tx.technician.deleteMany({ where: { organizationId } }),
           WorkBay: () => tx.workBay.deleteMany({ where: { organizationId } }),
           WorkshopClosure: () => tx.workshopClosure.deleteMany({ where: { organizationId } }),
@@ -1162,6 +1168,67 @@ export async function restoreBackup(
           }
         }
 
+        // The lists parts choose from, and what each is marked up by.
+        if (data.suppliers?.length) {
+          await tx.supplier.createMany({
+            data: (data.suppliers as Record<string, unknown>[]).map((s) => ({
+              id: s.id as string,
+              name: s.name as string,
+              phone: (s.phone as string) || null,
+              email: (s.email as string) || null,
+              notes: (s.notes as string) || null,
+              createdAt: toSafeDate(s.createdAt as string),
+              updatedAt: toSafeDate(s.updatedAt as string),
+              organizationId: ctx.organizationId,
+            })),
+          })
+        }
+        if (data.stockLocations?.length) {
+          await tx.stockLocation.createMany({
+            data: (data.stockLocations as Record<string, unknown>[]).map((l) => ({
+              id: l.id as string,
+              name: l.name as string,
+              description: (l.description as string) || null,
+              createdAt: toSafeDate(l.createdAt as string),
+              updatedAt: toSafeDate(l.updatedAt as string),
+              organizationId: ctx.organizationId,
+            })),
+          })
+        }
+        // A file from before the catalogue has one markup for everything, in
+        // the settings.
+        const multiplier = Number(
+          (data.settings as { key: string; value: unknown }[] | undefined)?.find(
+            (s) => s.key === SETTING_KEYS.INVENTORY_MARKUP_MULTIPLIER
+          )?.value
+        )
+        if (
+          data.partMarkups === undefined &&
+          data.inventoryParts?.length &&
+          multiplier > 0 &&
+          // One the workshop has now was not cleared, and stays.
+          (await tx.partMarkup.count({
+            where: { organizationId: ctx.organizationId, supplier: '', category: '' },
+          })) === 0
+        ) {
+          data.partMarkups = [
+            { id: randomUUID(), percent: markupPercentFromMultiplier(multiplier) },
+          ]
+        }
+        if (data.partMarkups?.length) {
+          await tx.partMarkup.createMany({
+            data: (data.partMarkups as Record<string, unknown>[]).map((m) => ({
+              id: m.id as string,
+              supplier: (m.supplier as string) || '',
+              category: (m.category as string) || '',
+              percent: Number(m.percent) || 0,
+              createdAt: toSafeDate(m.createdAt as string),
+              updatedAt: toSafeDate(m.updatedAt as string),
+              organizationId: ctx.organizationId,
+            })),
+          })
+        }
+
         // 5. Insert inventory parts
         if (data.inventoryParts?.length) {
           await tx.inventoryPart.createMany({
@@ -1211,6 +1278,12 @@ export async function restoreBackup(
               {},
               { fields: ['url'], organizationId: ctx.organizationId }
             )
+          }
+
+          // A file from before the lists has its suppliers and locations only
+          // on the parts.
+          if (data.suppliers === undefined || data.stockLocations === undefined) {
+            await catalogFromParts(tx, ctx.organizationId)
           }
         }
 

@@ -2,7 +2,7 @@
 
 import { type ReactNode, useMemo, useState } from 'react'
 import { useTranslations } from 'next-intl'
-import { Check, ChevronDown } from 'lucide-react'
+import { Check, ChevronDown, Plus } from 'lucide-react'
 import {
   Command,
   CommandEmpty,
@@ -69,6 +69,8 @@ export function SearchableSelect({
   size = 'default',
   align = 'start',
   searchable,
+  onCreate,
+  createLabel,
   'aria-label': ariaLabel,
   'aria-invalid': ariaInvalid,
   'aria-describedby': ariaDescribedBy,
@@ -87,6 +89,10 @@ export function SearchableSelect({
   align?: 'start' | 'center' | 'end'
   /** Force the search box on or off; by default it shows for longer lists. */
   searchable?: boolean
+  /** Offers what is typed as a new option when no option reads the same. */
+  onCreate?: (name: string) => void
+  /** The words on that offer; needed with `onCreate`. */
+  createLabel?: (name: string) => string
   'aria-label'?: string
   'aria-invalid'?: boolean
   /** The id of the message that explains why the value is refused. */
@@ -96,7 +102,12 @@ export function SearchableSelect({
   const [open, setOpen] = useState(false)
   const [search, setSearch] = useState('')
   const selected = options.find((o) => o.value === value)
-  const withSearch = searchable ?? options.length >= SEARCH_FROM
+  const withSearch = searchable ?? (Boolean(onCreate) || options.length >= SEARCH_FROM)
+  const typed = search.trim()
+  const offersCreate =
+    Boolean(onCreate) &&
+    typed !== '' &&
+    !options.some((o) => o.label.trim().toLowerCase() === typed.toLowerCase())
 
   // Options under their headings, in the order the headings first appear.
   const groups = useMemo(() => {
@@ -206,6 +217,23 @@ export function SearchableSelect({
                 ))}
               </CommandGroup>
             ))}
+            {offersCreate && (
+              <CommandGroup>
+                <CommandItem
+                  value={`create:${typed}`}
+                  keywords={[typed]}
+                  onSelect={() => {
+                    onCreate?.(typed)
+                    onOpenChange(false)
+                  }}
+                >
+                  <Plus className="size-4 shrink-0" aria-hidden />
+                  <span className="min-w-0 flex-1 break-words">
+                    {createLabel?.(typed) ?? typed}
+                  </span>
+                </CommandItem>
+              </CommandGroup>
+            )}
           </CommandList>
         </Command>
       </PopoverContent>

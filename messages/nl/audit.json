@@ -236,7 +236,16 @@
     "platform_deleteUser": "Gebruiker verwijderd",
     "platform_grantSuperAdmin": "Superbeheerder toegekend",
     "platform_revokeSuperAdmin": "Superbeheerder ingetrokken",
-    "service_cancel": "Factuur geannuleerd"
+    "platform_createUser": "Gebruiker aangemaakt",
+    "platform_addMember": "Lid aan organisatie toegevoegd",
+    "service_cancel": "Factuur geannuleerd",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Inloggen in twee stappen ingeschakeld",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Gebruiker {name} ({email}) verwijderd",
     "platform_grantSuperAdmin": "{name} ({email}) superbeheerder gemaakt",
     "platform_revokeSuperAdmin": "Superbeheerder ingetrokken voor {name} ({email})",
+    "platform_createUser": "Gebruiker {name} ({email}) aangemaakt",
+    "platform_createUserInOrganization": "Gebruiker {name} ({email}) aangemaakt in {organization} als {role}",
+    "platform_addMember": "{name} ({email}) toegevoegd aan {organization} als {role}",
     "service_cancel": "Factuur {ref} geannuleerd",
     "service_cancelRefund": "Factuur {ref} geannuleerd en terugbetaling van {amount} geregistreerd",
     "einvoice_send": "Factuur als e-factuur verstuurd",
-    "einvoice_resend": "E-factuur opnieuw verstuurd"
+    "einvoice_resend": "E-factuur opnieuw verstuurd",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

@@ -74,7 +74,9 @@
     "calendar": "Kalender",
     "messages": "Meldinger",
     "inspections": "Inspeksjoner",
-    "inspectionDetails": "Inspeksjonsdetaljer"
+    "inspectionDetails": "Inspeksjonsdetaljer",
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   },
   "search": "Søk...",
   "readMore": "Les mer",
@@ -91,7 +93,6 @@
     "person": "Legg til en person",
     "appointment": "Timeavtale"
   },
-  "purchaseWhiteLabel": "Kjøp White-Label",
   "licenseExpired": "Lisensen din har utløpt. Funksjoner kan være begrenset.",
   "licenseExpiresTomorrow": "Lisensen din utløper i morgen.",
   "licenseExpiresDays": "Lisensen din utløper om {days} dager.",
@@ -160,6 +161,8 @@
       "customers": "{used} / {limit, plural, one {# kunde} other {# kunder}}",
       "endsIn": "Utløper om {days, plural, =0 {mindre enn én dag} one {# dag} other {# dager}}",
       "upgrade": "Oppgrader"
-    }
+    },
+    "suppliers": "Suppliers",
+    "stockLocations": "Stock locations"
   }
 }

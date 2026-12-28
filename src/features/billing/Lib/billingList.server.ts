@@ -361,6 +361,7 @@ export function billingListConditions(params: BillingListFilters, timeZone = 'UT
     ? Prisma.sql`AND (
         sr.title ILIKE ${`%${params.search}%`}
         OR sr."invoiceNumber" ILIKE ${`%${params.search}%`}
+        OR sr."buyerTaxId" ILIKE ${`%${params.search}%`}
         OR v.make ILIKE ${`%${params.search}%`}
         OR v.model ILIKE ${`%${params.search}%`}
       )`
@@ -416,6 +417,7 @@ export function billingBaseSql(
       v."licensePlate" AS vehicle_license_plate,
       c.id AS customer_id,
       c.name AS customer_name,
+      sr."buyerTaxId" AS buyer_tax_id,
       sr."sentAt" AS sent_at,
       sr."viewCount" AS view_count,
       sr."lastViewedAt" AS last_viewed_at,
@@ -475,6 +477,7 @@ export function billingRowFromSql(r: {
   vehicle_license_plate: string | null
   customer_id: string | null
   customer_name: string | null
+  buyer_tax_id?: string | null
   sent_at: Date | null
   view_count: unknown
   last_viewed_at: Date | null
@@ -513,6 +516,8 @@ export function billingRowFromSql(r: {
         }
       : null,
     customer: r.customer_id ? { id: r.customer_id, name: r.customer_name || '' } : null,
+    /** The NIT a sale with no customer was made out to (lib/buyer-tax-id.ts). */
+    buyerTaxId: r.customer_id ? null : (r.buyer_tax_id ?? null),
     sentAt: r.sent_at,
     viewCount: Number(r.view_count ?? 0),
     lastViewedAt: r.last_viewed_at,

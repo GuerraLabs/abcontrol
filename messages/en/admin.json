@@ -82,6 +82,61 @@
       "lastSuperAdmin": "The platform needs at least one super admin."
     }
   },
+  "createUser": {
+    "title": "Create user",
+    "description": "Creates an account with a first password. Nothing is emailed: you hand over the sign-in details.",
+    "name": "Name",
+    "email": "Email",
+    "password": "Initial password",
+    "passwordHint": "Copy it now, it cannot be looked up later. The user can change it in their account settings.",
+    "generatePassword": "Generate password",
+    "copyPassword": "Copy password",
+    "passwordCopied": "Password copied",
+    "copyFailed": "Could not copy the password",
+    "organization": "Organization (optional)",
+    "organizationHint": "Without an organization the user can sign in but has nothing to open.",
+    "clearOrganization": "Clear organization",
+    "nameInvalid": "Enter a name.",
+    "emailInvalid": "Enter a valid email address.",
+    "passwordInvalid": "The password must be {min} to {max} characters.",
+    "roleRequired": "Choose a role in the organization.",
+    "created": "{name} was created",
+    "failed": "Could not create the user. Try again.",
+    "errors": {
+      "emailTaken": "There is already a user with this email."
+    }
+  },
+  "membership": {
+    "addMember": "Add member",
+    "addMemberDescription": "Gives an existing user access to {organization}.",
+    "addToOrganization": "Add to organization",
+    "addToOrganizationDescription": "Gives {name} access to an organization.",
+    "user": "User",
+    "organization": "Organization",
+    "role": "Role",
+    "chooseUser": "Choose a user",
+    "chooseOrganization": "Choose an organization",
+    "chooseRole": "Choose a role",
+    "searchUsers": "Search by name or email...",
+    "searchOrganizations": "Search by organization name...",
+    "noMatches": "Nothing matches your search.",
+    "searchFailed": "Could not load the list. Try again.",
+    "rolesFailed": "Could not load the organization's own roles.",
+    "alreadyMember": "Already a member",
+    "roleAdmin": "Admin",
+    "roleMember": "Member without a role",
+    "roleMemberHint": "They can sign in, but cannot open anything until they are given a role.",
+    "add": "Add",
+    "added": "{name} was added to {organization}",
+    "failed": "Could not add the member. Try again.",
+    "errors": {
+      "organizationNotFound": "This organization no longer exists.",
+      "roleNotFound": "This role no longer exists in the organization.",
+      "seatsFull": "The organization has no free seats on its plan.",
+      "userNotFound": "This user no longer exists.",
+      "alreadyMember": "This user is already a member of the organization."
+    }
+  },
   "orgDetails": {
     "back": "Back",
     "vehicles": "Vehicles",

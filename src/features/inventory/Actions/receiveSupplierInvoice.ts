@@ -12,9 +12,10 @@ import { onInventoryChanged } from '../Lib/onInventoryChanged'
 import {
   markupPercentForCost,
   priceFromCostAndMarkup,
-  priceFromCostAndMultiplier,
   readPartsPricingSettings,
 } from '../Lib/partPricing'
+import { mayDo } from '../Lib/partCatalog.server'
+import { markupPercentForPart, priceWithMarkup } from '../Lib/partMarkups'
 import { reconcileInventoryForParts } from '../Lib/reconcileStock'
 import { MAX_INVOICE_LINES, partNumberKey, receivedInvoiceNote } from '../Lib/supplierInvoice'
 import { findReceivedInvoice } from '../Lib/supplierInvoiceScan.server'
@@ -63,28 +64,45 @@ export type ReceivedInvoice =
  */
 export async function receiveSupplierInvoice(input: unknown) {
   return withAuth(
-    async ({ userId, organizationId }): Promise<ReceivedInvoice> => {
-      const { supplier, invoiceNumber, again, lines } = receiveSchema.parse(input)
+    async (ctx): Promise<ReceivedInvoice> => {
+      const { userId, organizationId } = ctx
+      const { supplier: printed, invoiceNumber, again, lines } = receiveSchema.parse(input)
 
-      const settings = Object.fromEntries(
-        (
-          await db.appSetting.findMany({
-            where: {
-              organizationId,
-              key: { in: [SETTING_KEYS.INVENTORY_MARKUP_MULTIPLIER, ...Object.values(PRICING)] },
-            },
-            select: { key: true, value: true },
-          })
-        ).map(({ key, value }) => [key, value])
+      const [settingRows, markups, listed] = await Promise.all([
+        db.appSetting.findMany({
+          where: { organizationId, key: { in: Object.values(PRICING) } },
+          select: { key: true, value: true },
+        }),
+        db.partMarkup.findMany({
+          where: { organizationId },
+          select: { supplier: true, category: true, percent: true },
+        }),
+        printed
+          ? db.supplier.findFirst({
+              where: { organizationId, name: { equals: printed, mode: 'insensitive' } },
+              select: { name: true },
+            })
+          : null,
+      ])
+      // As the workshop's list spells it, when the supplier is on it.
+      const supplier = listed?.name ?? printed
+      // A delivery is never held up over the list: from somebody who may not
+      // add suppliers, the parts carry the printed name and the list is left.
+      const addsSupplier =
+        printed !== '' &&
+        !listed &&
+        (await mayDo(ctx, PermissionAction.CREATE, PermissionSubject.SUPPLIERS))
+      const pricing = readPartsPricingSettings(
+        Object.fromEntries(settingRows.map(({ key, value }) => [key, value])),
+        PRICING
       )
-      const multiplier = Number(settings[SETTING_KEYS.INVENTORY_MARKUP_MULTIPLIER]) || 0
-      const pricing = readPartsPricingSettings(settings, PRICING)
-      // The catalog markup when the workshop has applied one, as on the part
-      // form, and else its markup for parts: a new part must not quietly be
-      // put up for sale at what it cost.
+      // The markup catalogue's price when a rule covers the supplier, as on
+      // the part form, and else the workshop's markup for parts: a new part
+      // must not quietly be put up for sale at what it cost.
+      const catalogMarkup = markupPercentForPart(markups, { supplier })
       const sellPriceOf = (unitCost: number) =>
-        multiplier > 0
-          ? priceFromCostAndMultiplier(unitCost, multiplier)
+        catalogMarkup !== null
+          ? priceWithMarkup(unitCost, catalogMarkup)
           : priceFromCostAndMarkup(unitCost, markupPercentForCost(unitCost, pricing))
 
       const result = await db.$transaction(
@@ -97,6 +115,13 @@ export async function receiveSupplierInvoice(input: unknown) {
               ? null
               : await findReceivedInvoice(tx, organizationId, invoiceNumber)
             if (before) return { status: 'receivedBefore' as const, ...before }
+          }
+
+          if (addsSupplier) {
+            await tx.supplier.createMany({
+              data: [{ name: supplier, organizationId }],
+              skipDuplicates: true,
+            })
           }
 
           const wanted = [...new Set(lines.flatMap((line) => line.inventoryPartId ?? []))]

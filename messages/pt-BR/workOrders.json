@@ -77,7 +77,10 @@
     "partsSaleDescription": "Crie uma fatura sem veículo, para vendas de peças no balcão.",
     "partsSaleDescriptionMarine": "Crie uma fatura sem embarcação, para vendas de peças no balcão.",
     "createSale": "Criar venda",
-    "none": "Nenhum"
+    "none": "Nenhum",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Notificar {name}",

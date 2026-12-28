@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "У этой установки уже есть своя мастерская",
     "description": "Здесь abcontrol обслуживает одну мастерскую, и она уже настроена. Чтобы работать в ней, попросите владельца пригласить {email} в разделе Настройки, затем Команда.",
-    "signOut": "Выйти"
+    "signOut": "Выйти",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Шаги настройки",

@@ -236,7 +236,16 @@
     "platform_deleteUser": "Utilizador eliminado",
     "platform_grantSuperAdmin": "Super admin concedido",
     "platform_revokeSuperAdmin": "Super admin removido",
-    "service_cancel": "Fatura anulada"
+    "platform_createUser": "Utilizador criado",
+    "platform_addMember": "Membro adicionado à organização",
+    "service_cancel": "Fatura anulada",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Ativou o início de sessão em dois passos",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Utilizador {name} ({email}) eliminado",
     "platform_grantSuperAdmin": "{name} ({email}) tornou-se super admin",
     "platform_revokeSuperAdmin": "Super admin removido de {name} ({email})",
+    "platform_createUser": "Utilizador {name} ({email}) criado",
+    "platform_createUserInOrganization": "Utilizador {name} ({email}) criado em {organization} como {role}",
+    "platform_addMember": "{name} ({email}) adicionado a {organization} como {role}",
     "service_cancel": "Fatura {ref} anulada",
     "service_cancelRefund": "Fatura {ref} anulada e reembolso de {amount} registado",
     "einvoice_send": "Fatura enviada como fatura eletrónica",
-    "einvoice_resend": "Fatura eletrónica reenviada"
+    "einvoice_resend": "Fatura eletrónica reenviada",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

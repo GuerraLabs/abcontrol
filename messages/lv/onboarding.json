@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Šai instalācijai jau ir sava darbnīca",
     "description": "Šeit abcontrol darbojas ar vienu darbnīcu, un tā jau ir iestatīta. Lai tajā strādātu, lūdziet tās īpašniekam uzaicināt {email} no iestatījumiem: Iestatījumi, pēc tam Komanda.",
-    "signOut": "Iziet"
+    "signOut": "Iziet",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Iestatīšanas soļi",

@@ -43,8 +43,11 @@ vi.mock('@/features/vehicles/Actions/vehicleActions', () => ({
   searchVehicles,
   updateVehicle: vi.fn(),
 }))
+const createDraftCounterSale = vi.hoisted(() => vi.fn())
+const createCounterSaleForTaxId = vi.hoisted(() => vi.fn())
 vi.mock('@/features/vehicles/Actions/createDraftServiceRecord', () => ({
-  createDraftCounterSale: vi.fn(),
+  createDraftCounterSale,
+  createCounterSaleForTaxId,
 }))
 const searchCustomers = vi.hoisted(() => vi.fn())
 vi.mock('@/features/customers/Actions/customerActions', () => ({
@@ -304,5 +307,52 @@ describe('VehiclePickerDialog, marine', () => {
     expect(
       screen.getByText('Create an invoice without a vessel, for over-the-counter parts sales.')
     ).toBeInTheDocument()
+  })
+})
+
+describe('a parts-only sale made out to a NIT', () => {
+  const nit = () => screen.getByLabelText('NIT')
+  const create = () => screen.getByRole('button', { name: 'Create Sale' })
+  beforeEach(() => {
+    createCounterSaleForTaxId.mockResolvedValue({ success: true, data: { id: 'sale-1' } })
+  })
+  const openSale = () => {
+    renderPicker('automotive')
+    fireEvent.click(screen.getByRole('button', { name: 'Parts-Only Sale' }))
+  }
+
+  it('needs a customer or a NIT, and suggests CF', () => {
+    openSale()
+    expect(nit()).toHaveAttribute('placeholder', 'CF')
+    expect(create()).toBeDisabled()
+    fireEvent.change(nit(), { target: { value: 'C/F' } })
+    expect(create()).toBeEnabled()
+  })
+
+  it('creates the sale for the NIT and no customer', async () => {
+    openSale()
+    fireEvent.change(nit(), { target: { value: '576937-K' } })
+    fireEvent.click(create())
+    await waitFor(() => expect(createCounterSaleForTaxId).toHaveBeenCalledWith('576937-K'))
+    expect(createDraftCounterSale).not.toHaveBeenCalled()
+  })
+
+  it('takes one or the other: a NIT puts the customer out of reach, and the other way round', async () => {
+    openSale()
+    const customer = screen.getByRole('combobox')
+    fireEvent.change(nit(), { target: { value: 'CF' } })
+    expect(customer).toBeDisabled()
+    fireEvent.change(nit(), { target: { value: '' } })
+    expect(customer).toBeEnabled()
+    fireEvent.click(customer)
+    fireEvent.click(await screen.findByText('Ann Berg'))
+    expect(nit()).toBeDisabled()
+  })
+
+  it('refuses something that is not a NIT', () => {
+    openSale()
+    fireEvent.change(nit(), { target: { value: 'Juan' } })
+    fireEvent.click(create())
+    expect(createCounterSaleForTaxId).not.toHaveBeenCalled()
   })
 })

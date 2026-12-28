@@ -1,8 +1,5 @@
 import { stampServerRender } from '@/components/infinite-list/server-render'
-import {
-  initialCatalogMarkupPercent,
-  parsePurchaseTaxPercent,
-} from '@/features/inventory/Lib/partPricing'
+import { parsePurchaseTaxPercent } from '@/features/inventory/Lib/partPricing'
 import { measureSystemIn } from '@/features/inventory/Lib/units'
 import { resolveCurrencyCode } from '@/lib/currencies'
 import { resolveListSort } from '@/lib/list-sort-preference.server'
@@ -60,7 +57,6 @@ export default async function InventoryPage({
       getInventoryTags(),
       getDisplaySettings([
         SETTING_KEYS.CURRENCY_CODE,
-        SETTING_KEYS.INVENTORY_MARKUP_MULTIPLIER,
         SETTING_KEYS.PARTS_DEFAULT_MARKUP_PERCENT,
         SETTING_KEYS.PARTS_PURCHASE_TAX_PERCENT,
         SETTING_KEYS.INVENTORY_DEFAULT_UNIT,
@@ -87,11 +83,10 @@ export default async function InventoryPage({
   const tags = tagsResult.success && tagsResult.data ? tagsResult.data : []
   const settings = settingsResult.success && settingsResult.data ? settingsResult.data : {}
   const currencyCode = resolveCurrencyCode(settings[SETTING_KEYS.CURRENCY_CODE])
-  const savedMarkupMultiplier = settings[SETTING_KEYS.INVENTORY_MARKUP_MULTIPLIER]
-  const markupMultiplier = Number(savedMarkupMultiplier) || 1.0
-  const applyMarkupPercent = initialCatalogMarkupPercent(
-    savedMarkupMultiplier,
-    settings[SETTING_KEYS.PARTS_DEFAULT_MARKUP_PERCENT]
+  // What the markup catalogue starts from while it is empty.
+  const applyMarkupPercent = Math.max(
+    0,
+    Number(settings[SETTING_KEYS.PARTS_DEFAULT_MARKUP_PERCENT]) || 0
   )
 
   // Receiving a delivery adds parts and changes the ones there are.
@@ -121,7 +116,6 @@ export default async function InventoryPage({
           tag={params.tag || ''}
           tags={tags}
           currencyCode={currencyCode}
-          markupMultiplier={markupMultiplier}
           applyMarkupPercent={applyMarkupPercent}
           defaultUnit={settings[SETTING_KEYS.INVENTORY_DEFAULT_UNIT] || ''}
           unitSystem={measureSystemIn(settings)}

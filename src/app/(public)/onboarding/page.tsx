@@ -5,6 +5,7 @@ import { db } from '@/lib/db'
 import { SetupWizard } from '@/features/onboarding/Components/setup/SetupWizard'
 import { SingleWorkshopNotice } from '@/features/onboarding/Components/SingleWorkshopNotice'
 import { organizationAllowance } from '@/lib/features'
+import { mayCreateWorkshops } from '@/lib/workshop-creation'
 import { titleFrom } from '@/lib/page-title'
 
 export function generateMetadata() {
@@ -34,23 +35,29 @@ export default async function OnboardingPage({
     redirect('/')
   }
 
-  // A self-hosted install runs one workshop unless licensed for more. Someone
-  // who signed up after it was opened is not starting a second one; they are
-  // joining the first, which takes an invitation from its owner.
-  const allowance = await organizationAllowance(session.user.id)
+  // Only a super admin opens workshops, and on a self-hosted install only as
+  // many as it is licensed for. Everybody else is joining one, which takes an
+  // invitation from its owner.
+  const [superAdmin, allowance] = await Promise.all([
+    mayCreateWorkshops(session),
+    organizationAllowance(session.user.id),
+  ])
+  // The platform's own account has nobody to be invited by, and work to do
+  // without a workshop.
+  if (superAdmin && !allowance.allowed) redirect('/admin')
 
   return (
     <div
-      className={`grid-bg relative flex min-h-screen justify-center px-4 py-8 sm:px-6 sm:py-10 ${allowance.allowed ? 'items-start' : 'items-center'}`}
+      className={`grid-bg relative flex min-h-screen justify-center px-4 py-8 sm:px-6 sm:py-10 ${superAdmin ? 'items-start' : 'items-center'}`}
     >
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 h-96 w-96 rounded-full bg-primary/10 blur-3xl" />
         <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
       </div>
-      {allowance.allowed ? (
+      {superAdmin ? (
         <SetupWizard redirectTo={redirectTo} />
       ) : (
-        <SingleWorkshopNotice email={session.user.email} />
+        <SingleWorkshopNotice email={session.user.email} full={!allowance.allowed} />
       )}
     </div>
   )

@@ -165,6 +165,61 @@
       "lastSuperAdmin": "Platformoje turi būti bent vienas vyriausiasis administratorius."
     }
   },
+  "createUser": {
+    "title": "Sukurti naudotoją",
+    "description": "Sukuria paskyrą su pirmuoju slaptažodžiu. El. laiškas nesiunčiamas: prisijungimo duomenis perduodate jūs.",
+    "name": "Vardas",
+    "email": "El. paštas",
+    "password": "Pradinis slaptažodis",
+    "passwordHint": "Nukopijuokite dabar, vėliau jo peržiūrėti nebus galima. Naudotojas gali jį pakeisti savo paskyros nustatymuose.",
+    "generatePassword": "Sugeneruoti slaptažodį",
+    "copyPassword": "Kopijuoti slaptažodį",
+    "passwordCopied": "Slaptažodis nukopijuotas",
+    "copyFailed": "Nepavyko nukopijuoti slaptažodžio",
+    "organization": "Organizacija (nebūtina)",
+    "organizationHint": "Be organizacijos naudotojas gali prisijungti, bet neturi ko atidaryti.",
+    "clearOrganization": "Pašalinti organizaciją",
+    "nameInvalid": "Įveskite vardą.",
+    "emailInvalid": "Įveskite galiojantį el. pašto adresą.",
+    "passwordInvalid": "Slaptažodį turi sudaryti nuo {min} iki {max} simbolių.",
+    "roleRequired": "Pasirinkite rolę organizacijoje.",
+    "created": "Naudotojas {name} sukurtas",
+    "failed": "Nepavyko sukurti naudotojo. Bandykite dar kartą.",
+    "errors": {
+      "emailTaken": "Naudotojas su šiuo el. paštu jau yra."
+    }
+  },
+  "membership": {
+    "addMember": "Pridėti narį",
+    "addMemberDescription": "Suteikia esamam naudotojui prieigą prie {organization}.",
+    "addToOrganization": "Pridėti prie organizacijos",
+    "addToOrganizationDescription": "Suteikia {name} prieigą prie organizacijos.",
+    "user": "Naudotojas",
+    "organization": "Organizacija",
+    "role": "Rolė",
+    "chooseUser": "Pasirinkite naudotoją",
+    "chooseOrganization": "Pasirinkite organizaciją",
+    "chooseRole": "Pasirinkite rolę",
+    "searchUsers": "Ieškoti pagal vardą arba el. paštą...",
+    "searchOrganizations": "Ieškoti pagal organizacijos pavadinimą...",
+    "noMatches": "Pagal paiešką nieko nerasta.",
+    "searchFailed": "Nepavyko įkelti sąrašo. Bandykite dar kartą.",
+    "rolesFailed": "Nepavyko įkelti organizacijos rolių.",
+    "alreadyMember": "Jau yra narys",
+    "roleAdmin": "Administratorius",
+    "roleMember": "Narys be rolės",
+    "roleMemberHint": "Gali prisijungti, bet nieko negali atidaryti, kol negaus rolės.",
+    "add": "Pridėti",
+    "added": "{name} pridėtas prie {organization}",
+    "failed": "Nepavyko pridėti nario. Bandykite dar kartą.",
+    "errors": {
+      "organizationNotFound": "Šios organizacijos nebėra.",
+      "roleNotFound": "Šios rolės organizacijoje nebėra.",
+      "seatsFull": "Organizacijos plane nėra laisvų vietų.",
+      "userNotFound": "Šio naudotojo nebėra.",
+      "alreadyMember": "Šis naudotojas jau yra organizacijos narys."
+    }
+  },
   "orgDetails": {
     "back": "Atgal",
     "vehicles": "Transporto priemonės",

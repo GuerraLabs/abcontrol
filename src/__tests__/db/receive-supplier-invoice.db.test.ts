@@ -147,11 +147,17 @@ describe('receiving a supplier invoice', () => {
     await receive(invoice([line()]))
     expect((await parts())[0]).toMatchObject({ unitCost: 50, sellPrice: 70 })
 
-    await setting('inventory.markupMultiplier', '2')
+    await db.partMarkup.createMany({
+      data: [
+        { percent: 50, organizationId },
+        { supplier: 'Parts Co', percent: 100, organizationId },
+      ],
+    })
     await receive(invoice([line({ partNumber: 'AF-2002' })]))
     const added = (await parts()).find((part) => part.partNumber === 'AF-2002')
     expect(added).toMatchObject({ unitCost: 50, sellPrice: 100 })
     await db.appSetting.deleteMany({ where: { organizationId } })
+    await db.partMarkup.deleteMany({ where: { organizationId } })
   })
 
   it('does not count the same invoice twice unless told to', async () => {

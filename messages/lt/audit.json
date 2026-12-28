@@ -236,7 +236,16 @@
     "platform_deleteUser": "Ištrintas naudotojas",
     "platform_grantSuperAdmin": "Suteiktos vyriausiojo administratoriaus teisės",
     "platform_revokeSuperAdmin": "Atimtos vyriausiojo administratoriaus teisės",
-    "service_cancel": "Atšaukta sąskaita"
+    "platform_createUser": "Sukurtas naudotojas",
+    "platform_addMember": "Narys pridėtas prie organizacijos",
+    "service_cancel": "Atšaukta sąskaita",
+    "supplier_create": "Created Supplier",
+    "supplier_update": "Updated Supplier",
+    "supplier_delete": "Deleted Supplier",
+    "stockLocation_create": "Created Stock Location",
+    "stockLocation_update": "Updated Stock Location",
+    "stockLocation_delete": "Deleted Stock Location",
+    "inventory_saveMarkups": "Saved Markup Catalogue"
   },
   "summary": {
     "auth_twoFactorEnabled": "Įjungtas dviejų veiksnių prisijungimas",
@@ -431,9 +440,19 @@
     "platform_deleteUser": "Ištrintas naudotojas {name} ({email})",
     "platform_grantSuperAdmin": "{name} ({email}) tapo vyriausiuoju administratoriumi",
     "platform_revokeSuperAdmin": "Atimtos vyriausiojo administratoriaus teisės iš {name} ({email})",
+    "platform_createUser": "Sukurtas naudotojas {name} ({email})",
+    "platform_createUserInOrganization": "Sukurtas naudotojas {name} ({email}) organizacijoje {organization}, rolė: {role}",
+    "platform_addMember": "{name} ({email}) pridėtas prie {organization}, rolė: {role}",
     "service_cancel": "Atšaukta sąskaita {ref}",
     "service_cancelRefund": "Atšaukta sąskaita {ref} ir užregistruotas {amount} grąžinimas",
     "einvoice_send": "Sąskaita išsiųsta kaip e. sąskaita faktūra",
-    "einvoice_resend": "E. sąskaita faktūra išsiųsta dar kartą"
+    "einvoice_resend": "E. sąskaita faktūra išsiųsta dar kartą",
+    "supplier_create": "Created supplier \"{name}\"",
+    "supplier_update": "Updated supplier \"{name}\"",
+    "supplier_delete": "Deleted supplier \"{name}\"",
+    "stockLocation_create": "Created stock location \"{name}\"",
+    "stockLocation_update": "Updated stock location \"{name}\"",
+    "stockLocation_delete": "Deleted stock location \"{name}\"",
+    "inventory_saveMarkups": "Saved the markup catalogue ({rules, plural, one {# rule} other {# rules}}) and priced {count, plural, one {# part} other {# parts}}"
   }
 }

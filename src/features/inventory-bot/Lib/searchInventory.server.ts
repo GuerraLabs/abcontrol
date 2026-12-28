@@ -13,7 +13,8 @@ export interface BotPart {
   quantity: number | null
   minQuantity: number
   unit: string | null
-  sellPrice: number
+  /** Written out in the workshop's currency, or null when none is set. */
+  price: string | null
   location: string | null
   tags: string[]
 }
@@ -32,15 +33,16 @@ export interface BotSearchResult {
  */
 export async function searchInventoryForBot(
   organizationId: string,
-  args: SearchInventoryArgs
+  args: SearchInventoryArgs,
+  formatPrice: (amount: number) => string
 ): Promise<BotSearchResult> {
-  const exact = await search(organizationId, args)
+  const exact = await search(organizationId, args, formatPrice)
   if (exact.total > 0) return exact
   // "baterias" should find "Batería": the inventory page's search takes the
   // words as typed, which a person corrects on seeing nothing and a bot may not.
   const query = wordStems(args.query)
   if (query === args.query) return exact
-  const loose = await search(organizationId, { ...args, query })
+  const loose = await search(organizationId, { ...args, query }, formatPrice)
   return loose.total > 0 ? { ...loose, approximate: true } : exact
 }
 
@@ -59,7 +61,11 @@ export function wordStems(query: string): string {
     .join(' ')
 }
 
-async function search(organizationId: string, args: SearchInventoryArgs): Promise<BotSearchResult> {
+async function search(
+  organizationId: string,
+  args: SearchInventoryArgs,
+  formatPrice: (amount: number) => string
+): Promise<BotSearchResult> {
   const where = await inventoryListWhere(organizationId, {
     search: args.query,
     lowStock: args.lowStock,
@@ -86,8 +92,9 @@ async function search(organizationId: string, args: SearchInventoryArgs): Promis
   ])
   return {
     total,
-    parts: rows.map(({ trackStock, quantity, ...part }) => ({
+    parts: rows.map(({ trackStock, quantity, sellPrice, ...part }) => ({
       ...part,
+      price: sellPrice > 0 ? formatPrice(sellPrice) : null,
       quantity: trackStock ? quantity : null,
     })),
   }

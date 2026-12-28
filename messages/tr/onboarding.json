@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Bu kurulumun atölyesi zaten var",
     "description": "abcontrol burada tek bir atölye çalıştırıyor ve o kurulmuş durumda. İçinde çalışmak için sahibinden {email} adresini Ayarlar, ardından Ekip bölümünden davet etmesini isteyin.",
-    "signOut": "Çıkış yap"
+    "signOut": "Çıkış yap",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Kurulum adımları",

@@ -24,6 +24,7 @@ import { NO_EQUIPMENT, printableEquipment } from '@/features/equipment/Lib/equip
 import { findingLine } from '@/features/fault-codes/Lib/codes'
 import { resolveCurrencyCode, resolveCurrencyFormat } from '@/lib/currencies'
 import { readFile } from 'fs/promises'
+import { buyerTaxIdLabel } from '@/lib/buyer-tax-id'
 import { db } from '@/lib/db'
 import { resolveWorkshopTimeZone, startOfZonedDay } from '@/lib/timezone'
 import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
@@ -614,7 +615,12 @@ async function assembleLive(
               settingsMap[SETTING_KEYS.TIMEZONE_DETECTED]
             )
           )),
-    customer: partyOf(record.customer),
+    // A sale made out to a NIT has no customer: the NIT is who it is for.
+    customer:
+      partyOf(record.customer) ??
+      (record.buyerTaxId && !record.vehicle
+        ? partyOf({ name: buyerTaxIdLabel(record.buyerTaxId) })
+        : null),
     vehicle: record.vehicle
       ? {
           ...gateFleetNumber(

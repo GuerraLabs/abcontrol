@@ -15,7 +15,9 @@
     "time_tracking": "Tidsregistrering",
     "work_board": "Arbeidstavle",
     "ai_assistant": "AI-assistent",
-    "settings": "Innstillinger"
+    "settings": "Innstillinger",
+    "suppliers": "Suppliers",
+    "stock_locations": "Stock locations"
   },
   "actions": {
     "create": "Opprette",

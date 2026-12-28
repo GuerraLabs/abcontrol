@@ -15,7 +15,9 @@
     "time_tracking": "Tijdregistratie",
     "work_board": "Werkbord",
     "ai_assistant": "AI-assistent",
-    "settings": "Instellingen"
+    "settings": "Instellingen",
+    "suppliers": "Suppliers",
+    "stock_locations": "Stock locations"
   },
   "actions": {
     "create": "Aanmaken",

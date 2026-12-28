@@ -17,16 +17,14 @@ vi.mock('@/lib/db', () => ({
 }))
 
 import { db } from '@/lib/db'
+import { isRegistrationOpen } from '@/lib/registration-policy'
 
 const mockFindSetting = vi.mocked(db.systemSetting.findUnique)
 const mockFindInvitation = vi.mocked(db.teamInvitation.findFirst)
 
 // This is the exact logic from src/lib/auth.ts databaseHooks.user.create.before
 async function registrationBeforeHook(user: { email: string; name?: string }) {
-  const setting = await db.systemSetting.findUnique({
-    where: { key: 'registration.disabled' },
-  })
-  if (setting?.value === 'true') {
+  if (!(await isRegistrationOpen())) {
     const invitation = await db.teamInvitation.findFirst({
       where: {
         email: user.email,
@@ -48,11 +46,13 @@ beforeEach(() => {
 describe('registration before hook', () => {
   const user = { email: 'newuser@example.com', name: 'New User' }
 
-  it('allows registration when registration.disabled setting is not found', async () => {
+  it('blocks registration when nobody has opened it, unless invited', async () => {
     mockFindSetting.mockResolvedValue(null)
-    const result = await registrationBeforeHook(user)
-    expect(result).toEqual({ data: user })
-    expect(mockFindInvitation).not.toHaveBeenCalled()
+    mockFindInvitation.mockResolvedValue(null)
+    expect(await registrationBeforeHook(user)).toBe(false)
+
+    mockFindInvitation.mockResolvedValue({ id: 'inv-1', email: user.email } as any)
+    expect(await registrationBeforeHook(user)).toEqual({ data: user })
   })
 
   it("allows registration when registration.disabled = 'false'", async () => {

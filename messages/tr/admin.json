@@ -165,6 +165,61 @@
       "lastSuperAdmin": "Platformda en az bir süper yönetici olmalıdır."
     }
   },
+  "createUser": {
+    "title": "Kullanıcı oluştur",
+    "description": "İlk şifresiyle bir hesap oluşturur. E-posta gönderilmez: giriş bilgilerini siz iletirsiniz.",
+    "name": "Ad",
+    "email": "E-posta",
+    "password": "İlk şifre",
+    "passwordHint": "Şimdi kopyalayın, daha sonra görüntülenemez. Kullanıcı hesap ayarlarından değiştirebilir.",
+    "generatePassword": "Şifre üret",
+    "copyPassword": "Şifreyi kopyala",
+    "passwordCopied": "Şifre kopyalandı",
+    "copyFailed": "Şifre kopyalanamadı",
+    "organization": "Organizasyon (isteğe bağlı)",
+    "organizationHint": "Organizasyonu olmayan kullanıcı giriş yapabilir ama açabileceği bir şey olmaz.",
+    "clearOrganization": "Organizasyonu kaldır",
+    "nameInvalid": "Bir ad girin.",
+    "emailInvalid": "Geçerli bir e-posta adresi girin.",
+    "passwordInvalid": "Şifre {min} ile {max} karakter arasında olmalıdır.",
+    "roleRequired": "Organizasyonda bir rol seçin.",
+    "created": "{name} oluşturuldu",
+    "failed": "Kullanıcı oluşturulamadı. Tekrar deneyin.",
+    "errors": {
+      "emailTaken": "Bu e-postaya sahip bir kullanıcı zaten var."
+    }
+  },
+  "membership": {
+    "addMember": "Üye ekle",
+    "addMemberDescription": "Mevcut bir kullanıcıya {organization} için erişim verir.",
+    "addToOrganization": "Organizasyona ekle",
+    "addToOrganizationDescription": "{name} adlı kullanıcıya bir organizasyona erişim verir.",
+    "user": "Kullanıcı",
+    "organization": "Organizasyon",
+    "role": "Rol",
+    "chooseUser": "Bir kullanıcı seçin",
+    "chooseOrganization": "Bir organizasyon seçin",
+    "chooseRole": "Bir rol seçin",
+    "searchUsers": "Ad veya e-posta ile ara...",
+    "searchOrganizations": "Organizasyon adıyla ara...",
+    "noMatches": "Aramanızla eşleşen bir şey yok.",
+    "searchFailed": "Liste yüklenemedi. Tekrar deneyin.",
+    "rolesFailed": "Organizasyonun kendi rolleri yüklenemedi.",
+    "alreadyMember": "Zaten üye",
+    "roleAdmin": "Yönetici",
+    "roleMember": "Rolsüz üye",
+    "roleMemberHint": "Giriş yapabilir ama bir rol verilene kadar hiçbir şey açamaz.",
+    "add": "Ekle",
+    "added": "{name}, {organization} organizasyonuna eklendi",
+    "failed": "Üye eklenemedi. Tekrar deneyin.",
+    "errors": {
+      "organizationNotFound": "Bu organizasyon artık mevcut değil.",
+      "roleNotFound": "Bu rol organizasyonda artık mevcut değil.",
+      "seatsFull": "Organizasyonun planında boş yer yok.",
+      "userNotFound": "Bu kullanıcı artık mevcut değil.",
+      "alreadyMember": "Bu kullanıcı zaten organizasyonun üyesi."
+    }
+  },
   "orgDetails": {
     "back": "Geri",
     "vehicles": "Araçlar",

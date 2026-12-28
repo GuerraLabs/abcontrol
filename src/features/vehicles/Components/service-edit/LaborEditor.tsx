@@ -142,8 +142,8 @@ const SortableLaborRow = memo(function SortableLaborRow({
       className={cn(
         // Stacked card while the editor is narrow, one table row once its
         // container is wide enough to hold every column at a usable size
-        'grid grid-cols-[auto_1fr] gap-2 rounded-lg border p-2',
-        '@2xl:grid-cols-[auto_2fr_1fr_1fr_1fr_auto] @2xl:rounded-none @2xl:border-0 @2xl:p-0',
+        'grid grid-cols-[auto_minmax(0,1fr)] gap-2 rounded-lg border p-2',
+        '@2xl:grid-cols-[auto_minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] @2xl:rounded-none @2xl:border-0 @2xl:p-0',
         isDragging && dragEnabled && 'z-10 opacity-75'
       )}
     >
@@ -442,7 +442,7 @@ export function LaborEditor({
     <>
       {laborItems.length > 0 && (
         <>
-          <div className="hidden grid-cols-[auto_2fr_1fr_1fr_1fr_auto] gap-2 text-xs font-medium text-muted-foreground @2xl:grid">
+          <div className="hidden grid-cols-[auto_minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2 text-xs font-medium text-muted-foreground @2xl:grid">
             <span className="w-6" />
             <span>{t('description')}</span>
             <span>{t('qtyOrHours')}</span>

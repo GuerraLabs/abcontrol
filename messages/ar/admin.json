@@ -82,6 +82,61 @@
       "lastSuperAdmin": "تحتاج المنصة إلى مشرف عام واحد على الأقل."
     }
   },
+  "createUser": {
+    "title": "إنشاء مستخدم",
+    "description": "ينشئ حساباً بكلمة مرور أولى. لا يُرسل أي بريد إلكتروني: أنت من يسلّم بيانات الدخول.",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور الأولى",
+    "passwordHint": "انسخها الآن، فلا يمكن الاطلاع عليها لاحقاً. يمكن للمستخدم تغييرها من إعدادات حسابه.",
+    "generatePassword": "توليد كلمة مرور",
+    "copyPassword": "نسخ كلمة المرور",
+    "passwordCopied": "تم نسخ كلمة المرور",
+    "copyFailed": "تعذّر نسخ كلمة المرور",
+    "organization": "المؤسسة (اختياري)",
+    "organizationHint": "من دون مؤسسة يمكن للمستخدم تسجيل الدخول لكن لا يوجد ما يفتحه.",
+    "clearOrganization": "إزالة المؤسسة",
+    "nameInvalid": "أدخل اسماً.",
+    "emailInvalid": "أدخل بريداً إلكترونياً صالحاً.",
+    "passwordInvalid": "يجب أن تتكون كلمة المرور من {min} إلى {max} حرفاً.",
+    "roleRequired": "اختر دوراً في المؤسسة.",
+    "created": "تم إنشاء {name}",
+    "failed": "تعذّر إنشاء المستخدم. حاول مرة أخرى.",
+    "errors": {
+      "emailTaken": "يوجد مستخدم بهذا البريد الإلكتروني بالفعل."
+    }
+  },
+  "membership": {
+    "addMember": "إضافة عضو",
+    "addMemberDescription": "يمنح مستخدماً موجوداً حق الوصول إلى {organization}.",
+    "addToOrganization": "إضافة إلى مؤسسة",
+    "addToOrganizationDescription": "يمنح {name} حق الوصول إلى مؤسسة.",
+    "user": "المستخدم",
+    "organization": "المؤسسة",
+    "role": "الدور",
+    "chooseUser": "اختر مستخدماً",
+    "chooseOrganization": "اختر مؤسسة",
+    "chooseRole": "اختر دوراً",
+    "searchUsers": "البحث بالاسم أو البريد الإلكتروني...",
+    "searchOrganizations": "البحث باسم المؤسسة...",
+    "noMatches": "لا توجد نتائج مطابقة لبحثك.",
+    "searchFailed": "تعذّر تحميل القائمة. حاول مرة أخرى.",
+    "rolesFailed": "تعذّر تحميل الأدوار الخاصة بالمؤسسة.",
+    "alreadyMember": "عضو بالفعل",
+    "roleAdmin": "مدير",
+    "roleMember": "عضو بلا دور",
+    "roleMemberHint": "يمكنه تسجيل الدخول، لكن لا يمكنه فتح أي شيء حتى يُمنح دوراً.",
+    "add": "إضافة",
+    "added": "تمت إضافة {name} إلى {organization}",
+    "failed": "تعذّرت إضافة العضو. حاول مرة أخرى.",
+    "errors": {
+      "organizationNotFound": "هذه المؤسسة لم تعد موجودة.",
+      "roleNotFound": "هذا الدور لم يعد موجوداً في المؤسسة.",
+      "seatsFull": "لا توجد مقاعد شاغرة في خطة المؤسسة.",
+      "userNotFound": "هذا المستخدم لم يعد موجوداً.",
+      "alreadyMember": "هذا المستخدم عضو في المؤسسة بالفعل."
+    }
+  },
   "orgDetails": {
     "back": "رجوع",
     "vehicles": "المركبات",

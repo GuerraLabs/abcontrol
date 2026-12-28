@@ -25,6 +25,7 @@ export async function getUserDetails(userId: string) {
       where: { userId },
       select: {
         role: true,
+        customRole: { select: { name: true } },
         organization: {
           select: {
             id: true,
@@ -55,6 +56,7 @@ export async function getUserDetails(userId: string) {
           name: m.organization.name,
           createdAt: m.organization.createdAt.toISOString(),
           role: m.role,
+          roleName: m.customRole?.name ?? null,
           memberCount: m.organization._count.members,
           vehicleCount: m.organization._count.vehicles,
         }))

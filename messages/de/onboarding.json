@@ -90,7 +90,9 @@
   "singleWorkshop": {
     "title": "Diese Installation hat bereits ihre Werkstatt",
     "description": "abcontrol betreibt hier eine Werkstatt, und sie ist bereits eingerichtet. Um darin zu arbeiten, bitten Sie den Inhaber, {email} unter Einstellungen, dann Team einzuladen.",
-    "signOut": "Abmelden"
+    "signOut": "Abmelden",
+    "noWorkshopTitle": "You are not in a company yet",
+    "noWorkshopDescription": "Companies are created by the platform administrator. To work in one, ask its owner to invite {email} from Settings, then Team."
   },
   "setup": {
     "stepsLabel": "Einrichtungsschritte",

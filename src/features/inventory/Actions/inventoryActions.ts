@@ -11,12 +11,12 @@ import {
 import { onInventoryChanged } from '../Lib/onInventoryChanged'
 import { recordAbsoluteStockChange, reconcileInventoryForParts } from '../Lib/reconcileStock'
 import { Prisma } from '@/generated/prisma/client'
-import { z } from 'zod'
 import { releaseFiles, parseStoredFileUrl } from '@/lib/files/manager'
 import { inventoryPartFileUrls } from '@/lib/files/collect'
 import { PermissionAction, PermissionSubject } from '@/lib/permissions'
 import { normalizeBarcode, withBarcodeConflictMessage } from '../Lib/barcode'
 import { distinctTags, normalizePartTags } from '../Lib/partTags'
+import { resolvePartLocation, resolvePartSupplier } from '../Lib/partCatalog.server'
 import { partIdsWithTag, partIdsWithTagContaining } from '../Lib/tagSearch.server'
 import { SETTING_KEYS } from '@/features/settings/Schema/settingsSchema'
 
@@ -167,10 +167,13 @@ export async function getInventoryPart(partId: string) {
 
 export async function createInventoryPart(input: unknown) {
   return withAuth(
-    async ({ userId, organizationId }) => {
+    async (ctx) => {
+      const { userId, organizationId } = ctx
       const data = createInventoryPartSchema.parse(input)
       assertOwnUploads(data, organizationId)
       const { gallery, ...rest } = data
+      const supplier = await resolvePartSupplier(db, ctx, rest.supplier ?? '')
+      const location = await resolvePartLocation(db, ctx, rest.location ?? '')
       const barcode = normalizeBarcode(rest.barcode)
       const part = await withBarcodeConflictMessage(organizationId, barcode, () =>
         db.inventoryPart.create({
@@ -183,12 +186,12 @@ export async function createInventoryPart(input: unknown) {
             barcode: barcode ?? undefined,
             description: rest.description || undefined,
             category: rest.category || undefined,
-            supplier: rest.supplier || undefined,
-            supplierPhone: rest.supplierPhone || undefined,
-            supplierEmail: rest.supplierEmail || undefined,
+            supplier: supplier.name || undefined,
+            supplierPhone: rest.supplierPhone || supplier.phone || undefined,
+            supplierEmail: rest.supplierEmail || supplier.email || undefined,
             supplierUrl: rest.supplierUrl || undefined,
             imageUrl: gallery?.[0]?.url || undefined,
-            location: rest.location || undefined,
+            location: location || undefined,
             tags: normalizePartTags(rest.tags ?? []),
             userId,
             organizationId,
@@ -228,7 +231,8 @@ export async function createInventoryPart(input: unknown) {
 
 export async function updateInventoryPart(input: unknown) {
   return withAuth(
-    async ({ userId, organizationId }) => {
+    async (ctx) => {
+      const { userId, organizationId } = ctx
       const data = updateInventoryPartSchema.parse(input)
       assertOwnUploads(data, organizationId)
       const { id, gallery: galleryData, quantity, ...updateData } = data
@@ -237,9 +241,23 @@ export async function updateInventoryPart(input: unknown) {
       // gallery rows are keyed by the part alone.
       const owned = await db.inventoryPart.findFirst({
         where: { id, organizationId },
-        select: { id: true, trackStock: true, quantity: true },
+        select: { id: true, trackStock: true, quantity: true, supplier: true, location: true },
       })
       if (!owned) throw new Error('Part not found')
+
+      const supplier =
+        updateData.supplier === undefined
+          ? undefined
+          : await resolvePartSupplier(db, ctx, updateData.supplier, owned.supplier)
+      const location =
+        updateData.location === undefined
+          ? undefined
+          : await resolvePartLocation(db, ctx, updateData.location, owned.location)
+      // Another supplier brings its own contact details.
+      const contact =
+        supplier && supplier.name !== (owned.supplier ?? '')
+          ? { phone: supplier.phone ?? null, email: supplier.email ?? null }
+          : null
 
       // Left out (a page opened before the switch existed), the part keeps
       // what it has.
@@ -298,14 +316,18 @@ export async function updateInventoryPart(input: unknown) {
         description:
           updateData.description !== undefined ? updateData.description || null : undefined,
         category: updateData.category !== undefined ? updateData.category || null : undefined,
-        supplier: updateData.supplier !== undefined ? updateData.supplier || null : undefined,
+        supplier: supplier && (supplier.name || null),
         supplierPhone:
-          updateData.supplierPhone !== undefined ? updateData.supplierPhone || null : undefined,
+          updateData.supplierPhone !== undefined
+            ? updateData.supplierPhone || null
+            : contact?.phone,
         supplierEmail:
-          updateData.supplierEmail !== undefined ? updateData.supplierEmail || null : undefined,
+          updateData.supplierEmail !== undefined
+            ? updateData.supplierEmail || null
+            : contact?.email,
         supplierUrl:
           updateData.supplierUrl !== undefined ? updateData.supplierUrl || null : undefined,
-        location: updateData.location !== undefined ? updateData.location || null : undefined,
+        location: location === undefined ? undefined : location || null,
         tags: updateData.tags !== undefined ? normalizePartTags(updateData.tags) : undefined,
       }
       const writePart = (client: Pick<TxClient, 'inventoryPart'>) =>
@@ -536,36 +558,6 @@ export async function getInventoryPartsList() {
     {
       requiredPermissions: [
         { action: PermissionAction.READ, subject: PermissionSubject.INVENTORY },
-      ],
-    }
-  )
-}
-
-const applyMarkupSchema = z.object({
-  multiplier: z.number().positive('Multiplier must be greater than 0'),
-  overrideExisting: z.boolean().default(false),
-})
-
-export async function applyMarkupToAll(input: unknown) {
-  return withAuth(
-    async ({ userId, organizationId }) => {
-      const { multiplier, overrideExisting } = applyMarkupSchema.parse(input)
-
-      // Use raw SQL to avoid Prisma's @updatedAt auto-update which changes sort order
-      const result = await db.$executeRaw`
-      UPDATE "public"."inventory_parts"
-      SET "sellPrice" = ROUND(("unitCost" * ${multiplier})::numeric, 2)
-      WHERE "organizationId" = ${organizationId}
-        AND "isArchived" = false
-        ${overrideExisting ? Prisma.sql`` : Prisma.sql`AND ("sellPrice" = 0 OR "sellPrice" IS NULL)`}
-    `
-
-      await onInventoryChanged(organizationId)
-      return { updated: result }
-    },
-    {
-      requiredPermissions: [
-        { action: PermissionAction.UPDATE, subject: PermissionSubject.INVENTORY },
       ],
     }
   )

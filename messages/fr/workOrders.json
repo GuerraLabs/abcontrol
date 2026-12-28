@@ -77,7 +77,10 @@
     "partsSaleDescription": "Créez une facture sans véhicule, pour la vente de pièces au comptoir.",
     "partsSaleDescriptionMarine": "Créez une facture sans navire, pour la vente de pièces au comptoir.",
     "createSale": "Créer la vente",
-    "none": "Aucun"
+    "none": "Aucun",
+    "taxId": "NIT",
+    "taxIdHint": "Pick a customer or enter a NIT, not both. Use CF for a final consumer.",
+    "taxIdInvalid": "Enter a valid NIT, or CF for a final consumer."
   },
   "notify": {
     "title": "Notifier {name}",

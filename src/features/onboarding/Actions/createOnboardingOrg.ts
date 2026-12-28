@@ -21,6 +21,7 @@ import { starterDesignSettings } from '../Lib/starterDesign'
 import { safeTimeZone } from '@/lib/timezone'
 import type { ActionResult } from '@/lib/with-auth'
 import { organizationAllowance, SINGLE_WORKSHOP_MESSAGE } from '@/lib/features'
+import { mayCreateWorkshops, SUPER_ADMIN_CREATES_WORKSHOPS_MESSAGE } from '@/lib/workshop-creation'
 
 export async function createOnboardingOrg(
   input: unknown
@@ -39,6 +40,10 @@ export async function createOnboardingOrg(
     })
     if (existingMembership) {
       return { success: false, error: ALREADY_MEMBER_MESSAGE }
+    }
+
+    if (!(await mayCreateWorkshops(session))) {
+      return { success: false, error: SUPER_ADMIN_CREATES_WORKSHOPS_MESSAGE }
     }
 
     const allowance = await organizationAllowance(session.user.id)

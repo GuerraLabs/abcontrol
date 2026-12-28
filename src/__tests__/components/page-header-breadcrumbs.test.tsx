@@ -22,7 +22,6 @@ vi.mock('@/components/plate-lookup-context', () => ({
   openPlateLookup: vi.fn(),
   usePlateLookupAccess: () => false,
 }))
-vi.mock('@/components/white-label-cta-context', () => ({ useShowWhiteLabelCta: () => false }))
 vi.mock('@/components/license-expiry-context', () => ({
   useLicenseExpiry: () => ({
     daysUntilExpiry: null,

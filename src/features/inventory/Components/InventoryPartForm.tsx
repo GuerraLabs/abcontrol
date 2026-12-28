@@ -19,7 +19,6 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog'
-import { DocsLink } from '@/components/docs-link'
 import { toast } from 'sonner'
 import { useGlassModal } from '@/components/glass-modal'
 import {
@@ -30,36 +29,12 @@ import {
 import { aiAnalyzePartImage } from '../Actions/aiAnalyzePartImage'
 import { IncludedAiNotice, useAiSurface } from '@/features/ai/Components/IncludedAi'
 import { handleGated } from '@/components/upgrade-gate'
-import { isSupplierUrl, normalizeSupplierUrl } from '../Lib/supplierUrl'
-import {
-  Camera,
-  Check,
-  ChevronsUpDown,
-  ExternalLink,
-  History,
-  ImageIcon,
-  Info,
-  Loader2,
-  Plus,
-  Sparkles,
-  Upload,
-  X,
-} from 'lucide-react'
-import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
-import {
-  Command,
-  CommandEmpty,
-  CommandGroup,
-  CommandInput,
-  CommandItem,
-  CommandList,
-} from '@/components/ui/command'
-import { cn } from '@/lib/utils'
+import { Camera, History, ImageIcon, Loader2, Plus, Sparkles, Upload, X } from 'lucide-react'
 import { compressImage } from '@/lib/compress-image'
-import {
-  markupPercentFromMultiplier,
-  priceFromCostAndMultiplier,
-} from '@/features/inventory/Lib/partPricing'
+import { CatalogSelect } from '@/features/inventory/Components/CatalogSelect'
+import { usePartCategoryLabel } from '@/features/inventory/Components/usePartCategoryLabel'
+import { usePartFormOptions } from '@/features/inventory/Components/usePartFormOptions'
+import { markupPercentForPart, priceWithMarkup } from '@/features/inventory/Lib/partMarkups'
 import { UnitCombobox } from '@/features/inventory/Components/UnitCombobox'
 import { clearableInput } from '@/lib/clearable'
 import { TagInput } from '@/components/tag-input'
@@ -76,13 +51,11 @@ import {
 interface InventoryPartFormProps {
   open: boolean
   onOpenChange: (open: boolean) => void
-  markupMultiplier?: number
   /** Workshop-wide unit pre-filled on new parts (inventory.defaultUnit). */
   defaultUnit?: string
   /** workshop.unitSystem — orders the unit suggestions metric- or imperial-first. */
   unitSystem?: string
   initialBarcode?: string
-  categories?: string[]
   /** Tags the workshop's parts already carry, suggested in the tag field. */
   tagSuggestions?: string[]
   onViewImages?: (urls: string[], startIndex: number) => void
@@ -121,31 +94,13 @@ interface InventoryPartFormProps {
   }
 }
 
-/**
- * Why Fetch filled nothing in. It is a convenience: the server reads the
- * supplier's page to prefill the fields, and a page it cannot read never stops
- * the part from being saved. So the answer is a note under the link, not an
- * error dialog over the form.
- */
-type FetchIssue = 'blocked' | 'timedOut' | 'unreadable'
-
-/** Reads the `code` the lookup route sends with a failure. */
-function fetchIssueFrom(body: unknown): FetchIssue {
-  const code = typeof body === 'object' && body !== null && 'code' in body ? body.code : undefined
-  if (code === 'bot_protected') return 'blocked'
-  if (code === 'timeout') return 'timedOut'
-  return 'unreadable'
-}
-
 export function InventoryPartForm({
   open,
   onOpenChange,
   part,
-  markupMultiplier,
   defaultUnit,
   unitSystem,
   initialBarcode,
-  categories = [],
   tagSuggestions = [],
   onViewImages,
 }: InventoryPartFormProps) {
@@ -155,25 +110,23 @@ export function InventoryPartForm({
   const tNav = useTranslations('navigation')
   const format = useFormatter()
   const isMarine = useServiceType() === 'marine'
-  // A sell price that appears by itself needs to say where it came from. Only
-  // while it still follows the cost: a part that already has a price keeps it.
-  const autoFillMarkupPercent =
-    part?.sellPrice && part.sellPrice > 0 ? 0 : markupPercentFromMultiplier(markupMultiplier)
+  const categoryLabel = usePartCategoryLabel()
+  const options = usePartFormOptions(open)
   const [loading, setLoading] = useState(false)
-  const [fetching, setFetching] = useState(false)
   const [uploading, setUploading] = useState(false)
   const [analyzing, setAnalyzing] = useState(false)
-  const [supplierUrl, setSupplierUrl] = useState(part?.supplierUrl ?? '')
-  const [fetchIssue, setFetchIssue] = useState<{ url: string; issue: FetchIssue } | null>(null)
-  // An answer that arrives after the link was edited says nothing about the new one.
-  const shownIssue = fetchIssue?.url === supplierUrl ? fetchIssue.issue : null
+  const [supplier, setSupplier] = useState(part?.supplier ?? '')
+  const [location, setLocation] = useState(part?.location ?? '')
   const [category, setCategory] = useState(part?.category ?? '')
   const [unit, setUnit] = useState(part ? (part.unit ?? '') : (defaultUnit ?? ''))
   const [trackStock, setTrackStock] = useState(part?.trackStock ?? true)
-  const [categoryOpen, setCategoryOpen] = useState(false)
-  const [categorySearch, setCategorySearch] = useState('')
   const [tags, setTags] = useState<string[]>(part?.tags ?? [])
+  // A price somebody typed, or a part that has one already, is left alone.
   const sellPriceManualRef = useRef(false)
+  // A sell price that appears by itself needs to say where it came from. Only
+  // while it still follows the cost: a part that already has a price keeps it.
+  const markupPercent = markupPercentForPart(options.markups, { supplier, category }) ?? 0
+  const autoFillMarkupPercent = part?.sellPrice && part.sellPrice > 0 ? 0 : markupPercent
   const [gallery, setGallery] = useState<
     {
       id?: string
@@ -200,12 +153,11 @@ export function InventoryPartForm({
   useEffect(() => {
     if (open) {
       uploadedUrlsRef.current = []
-      setSupplierUrl(part?.supplierUrl ?? '')
-      setFetchIssue(null)
+      setSupplier(part?.supplier ?? '')
+      setLocation(part?.location ?? '')
       setCategory(part?.category ?? '')
       setUnit(part ? (part.unit ?? '') : (defaultUnit ?? ''))
       setTrackStock(part?.trackStock ?? true)
-      setCategorySearch('')
       setTags(part?.tags ?? [])
       sellPriceManualRef.current = !!(part?.sellPrice && part.sellPrice > 0)
       if (part?.gallery && part.gallery.length > 0) {
@@ -217,6 +169,27 @@ export function InventoryPartForm({
       }
     }
   }, [open])
+
+  // The sell price follows the cost at the markup of the supplier and category
+  // picked, until a price is typed. A saved part waits for its cost or one of
+  // the two to change: opening it must not price it.
+  const pricedAt = useRef<number | null>(null)
+  const fillSellPrice = () => {
+    if (sellPriceManualRef.current) return
+    const cost = formRef.current?.elements.namedItem('unitCost') as HTMLInputElement | null
+    const price = formRef.current?.elements.namedItem('sellPrice') as HTMLInputElement | null
+    if (cost && price) price.value = String(priceWithMarkup(Number(cost.value) || 0, markupPercent))
+  }
+  useEffect(() => {
+    if (!open || !options.loaded) {
+      pricedAt.current = null
+      return
+    }
+    const first = pricedAt.current === null
+    if (pricedAt.current === markupPercent) return
+    pricedAt.current = markupPercent
+    if (!first || !part) fillSellPrice()
+  }, [open, options.loaded, markupPercent])
 
   const uploadFile = useCallback(async (file: File) => {
     const allowedTypes = ['image/jpeg', 'image/png', 'image/webp', 'image/avif']
@@ -276,67 +249,6 @@ export function InventoryPartForm({
       if (file) uploadFile(file)
     },
     [uploadFile]
-  )
-
-  const handleFetchMetadata = useCallback(
-    async (url?: string) => {
-      // A link typed as `www.supplier.com/...` is looked up, and kept, as https://.
-      const targetUrl = normalizeSupplierUrl(url ?? supplierUrl)
-      if (!targetUrl || !isSupplierUrl(targetUrl)) return
-      if (url === undefined && targetUrl !== supplierUrl) setSupplierUrl(targetUrl)
-
-      setFetching(true)
-      setFetchIssue(null)
-      try {
-        const res = await fetch('/api/protected/fetch-metadata', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ url: targetUrl }),
-        })
-
-        if (!res.ok) {
-          const body: unknown = await res.json().catch(() => null)
-          setFetchIssue({ url: targetUrl, issue: fetchIssueFrom(body) })
-          return
-        }
-
-        const metadata = await res.json()
-        const form = formRef.current
-        if (!form) return
-
-        const setIfEmpty = (name: string, value: string | undefined) => {
-          if (!value) return
-          const input = form.elements.namedItem(name) as
-            | HTMLInputElement
-            | HTMLTextAreaElement
-            | null
-          if (input && !input.value) {
-            input.value = value
-          }
-        }
-
-        setIfEmpty('name', metadata.name)
-        setIfEmpty('description', metadata.description)
-        setIfEmpty('partNumber', metadata.partNumber)
-        setIfEmpty('barcode', metadata.barcode)
-        setIfEmpty('supplier', metadata.supplier)
-        if (metadata.category && !category) setCategory(metadata.category)
-        if (metadata.unitCost !== undefined) {
-          const unitCostInput = form.elements.namedItem('unitCost') as HTMLInputElement | null
-          if (unitCostInput && (!unitCostInput.value || unitCostInput.value === '0')) {
-            unitCostInput.value = String(metadata.unitCost)
-          }
-        }
-        if (metadata.imageUrl && gallery.length === 0) {
-          setGallery([{ url: metadata.imageUrl, sortOrder: 0 }])
-        }
-      } catch {
-        setFetchIssue({ url: targetUrl, issue: 'unreadable' })
-      } finally {
-        setFetching(false)
-      }
-    },
-    [supplierUrl, gallery]
   )
 
   const aiSurface = useAiSurface(open && gallery.length > 0)
@@ -406,7 +318,12 @@ export function InventoryPartForm({
       setIfEmpty('barcode', data.barcode)
       if (data.category && !category) setCategory(data.category)
       setIfEmpty('description', data.description)
-      setIfEmpty('supplier', data.supplier)
+      const read = data.supplier?.trim()
+      if (read && !supplier) {
+        // The list's own spelling, or a new name from somebody who may add one.
+        const known = options.suppliers.find((name) => name.toLowerCase() === read.toLowerCase())
+        if (known || options.canAddSupplier) setSupplier(known ?? read)
+      }
       if (data.unit && !unit) setUnit(data.unit)
       toast.success(t('form.aiAnalyzeSuccess'), { id: toastId })
     } catch {
@@ -414,7 +331,7 @@ export function InventoryPartForm({
     } finally {
       setAnalyzing(false)
     }
-  }, [gallery, t, aiSurface.included])
+  }, [gallery, t, aiSurface.included, category, unit, supplier, options])
 
   // Switching tracking off on a part that has a count: Save takes it to zero.
   const willEmptyStock = Boolean(part?.trackStock) && !trackStock && part?.quantity !== 0
@@ -433,14 +350,6 @@ export function InventoryPartForm({
     // would only come back refused, so it is shortened first.
     if (typedTags.some((tag) => tag.length > MAX_TAG_LENGTH)) {
       modal.open('error', t('errors.error'), t('form.tagTooLong', { max: MAX_TAG_LENGTH }))
-      return
-    }
-
-    // Stored as the server will check it: `www.supplier.com/...` gets https://.
-    const link = normalizeSupplierUrl(supplierUrl)
-    if (link !== supplierUrl) setSupplierUrl(link)
-    if (link && !isSupplierUrl(link)) {
-      modal.open('error', t('errors.error'), t('form.supplierLinkInvalid'))
       return
     }
 
@@ -471,10 +380,7 @@ export function InventoryPartForm({
       unit: unit.trim(),
       unitCost: Number(formData.get('unitCost')) || 0,
       sellPrice: Number(formData.get('sellPrice')) || 0,
-      supplier: optional(formData.get('supplier')),
-      supplierPhone: optional(formData.get('supplierPhone')),
-      supplierEmail: optional(formData.get('supplierEmail')),
-      supplierUrl: optional(link),
+      supplier: optional(supplier),
       gallery: gallery.map((g, i) => ({
         id: g.id,
         url: g.url,
@@ -482,7 +388,7 @@ export function InventoryPartForm({
         description: g.description || undefined,
         sortOrder: i,
       })),
-      location: optional(formData.get('location')),
+      location: optional(location),
       tags: knowsTags ? normalizePartTags([...tags, ...typedTags]) : undefined,
     }
 
@@ -522,7 +428,6 @@ export function InventoryPartForm({
         <DialogHeader>
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 pr-6">
             <DialogTitle>{part ? t('form.editPart') : t('form.addNewPart')}</DialogTitle>
-            <DocsLink href="/docs/features/inventory" className="ml-auto" />
             {/* Only meaningful for a saved part — a new one has no history yet.
                 Opens on top of this dialog rather than replacing it, so
                 in-progress edits and uploads are not discarded. */}
@@ -542,69 +447,34 @@ export function InventoryPartForm({
 
         <form ref={formRef} onSubmit={handleSubmit} className="flex min-h-0 flex-1 flex-col">
           <DialogBody className="space-y-4">
-            {/* Supplier Link */}
-            <div className="space-y-2">
-              <Label htmlFor="supplierUrl">{t('form.supplierLink')}</Label>
-              <div className="flex gap-2">
-                <div className="relative flex-1">
-                  <Input
-                    id="supplierUrl"
-                    placeholder={t('form.supplierLinkPlaceholder')}
-                    value={supplierUrl}
-                    aria-describedby={shownIssue ? 'supplierUrl-note' : undefined}
-                    onChange={(e) => {
-                      setSupplierUrl(e.target.value)
-                      setFetchIssue(null)
-                    }}
-                  />
-                  {supplierUrl &&
-                    (() => {
-                      try {
-                        new URL(supplierUrl)
-                        return true
-                      } catch {
-                        return false
-                      }
-                    })() && (
-                      <a
-                        href={supplierUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="absolute right-2 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
-                      >
-                        <ExternalLink className="h-4 w-4" />
-                      </a>
-                    )}
-                </div>
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  // A site that turns the lookup away answers the same for the
-                  // same link, so Fetch waits for the link to change.
-                  disabled={fetching || !supplierUrl || shownIssue === 'blocked'}
-                  onClick={() => handleFetchMetadata()}
-                >
-                  {fetching ? <Loader2 className="mr-1 h-3.5 w-3.5 animate-spin" /> : null}
-                  {t('form.fetch')}
-                </Button>
+            <div className="grid grid-cols-1 items-end gap-3 sm:grid-cols-2 sm:gap-4">
+              <div className="space-y-2">
+                <Label htmlFor="supplier">{t('form.supplier')}</Label>
+                <CatalogSelect
+                  id="supplier"
+                  value={supplier}
+                  onChange={setSupplier}
+                  names={options.suppliers}
+                  placeholder={t('form.supplierSelect')}
+                  noneLabel={t('form.supplierNone')}
+                  emptyText={t('form.supplierEmpty')}
+                  canCreate={options.canAddSupplier}
+                />
               </div>
-              {shownIssue && (
-                <p
-                  id="supplierUrl-note"
-                  role="status"
-                  className="flex items-start gap-1.5 text-sm text-muted-foreground"
-                >
-                  <Info className="mt-0.5 h-4 w-4 shrink-0" />
-                  <span>
-                    {shownIssue === 'blocked'
-                      ? t('form.fetchBlocked')
-                      : shownIssue === 'timedOut'
-                        ? t('form.fetchTimedOut')
-                        : t('form.fetchUnreadable')}
-                  </span>
-                </p>
-              )}
+              <div className="space-y-2">
+                <Label htmlFor="category">{t('form.category')}</Label>
+                <CatalogSelect
+                  id="category"
+                  value={category}
+                  onChange={setCategory}
+                  names={options.categories}
+                  labelOf={categoryLabel}
+                  placeholder={t('form.categoryPlaceholder')}
+                  noneLabel={t('form.categoryNoneOption')}
+                  emptyText={t('form.categoryNone')}
+                  canCreate
+                />
+              </div>
             </div>
 
             {/* Image + fields: stacked on mobile, side-by-side on sm+ */}
@@ -765,7 +635,7 @@ export function InventoryPartForm({
                   column really has (a container), not the window's: beside
                   the photo it is far narrower than the dialog. */}
               <div className="@container min-w-0 flex-1 space-y-4">
-                <div className="grid grid-cols-1 items-end gap-3 @md:grid-cols-3 sm:gap-4">
+                <div className="grid grid-cols-1 items-end gap-3 @md:grid-cols-2 sm:gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="partNumber">{t('form.partNumber')}</Label>
                     <Input
@@ -784,6 +654,9 @@ export function InventoryPartForm({
                       defaultValue={part?.barcode ?? initialBarcode ?? ''}
                     />
                   </div>
+                </div>
+
+                <div className="grid grid-cols-1 items-end gap-3 @md:grid-cols-2 sm:gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="name">{t('form.nameLabel')}</Label>
                     <Input
@@ -794,106 +667,17 @@ export function InventoryPartForm({
                       required
                     />
                   </div>
-                </div>
-
-                <div className="grid grid-cols-1 items-end gap-3 @md:grid-cols-2 sm:gap-4">
-                  <div className="space-y-2">
-                    <Label>{t('form.category')}</Label>
-                    <Popover open={categoryOpen} onOpenChange={setCategoryOpen} modal>
-                      <PopoverTrigger asChild>
-                        <Button
-                          type="button"
-                          variant="outline"
-                          role="combobox"
-                          aria-expanded={categoryOpen}
-                          className="w-full justify-between font-normal h-9"
-                        >
-                          <span className={cn('truncate', !category && 'text-muted-foreground')}>
-                            {category || t('form.categoryPlaceholder')}
-                          </span>
-                          <ChevronsUpDown className="ml-2 h-3.5 w-3.5 shrink-0 opacity-50" />
-                        </Button>
-                      </PopoverTrigger>
-                      <PopoverContent
-                        className="w-(--radix-popover-trigger-width) min-w-64 p-0"
-                        align="start"
-                      >
-                        <Command>
-                          <CommandInput
-                            placeholder={t('form.categorySearch')}
-                            value={categorySearch}
-                            onValueChange={setCategorySearch}
-                          />
-                          <CommandList>
-                            <CommandEmpty>
-                              {categorySearch.trim() ? (
-                                <button
-                                  type="button"
-                                  className="flex w-full items-center gap-2 px-2 py-1.5 text-sm hover:bg-accent rounded-sm"
-                                  onClick={() => {
-                                    setCategory(categorySearch.trim())
-                                    setCategorySearch('')
-                                    setCategoryOpen(false)
-                                  }}
-                                >
-                                  <Plus className="h-3.5 w-3.5" />
-                                  {t('form.categoryCreate', { name: categorySearch.trim() })}
-                                </button>
-                              ) : (
-                                <span className="text-muted-foreground text-xs">
-                                  {t('form.categoryNone')}
-                                </span>
-                              )}
-                            </CommandEmpty>
-                            <CommandGroup>
-                              {categories.map((cat) => (
-                                <CommandItem
-                                  key={cat}
-                                  value={cat}
-                                  onSelect={() => {
-                                    setCategory(cat === category ? '' : cat)
-                                    setCategorySearch('')
-                                    setCategoryOpen(false)
-                                  }}
-                                >
-                                  <Check
-                                    className={cn(
-                                      'mr-2 h-3.5 w-3.5',
-                                      category === cat ? 'opacity-100' : 'opacity-0'
-                                    )}
-                                  />
-                                  {cat}
-                                </CommandItem>
-                              ))}
-                              {categorySearch.trim() &&
-                                !categories.some(
-                                  (c) => c.toLowerCase() === categorySearch.trim().toLowerCase()
-                                ) && (
-                                  <CommandItem
-                                    value={`__create__${categorySearch.trim()}`}
-                                    onSelect={() => {
-                                      setCategory(categorySearch.trim())
-                                      setCategorySearch('')
-                                      setCategoryOpen(false)
-                                    }}
-                                  >
-                                    <Plus className="mr-2 h-3.5 w-3.5" />
-                                    {t('form.categoryCreate', { name: categorySearch.trim() })}
-                                  </CommandItem>
-                                )}
-                            </CommandGroup>
-                          </CommandList>
-                        </Command>
-                      </PopoverContent>
-                    </Popover>
-                  </div>
                   <div className="space-y-2">
                     <Label htmlFor="location">{t('form.location')}</Label>
-                    <Input
+                    <CatalogSelect
                       id="location"
-                      name="location"
-                      placeholder={t('form.locationPlaceholder')}
-                      defaultValue={part?.location ?? ''}
+                      value={location}
+                      onChange={setLocation}
+                      names={options.locations}
+                      placeholder={t('form.locationSelect')}
+                      noneLabel={t('form.locationNone')}
+                      emptyText={t('form.locationEmpty')}
+                      canCreate={options.canAddLocation}
                     />
                   </div>
                 </div>
@@ -972,23 +756,7 @@ export function InventoryPartForm({
                       min="0"
                       step="0.01"
                       defaultValue={part?.unitCost ?? 0}
-                      onChange={(e) => {
-                        if (
-                          !markupMultiplier ||
-                          markupMultiplier <= 0 ||
-                          sellPriceManualRef.current
-                        )
-                          return
-                        const cost = Number(e.target.value) || 0
-                        const sellPriceInput = document.getElementById(
-                          'sellPrice'
-                        ) as HTMLInputElement | null
-                        if (sellPriceInput) {
-                          sellPriceInput.value = String(
-                            priceFromCostAndMultiplier(cost, markupMultiplier)
-                          )
-                        }
-                      }}
+                      onChange={fillSellPrice}
                     />
                   </div>
                   <div className="space-y-2">
@@ -1017,37 +785,6 @@ export function InventoryPartForm({
                     })}
                   </p>
                 )}
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
-              <div className="space-y-2">
-                <Label htmlFor="supplier">{t('form.supplier')}</Label>
-                <Input
-                  id="supplier"
-                  name="supplier"
-                  placeholder={t('form.supplierPlaceholder')}
-                  defaultValue={part?.supplier ?? ''}
-                />
-              </div>
-              <div className="space-y-2">
-                <Label htmlFor="supplierPhone">{t('form.supplierPhone')}</Label>
-                <Input
-                  id="supplierPhone"
-                  name="supplierPhone"
-                  placeholder={t('form.supplierPhonePlaceholder')}
-                  defaultValue={part?.supplierPhone ?? ''}
-                />
-              </div>
-              <div className="space-y-2">
-                <Label htmlFor="supplierEmail">{t('form.supplierEmail')}</Label>
-                <Input
-                  id="supplierEmail"
-                  name="supplierEmail"
-                  type="email"
-                  placeholder={t('form.supplierEmailPlaceholder')}
-                  defaultValue={part?.supplierEmail ?? ''}
-                />
               </div>
             </div>
 

@@ -86,11 +86,4 @@ export const companyEntries: SettingsEntry[] = [
     anchor: 'workshopAddress',
     keywords: ['address', 'street', 'location', 'postal address', 'company address'],
   },
-  {
-    id: 'company.addNewCompany',
-    page: 'company',
-    title: 'company.addNewCompany',
-    anchor: 'company-add-company',
-    keywords: ['add company', 'new company', 'new workshop', 'second workshop', 'organization'],
-  },
 ]

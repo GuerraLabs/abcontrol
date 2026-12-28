@@ -1,6 +1,9 @@
 'use server'
 
+import { getTranslations } from 'next-intl/server'
+import { z } from 'zod'
 import { db } from '@/lib/db'
+import { normalizeBuyerTaxId } from '@/lib/buyer-tax-id'
 import { withAuth } from '@/lib/with-auth'
 import { PermissionAction, PermissionSubject } from '@/lib/permissions'
 import { createDraftRecord } from '../Lib/createDraftRecord'
@@ -91,6 +94,47 @@ export async function createDraftCounterSale(customerId: string) {
           params: { ref: result.invoiceNumber || result.id },
         },
         metadata: { serviceRecordId: result.id, customerId: result.customerId },
+      }),
+    }
+  )
+}
+
+/** A sale over the counter to somebody who is not a customer on file: made out to a NIT, or to CF. */
+export async function createCounterSaleForTaxId(taxId: string) {
+  return withAuth(
+    async ({ organizationId, userId }) => {
+      const buyerTaxId = normalizeBuyerTaxId(z.string().max(50).parse(taxId))
+      if (!buyerTaxId) {
+        throw new Error((await getTranslations('workOrders.vehiclePicker'))('taxIdInvalid'))
+      }
+
+      return createDraftRecord(
+        { organizationId, userId },
+        {
+          vehicleId: null,
+          customerId: null,
+          buyerTaxId,
+          customerExempt: false,
+          title: 'Parts Sale',
+        }
+      )
+    },
+    {
+      requiredPermissions: [
+        {
+          action: PermissionAction.CREATE,
+          subject: PermissionSubject.SERVICES,
+        },
+      ],
+      audit: ({ result }) => ({
+        action: 'service.create',
+        entity: 'ServiceRecord',
+        entityId: result.id,
+        details: {
+          key: 'service_createCounterSale',
+          params: { ref: result.invoiceNumber || result.id },
+        },
+        metadata: { serviceRecordId: result.id },
       }),
     }
   )

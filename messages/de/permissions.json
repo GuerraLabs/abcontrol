@@ -15,7 +15,9 @@
     "time_tracking": "Zeiterfassung",
     "work_board": "Auftragstafel",
     "ai_assistant": "KI-Assistent",
-    "settings": "Einstellungen"
+    "settings": "Einstellungen",
+    "suppliers": "Suppliers",
+    "stock_locations": "Stock locations"
   },
   "actions": {
     "create": "Anlegen",
